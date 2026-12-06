@@ -1,0 +1,141 @@
+{
+  "main": "index.bundle.js",
+  "usesPermissions": [],
+  "supportedLanguages": ["en"],
+  "requiredPackageNames": [],
+  "type": "USER_COMMAND",
+  "screens": [
+    {
+      "name": "SensoPart VISOR",
+      "id": "MainScreen",
+      "messageFilters": [
+        {
+          "action": "dart.message.action.MAIN",
+          "category": "dart.message.category.SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Connect",
+      "id": "visor_connect",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Disconnect",
+      "id": "visor_disconnect",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Change Job",
+      "id": "visor_change_job",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Pick 3D",
+      "id": "visor_pick3d",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Teach Offset",
+      "id": "visor_teach_offset",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Calibrate",
+      "id": "visor_calibrate",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.PIP_SCREEN"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "name": "VISOR Connect service",
+      "id": "visor_connect",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Disconnect service",
+      "id": "visor_disconnect",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Change Job service",
+      "id": "visor_change_job",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Pick 3D service",
+      "id": "visor_pick3d",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Teach Offset service",
+      "id": "visor_teach_offset",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    },
+    {
+      "name": "VISOR Calibrate service",
+      "id": "visor_calibrate",
+      "messageFilters": [
+        {
+          "action": "com.dart.module.taskeditor.action.USER_COMMAND_V2",
+          "category": "dart.message.category.SERVICE"
+        }
+      ]
+    }
+  ]
+}
