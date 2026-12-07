@@ -1,3 +1,11 @@
+
+/**
+ * Class that helps create TCP Socket
+ * Refer to {@link ITcpSocketLibrary.createSeverBuilder}
+ *
+ * @apiVersion 2
+ * @user
+ */
 export interface ITCPServerBuilder {
     /**
      * Register to client socket
@@ -17,7 +25,7 @@ export interface ITCPServerBuilder {
      * @param listener A listener to know when a running component's state has been changed.
      * @return {@link ITCPServerBuilder}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     addClientOnEventListener(event: string, listener: (...args: any[]) => void): ITCPServerBuilder;
@@ -39,7 +47,7 @@ export interface ITCPServerBuilder {
      * @param listener A listener to know when a running component's state has been changed.
      * @return {@link ITCPServerBuilder}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     addClientOnceEventListener(event: string, listener: (...args: any[]) => void): ITCPServerBuilder;
@@ -49,13 +57,18 @@ export interface ITCPServerBuilder {
      *
      * @return {@link ITCPServer}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     build(): ITCPServer;
 }
 
-
+/**
+ * TCP Server
+ *
+ * @apiVersion 2
+ * @user
+ */
 export interface ITCPServer {
     /**
      * Start a server listening for connections
@@ -63,7 +76,7 @@ export interface ITCPServer {
      * @param port port number
      * @param listeningListener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     listen(port: number, listeningListener?: () => void): void;
@@ -80,7 +93,7 @@ export interface ITCPServer {
      * @param args emit data
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     emit(event: string, ...args: any[]): boolean;
@@ -97,7 +110,7 @@ export interface ITCPServer {
      * @param event event name
      * @param listener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     on(event: string, listener: (...args: any[]) => void): void;
@@ -113,7 +126,7 @@ export interface ITCPServer {
      * @param event event name
      * @param listener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     once(event: string, listener: (...args: any[]) => void): void;
@@ -123,19 +136,25 @@ export interface ITCPServer {
      *
      * @param data the data will be boarcasted.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    broadCast(data:Uint8Array): void;
+    broadCast(data: Uint8Array): void;
     /**
      * socket close
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     close(): void;
 }
 
+/**
+ * TCP Client
+ *
+ * @apiVersion 2
+ * @user
+ */
 export interface ITCPClient {
     /**
      * Conncet to server
@@ -144,7 +163,7 @@ export interface ITCPClient {
      * @param host host ip address
      * @param connectionListener listener callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     connect(port: number, host: string, connectionListener?: () => void): void;
@@ -165,7 +184,7 @@ export interface ITCPClient {
      * @param event event name
      * @param listener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     on(event: string, listener: (...args: any[]) => void): void;
@@ -186,7 +205,7 @@ export interface ITCPClient {
      * @param event event name
      * @param listener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     once(event: string, listener: (...args: any[]) => void): void;
@@ -206,7 +225,7 @@ export interface ITCPClient {
      * @param event event name
      * @param listener listening callback
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     emit(event: string, ...arg: any[]): boolean;
@@ -216,15 +235,15 @@ export interface ITCPClient {
      *
      * @param data the data will be sent
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    write(data:Uint8Array): void;
+    write(data: Uint8Array): void;
 
     /**
      * close socket
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     end(): void;
@@ -234,22 +253,100 @@ export interface ITCPClient {
 /**
  * ITcpSocketLibrary have a TCP communication APIs;
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ITcpSocketLibrary {
     /**
      * create the server builder instance
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, } from "dart-api";
+     *  import { ITCPServer, ITcpSocketLibrary } from "dart-api-tcp-socket";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const tcpManager = context.getSystemManager(Context.TCP_SOCKET_LIBRARY) as ITcpSocketLibrary;
+     *      const serverBuilder = tcpManager.createSeverBuilder();
+     *      const server = serverBuilder
+     *          .addClientOnEventListener('close', ((hadError: boolean) => {
+     *              logger.info(`[${tag}] Client Disconnected`);
+     *              if (this.onEvents['close']) {
+     *                  this.onEvents['close'].forEach((callback) => { callback(hadError); });
+     *              }
+     *          }).bind(this))
+     *          .addClientOnEventListener('end', (() => {
+     *              logger.info(`[${tag}] Ended`);
+     *          }).bind(this))
+     *          .addClientOnEventListener('data', ((data: Uint8Array) => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(arrayToString(data))}`);
+     *          }).bind(this))
+     *          .build();
+     *
+     *      function stringToArray(bufferString: string): Uint8Array {
+     *          let uint8Array = new TextEncoder().encode(bufferString);
+     *          return uint8Array;
+     *      }
+     *      function arrayToString(bufferValue: Uint8Array): string {
+     *          return new TextDecoder("utf-8").decode(bufferValue);
+     *      }
+     *
+     *     return (
+     *         <div>
+     *             <Button onClick={() => {server.broadCast(stringToArray("Broadcast"))}}>Broadcast</Button>
+     *         </div>
+     *     );
+     *  }
+     * ```
      */
     createSeverBuilder(): ITCPServerBuilder;
     /**
      * create the client socket
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, } from "dart-api";
+     *  import { ITCPClient, ITcpSocketLibrary } from "dart-api-tcp-socket";
+     *  import { Button } from "@mui/material";
+     *
+     *  export function MyComponent(props: {moduleContext:ModuleContext}) {
+     *      const context = props.moduleContext;
+     *      const tcpManager = context.getSystemManager(Context.TCP_SOCKET_LIBRARY) as ITcpSocketLibrary;
+     *      const socket = tcpManager.createClient();
+     *      socket.connect(port, "192.168.137.100", (() => {
+     *          Toast.show(IToast.TYPE_INFO, null, `Connected to server`);
+     *      }));
+     *      socket.on('data', ((data: Uint8Array) => {
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(arrayToString(data))}`);
+     *      }));
+     *      socket.on('close', ((hadError: boolean) => {
+     *          Toast.show(IToast.TYPE_INFO, null, `socket closed`);
+     *      }));
+     *      socket.on('end', (() => {
+     *          Toast.show(IToast.TYPE_INFO, null, `socket ended`);
+     *      }));
+     *
+     *      function stringToArray(bufferString: string): Uint8Array {
+     *          let uint8Array = new TextEncoder().encode(bufferString);
+     *          return uint8Array;
+     *      }
+     *
+     *      function arrayToString(bufferValue: Uint8Array): string {
+     *          return new TextDecoder("utf-8").decode(bufferValue);
+     *      }
+     *
+     *     return (
+     *         <div>
+     *             <Button onClick={() => {socket.write(stringToArray("Test Message"))}}>Send</Button>
+     *         </div>
+     *     );
+     *  }
+     * ```
      */
     createClient(): ITCPClient;
 }

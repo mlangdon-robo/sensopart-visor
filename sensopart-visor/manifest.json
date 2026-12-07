@@ -2,7 +2,7 @@
   "name": "SensoPart VISOR",
   "packageName": "com.sensopart.visor",
   "version": "1.0.0",
-  "sdkVersion": "4",
+  "sdkVersion": "5",
   "icon": "assets/images/icon.png",
   "drscModulePackageFile": "drsc_com.sensopart.visor.dm",
   "drcfModulePackageFile": ""

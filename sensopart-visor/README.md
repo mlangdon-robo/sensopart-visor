@@ -22,7 +22,7 @@ P1 through P9 from the same file are available as recorded joint targets.
 
 ## Install
 
-1. Open `sensopart-visor` in Dr.DART IDE, or install `com.sensopart.visor/output/com.sensopart.visor_1.0.0.dm`.
+1. Open `sensopart-visor` in Dr.DART IDE, or install `com.sensopart.visor/output/com.sensopart.visor_1.0.0.dm`. The package is SDK 5, the same generation as the working DART IDE tutorial module.
 2. Rebuild the package from `com.sensopart.visor` with `npm install` and `npm run build` when the DRL or screens change.
 
 ## Use

@@ -1,7 +1,7 @@
-import i18next, { i18n, Resource } from "i18next";
+import i18next, { i18n, Resource, TOptions } from "i18next";
 import React, { RefObject } from "react";
 import * as ReactDOM from "react-dom";
-import { initReactI18next } from "react-i18next";
+import { initReactI18next, TFunction } from "react-i18next";
 import stringResources from "../../src/assets/langs";
 const packageName = (() => {
     try {
@@ -17,21 +17,21 @@ const packageName = (() => {
  * Declare for @mui/material/Button
  * - https://mui.com/material-ui/api/button
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/Button' {
     /**
      * An interface to override Button's 'variant' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface ButtonPropsVariantOverrides {
         /**
          * A variant of a button intended for long press.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         longPressed: true;
@@ -41,21 +41,21 @@ declare module '@mui/material/Button' {
  * Declare for @mui/material/ToggleButton
  * - https://mui.com/material-ui/api/toggle-button
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/ToggleButton' {
     /**
      * An interface to override ToggleButton's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface ToggleButtonPropsColorOverrides {
         /**
          * A color of a toggle button intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -65,21 +65,21 @@ declare module '@mui/material/ToggleButton' {
  * Declare for @mui/material/Checkbox
  * - https://mui.com/material-ui/api/checkbox
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/Checkbox' {
     /**
      * An interface to override Checkbox's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface CheckboxPropsColorOverrides {
         /**
          * A color of a checkbox intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -89,21 +89,21 @@ declare module '@mui/material/Checkbox' {
  * Declare for @mui/material/Radio
  * - https://mui.com/material-ui/api/radio
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/Radio' {
     /**
      * An interface to override Radio's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface RadioPropsColorOverrides {
         /**
          * A color of a radio intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -113,21 +113,21 @@ declare module '@mui/material/Radio' {
  * Declare for @mui/material/Switch
  * - https://mui.com/material-ui/api/switch
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/Switch' {
     /**
      * An interface to override Switch's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface SwitchPropsColorOverrides {
         /**
          * A color of a switch intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -137,21 +137,21 @@ declare module '@mui/material/Switch' {
  * Declare for @mui/material/CircularProgress
  * - https://mui.com/material-ui/api/circular-progress
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/CircularProgress' {
     /**
      * An interface to override CircularProgress's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface CircularProgressPropsColorOverrides {
         /**
          * A color of a circular progress intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -161,21 +161,21 @@ declare module '@mui/material/CircularProgress' {
  * Declare for @mui/material/LinearProgress
  * - https://mui.com/material-ui/api/linear-progress
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/LinearProgress' {
     /**
      * An interface to override LinearProgress's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface LinearProgressPropsColorOverrides {
         /**
          * A color of a linear progress intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -185,21 +185,21 @@ declare module '@mui/material/LinearProgress' {
  * Declare for @mui/material/InputBase
  * - https://mui.com/material-ui/api/input-base
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/InputBase' {
     /**
      * An interface to override InputBase's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface InputBasePropsColorOverrides {
         /**
          * A color of a inputbase intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -209,21 +209,21 @@ declare module '@mui/material/InputBase' {
  * Declare for @mui/material/TextField
  * - https://mui.com/material-ui/api/text-field
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/TextField' {
     /**
      * An interface to override TextField's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface TextFieldPropsColorOverrides {
         /**
          * A color of a text field intended for used to provide information that is not important to the user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         standard: true;
@@ -233,49 +233,49 @@ declare module '@mui/material/TextField' {
  * Declare for @mui/material/SvgIcon
  * - https://mui.com/material-ui/api/svg-icon
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 declare module '@mui/material/SvgIcon' {
     /**
      * An interface to override SvgIcon's 'color' props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interface SvgIconPropsColorOverrides {
         /**
          * A color of a svg icon intended for used to represent primary icon elements for a user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         main: true;
         /**
          * A color of a svg icon intended for used to represent secondary icon elements for a user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         sub: true;
         /**
          * A color of a svg icon intended for used to represent emphasis icon elements for a user.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         point: true;
         /**
          * A color of a svg icon intended for used to represent status activate icon elements for a user.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         statusOn: true;
         /**
          * A color of a svg icon intended for used to represent status deactivate icon elements for a user.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         statusOff: true;
@@ -287,110 +287,122 @@ declare module '@mui/material/SvgIcon' {
 // [START] DRAS API /////////////////////////
 /**
  * If you enter this value in an option, it will be ignored or follow the global setting depending on the situation.
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export const DR_NONE = -10000;
- /**
- * @ignore
+export const DR_NONE = -10000;
+/**
+* @ignore
+*/
+export type DR_NONE = typeof DR_NONE;
+
+/**
+ * An array of size 8.
+ * @apiVersion 4
+ * @user
  */
- export type DR_NONE = typeof DR_NONE;
+export type EightGeneralArray<T> = [T, T, T, T, T, T, T, T];
+/**
+ * An array of size 10.
+ * @apiVersion 4
+ * @user
+ */
+export type TenGeneralArray<T> = [T, T, T, T, T, T, T, T, T, T];
 
 /**
  * An array of numbers of size 2.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TwoNumArray = [number, number];
 /**
  * An array of numbers of size 3.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ThreeNumArray = [number, number, number];
 /**
  * An array of numbers of size 4.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FourNumArray = [number, number, number, number];
 /**
  * An array of numbers of size 5.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FiveNumArray = [number, number, number, number, number];
 /**
  * An array of numbers of size 6.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SixNumArray = [number, number, number, number, number, number];
 /**
  * An array of numbers of size 8.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EightNumArray = [number, number, number, number, number, number, number, number];
-export type eigthNumArray = [number, number, number, number, number, number, number, number];
 /**
  * An array of numbers of size 9.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type NineNumArray = [number, number, number, number, number, number, number, number, number];
 /**
  * An array of numbers of size 10.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TenNumArray = [number, number, number, number, number, number, number, number, number, number];
 /**
  * An array of numbers of size 16.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SixteenNumArray = [number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number];
 /**
  * An array of numbers of size 20.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TwentyNumArray = [number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number, number];
 /**
  * A two-dimensional array of numbers with 2 rows and 3 columns.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TwoThreeNumArray = [ThreeNumArray, ThreeNumArray];
 /**
  * A two-dimensional array of numbers with 3 rows and 6 columns.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ThreeSixNumArray = [SixNumArray, SixNumArray, SixNumArray];
 /**
  * A two-dimensional array of numbers with 4 rows and 6 columns.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
-export type FourSixNumArray = [SixNumArray, SixNumArray, SixNumArray,SixNumArray];
+export type FourSixNumArray = [SixNumArray, SixNumArray, SixNumArray, SixNumArray];
 /**
  * Input parameter of the setRemoteControl API.
  * Array of io mapping function trigger information of size 10.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export type ConfigIoFunctionList = [ConfigIoFunction, ConfigIoFunction
-                                    , ConfigIoFunction, ConfigIoFunction
-                                    , ConfigIoFunction, ConfigIoFunction
-                                    , ConfigIoFunction, ConfigIoFunction
-                                    , ConfigIoFunction, ConfigIoFunction];
+export type ConfigIoFunctionList = [ConfigIoFunction, ConfigIoFunction
+    , ConfigIoFunction, ConfigIoFunction
+    , ConfigIoFunction, ConfigIoFunction
+    , ConfigIoFunction, ConfigIoFunction
+    , ConfigIoFunction, ConfigIoFunction];
 
 /**
  * Property data of safety zone.
  * Depending on the Zone Type, it is either SafetyZonePropertySpaceLimit or SafetyZonePropertyLocalZone.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type SafetyZonePropertyData = SafetyZonePropertySpaceLimit | SafetyZonePropertyLocalZone;
@@ -398,37 +410,37 @@ export type SafetyZonePropertyData = SafetyZonePropertySpaceLimit | SafetyZonePr
 /**
  * Input parameter of add Safety Zone API.
  * It is used when adding a space-limited zone.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type SafetyZonePropertySpaceLimit = {
     /**
      * Space limit zone information.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     spaceLimitZone: {
         /**
          * Inspection type.  0:Body, 1:TCP
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         inspectionType: number;
         /**
          * Information on overriding joint limit values per each joint.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         jointRangeOverride: LocalZonePropertyJointRange;
         /**
          * Whether to set up dynamic zone.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         dynamicZoneEnable: number;
         /**
          * Whether to check the inner area(0) or the outer area(1).
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         insideZoneDetection: number; // 0 or 1
@@ -438,123 +450,123 @@ export type SafetyZonePropertySpaceLimit = {
 /**
  * Input parameter of add API.
  * It is used when adding a local zone.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type SafetyZonePropertyLocalZone = {
     /**
      * Local zone information.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     localZone: {
         /**
          * Information on overriding joint limit values per each joint.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         jointRangeOverride: LocalZonePropertyJointRange;
         /**
          * Information on overriding joint speed values per each joint.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         jointSpeedOverride: LocalZonePropertyJointSpeed;
         /**
          * Information on overriding TCP force limit.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tcpForceOverride: LocalZonePropertyTcpForce;
         /**
          * Information on overriding TCP power limit.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tcpPowerOverride: LocalZonePropertyTcpPower;
         /**
          * Information on overriding TCP speed limit.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tcpSpeedOverride: LocalZonePropertyTcpSpeed;
         /**
          * Information on overriding TCP momentum limit.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tcpMomentumOverride: LocalZonePropertyTcpMomentum;
         /**
          * Information on overriding collision sensitivity.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         collisionOverride: LocalZonePropertyCollision;
         /**
          * Information on overriding speed rate.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         speedRate: LocalZonePropertySpeedRate;
         /**
          * Information on overriding collision safety violation stop mode.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         collisionViolationStopmodeOverride: LocalZonePropertyCollisionStopMode;
         /**
          * Information on overriding force safety violation stop mode.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         forceViolationStopmodeOverride: LocalZonePropertyTcpSlfStopMode;
         /**
          * Information on overriding tool orienation limit.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         toolOrientationLimitOverride: LocalZonePropertyToolOrientation;
         /**
          * Whether to set up dynamic zone.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         dynamicZoneEnable: number;
 
         /**
          * Whether to check the inner area(0) or the outer area(1).#321
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         insideZoneDetection: number; // 0 or 1
 
         /**
          * Information on overriding led light.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         ledOverride: number; // 0 or 1
         /**
          * Whether to use the nudge function.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         nudgeEnable: number;
         /**
          * Whether to allow less-safe(dangerous) work.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         allowLessSafeWork: number; // 0 or 1
         /**
          * Whether to override the reducer mode.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         reduceOverride: number; // 0 or 1
         /**
          * Whether it is a collaborative workspace.
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         collaborativeZone: number; // 0 or 1
@@ -563,25 +575,25 @@ export type SafetyZonePropertyLocalZone = {
 
 /**
  * Information on overriding joint limit values per each joint.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyJointRange = {
     /**
      * Whether to override each axis.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     override: SixNumArray,    //0 or 1
     /**
      * Minimum joint angle of each axis.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     minRange: SixNumArray,
     /**
      * Maximum joint angle of each axis.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     maxRange: SixNumArray
@@ -589,19 +601,19 @@ export type LocalZonePropertyJointRange = {
 
 /**
  * Information on overriding joint speed values per each joint.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyJointSpeed = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     override: SixNumArray,    //0 or 1
     /**
      * Joint Speed (deg/sec)
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     speed: SixNumArray,
@@ -609,19 +621,19 @@ export type LocalZonePropertyJointSpeed = {
 
 /**
  * Information on overriding TCP force limit.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyTcpForce = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * TCP force limit.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     force: number
@@ -629,19 +641,19 @@ export type LocalZonePropertyTcpForce = {
 
 /**
  * TCP power limit.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyTcpPower = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * TCP power limit.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     power: number
@@ -649,19 +661,19 @@ export type LocalZonePropertyTcpPower = {
 
 /**
  * Information on overriding TCP speed limit.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyTcpSpeed = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * TCP speed limit.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     speed: number,
@@ -669,19 +681,19 @@ export type LocalZonePropertyTcpSpeed = {
 
 /**
  * Information on overriding TCP momentum limit.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyTcpMomentum = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * TCP momentum limit.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     momentum: number,
@@ -689,19 +701,19 @@ export type LocalZonePropertyTcpMomentum = {
 
 /**
  * Information on overriding collision safety violation stop mode.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyCollision = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * Collision sensitivity.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     sensitivity: number,
@@ -709,19 +721,19 @@ export type LocalZonePropertyCollision = {
 
 /**
  * Information on overriding speed rate.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertySpeedRate = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * Speed rate.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     speedRate: number,
@@ -729,19 +741,19 @@ export type LocalZonePropertySpeedRate = {
 
 /**
  * Information on overriding collision safety violation stop mode.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyCollisionStopMode = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * Collision safety violation stop mode. STO: 0, SBC: 1, SS1: 2, SS2: 3, RS1:4
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     stopMode: number,
@@ -750,19 +762,19 @@ export type LocalZonePropertyCollisionStopMode = {
 
 /**
  * Information on overriding force safety violation stop mode.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyTcpSlfStopMode = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * Force safety violation stop mode. STO: 0, SBC: 1, SS1: 2, SS2: 3, RS1:4
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     stopMode: number,
@@ -770,25 +782,25 @@ export type LocalZonePropertyTcpSlfStopMode = {
 
 /**
  * Information on overriding tool orienation limit.
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalZonePropertyToolOrientation = {
     /**
      * Whether to override.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    override: 0|1,
+    override: 0 | 1,
     /**
      * The direction by which the tool direction limit is based.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     direction: ThreeNumArray,
     /**
      * limit angle.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     angle: number
@@ -796,25 +808,25 @@ export type LocalZonePropertyToolOrientation = {
 
 /**
  * Information on the sphere shape.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeSphere = {
     /**
      * Sphere Information
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     sphere: {
         /**
          * The center of shpere
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         center: Point3D;
         /**
          * The radius of shpere
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         radius: number;
@@ -823,38 +835,38 @@ export type SafetyZoneShapeSphere = {
 
 /**
  * Information on the cylinder shape
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeCylinder = {
     /**
      * Cylinder Information.
      * The axial direction of the cylinder is the Z-axis of the reference coordinate system.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cylinder: {
         /**
          * The center of cylinder.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         center: Point2D;
         /**
          * The radius of cylinder.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         radius: number;
         /**
          * Height of the base of the cylinder.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         lowerZ: number;
         /**
          * Height of the top of the cylinder
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         upperZ: number;
@@ -864,49 +876,49 @@ export type SafetyZoneShapeCylinder = {
 /**
  * Information on the cuboid shape
  * Each axis of the cuboid is the same as the axis of the reference coordinate system (AABB)
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeCuboid = {
     /**
      * Cuboid information.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cuboid: {
         /**
          * The x-value of the box lowest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         lowerX: number;
         /**
          * The y-value of the box lowest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         lowerY: number;
         /**
          * The z-value of the box lowest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         lowerZ: number;
         /**
          * The x-value of the box highest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         upperX: number;
         /**
          * The y-value of the box highest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         upperY: number;
         /**
          * The z-value of the box highest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         upperZ: number;
@@ -915,37 +927,37 @@ export type SafetyZoneShapeCuboid = {
 
 /**
  * Information on the titled cuboid shape.(OBB)
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeTiltedCuboid = {
     /**
      * The tilted cuboid information.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     obb: {
         /**
          * A point on the edge of the box.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         origin: Point3D;
         /**
          * The edge point in the width direction relative to the origin.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         pointAlongUAxis: Point3D;
         /**
          * The edge point in the length direction relative to the origin.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         pointAlongVAxis: Point3D;
         /**
          * The edge point in the height direction relative to the origin.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         pointAlongWAxis: Point3D;
@@ -955,44 +967,44 @@ export type SafetyZoneShapeTiltedCuboid = {
 /**
  * Information on the Spation space surrounded by multiple planes.
  * The normal direction of each plane is perpendicular to the Z axis of the reference coordinate.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeMultiPlane = {
     /**
      * Multiple plane information
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     multiPlane: {
         /**
          * Whether each plane is used (validity). Up to 6.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         validPlane: number[];
         /**
          * Information of the planes. Up to 6
          * The plane is defined by a straight line parallel to the XY-plane of the reference coordinate system.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         plane: Line2D[];
         /**
          * The z-value of the plane lowest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         lowerZ: number;
         /**
          * The z-value of the plane heighest point.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         upperZ: number;
         /**
          * A point in a valid space. Used to determine where a valid space is.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         spacePoint: Point2D;
@@ -1001,31 +1013,31 @@ export type SafetyZoneShapeMultiPlane = {
 
 /**
  * Information on the capsule shape.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShapeCapsule = {
     /**
      * Capsule information.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     capsule: {
         /**
          * The central point 1 of the hemisphere in the capsule shape.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         center1: Point3D;
         /**
          * The central point 2 of the hemisphere in the capsule shape.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         center2: Point3D;
         /**
          * The radius of spheres and a cylinder.
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         radius: number;
@@ -1034,43 +1046,43 @@ export type SafetyZoneShapeCapsule = {
 
 /**
  * Information on the shape of safety zone.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZoneShape = {
     /**
      * The reference coordinate of the shape. base: 0, world: 2
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     reference: 0 | 2;
     /**
      * Shape type.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     shapeType: SafetyZoneShapeType;
     /**
      * Information on the shape.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     shapeData:
-        | SafetyZoneShapeSphere
-        | SafetyZoneShapeCylinder
-        | SafetyZoneShapeCuboid
-        | SafetyZoneShapeTiltedCuboid
-        | SafetyZoneShapeMultiPlane
-        | SafetyZoneShapeCapsule;
+    | SafetyZoneShapeSphere
+    | SafetyZoneShapeCylinder
+    | SafetyZoneShapeCuboid
+    | SafetyZoneShapeTiltedCuboid
+    | SafetyZoneShapeMultiPlane
+    | SafetyZoneShapeCapsule;
     /**
      * Nearmiss distance
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     margin: number;
     /**
      * Whether to use the inside or outside of the geometry. 0:inside, 1:outside
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     validSpace: 0 | 1;
@@ -1078,19 +1090,19 @@ export type SafetyZoneShape = {
 
 /**
  * The line in the 2-dimensions
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type Line2D = {
     /**
      * The first position.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     point1: Point2D,
     /**
      * The second position.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     point2: Point2D
@@ -1098,25 +1110,25 @@ export type Line2D = {
 
 /**
  * The point in the 3-dimensions.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type Point3D = {
     /**
      * X-value.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     x: number,
     /**
      * Y-value
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     y: number,
     /**
      * Z-value
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     z: number
@@ -1124,81 +1136,33 @@ export type Point3D = {
 
 /**
  * The point in the 2-dimensions
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type Point2D = {
     /**
      * X-value
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     x: number,
     /**
      * Y-value
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     y: number,
 }
 
 /**
- * Information on the trigger signal of the conveyor
- * It belongs to the basic environmental information for interworking the conveyor and the robot.
- * @api-version 1
- * @user
- */
-export type TriggerSignal = {
-    /**
-     * External trigger signal number.
-     * @api-version 1
-     * @user
-     */
-    channelNo: 0|1,
-    /**
-     * Triggering edge type. Falling: 0, Rising: 1
-     * @api-version 1
-     * @user
-     */
-    channelType: 0|1,
-    /**
-     * The trigger signal latency. (second)
-     * @api-version 1
-     * @user
-     */
-    delayTime: number
-}
-
-/**
- * When the conveyor and the robot are interworked through digital output, it is used to set information about it.
- * @api-version 1
- * @user
- */
-export type ConveyorRobotDigitalOut = {
-    /**
-     * Channel number. -1:not use. 0~15:use
-     * @api-version 1
-     * @user
-     */
-    channelNo: -1|0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15,
-    /**
-     * Channel state.
-     * @api-version 1
-     * @user
-     */
-    channelState: 0|1
-}
-
-
-/**
  * The information on the flange version.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FlangeVersion = {
     /**
      * Flange hardware version. (0xFF: old, Mseries: 0xBE, Aseries: 0xDE) {@link FlangeHardwareVersion}
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     flangeHardwareVersion: number
@@ -1206,38 +1170,38 @@ export type FlangeVersion = {
 
 /**
  * Information on the ethernet ip.
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EthernetIpData = {
     /**
      * General purpose register type. 0 : bit, 1 : int, 2 : float
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gprType: number,
     /**
      * General purpose register address
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gprAddress: number,
     /**
      * Whether it is an input or an output.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    portType: 0|1,
+    portType: 0 | 1,
     /**
      * data
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: string
 }
 /**
  * Information on the Industrial Ethernet.
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type IEData = EthernetIpData;
@@ -1246,42 +1210,42 @@ export type IEData = EthernetIpData;
  * This is an enumeration type constant that refers to the authority of the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const AuthorityState = {
     /**
      * Received a request to transfer a control authority.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REQUEST: 0,
     /**
      * Denied to request to transfer a control authority.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DENY: 1,
     /**
      * Granted a control authority.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     GRANT: 2,
     /**
      * Loss a control authority.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOSS: 3,
     /**
      * Transferring a control authority.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TRANSFERRING: 4
@@ -1303,14 +1267,14 @@ export type AuthorityState = typeof AuthorityState[keyof typeof AuthorityState];
  *      - SafeStop2: Pause after stop
  *      - STO: Safe Torque Off, status of inverter power off
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotState = {
     /**
      * Not connected with Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DISCONNECTED: -1,
@@ -1318,7 +1282,7 @@ export const RobotState = {
      * This is a state of automatic entrance of T/P application, and is an initialization condition for the setting of various parameters.
      * (T/P 어플리케이션에 의해서 자동으로 진입하는 상태로 각종 파라미터 설정을 위한 초기화 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INITIALIZING: 0,
@@ -1326,14 +1290,14 @@ export const RobotState = {
      * This is an operable basis state, and is a command standby state.
      * (운용 가능한 기본 상태 지령 대기 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STANDBY: 1,
     /**
      * A command operation state that is automatically converted while the robot is moving after the receipt of commands. Once moving is done, the state is automatically converted into a command standby state.
      * (지령 대기 상태에서 지령 수신 후 동작시 자동으로 전환되는 지령 동작 상태임. 동작 완료시 자동 지령 대기 상태로 전환됨)
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MOVING: 2,
@@ -1341,7 +1305,7 @@ export const RobotState = {
      * This is a robot pause mode caused by functional and operational error, and is a servo off state (a state in which motor and brake power is cut off after control pause).
      * (기능 및 동작 오류로 인한 로봇 정지 모드로, 서보 오프 상태(제어 정지 후 모터 및 브레이크 전원을 차단한 상태))
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_OFF: 3,
@@ -1349,7 +1313,7 @@ export const RobotState = {
      * Direct teaching state.
      * (직접교시 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TEACHING: 4,
@@ -1357,7 +1321,7 @@ export const RobotState = {
      * This is a robot pause mode caused by functional and operational error, and is a safety stop state (a state in which only control pause was executed, and a temporary program pause state in the case of automatic mode).
      * (기능 및 동작 오류로 인한 로봇 정지 모드로, 안전 정지 상태(제어 정지만 수행한 상태, 자동모드인 경우 프로그램 일시 정지 상태))
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_STOP: 5,
@@ -1365,7 +1329,7 @@ export const RobotState = {
      * Emergency stop state.
      * (비상 정지 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EMERGENCY_STOP: 6,
@@ -1373,7 +1337,7 @@ export const RobotState = {
      * Homing Mode State (hardware-based array state of robot).
      * (홈밍 모드 상태(로봇을 하드웨어적으로 정렬하는 상태))
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HOMMING: 7,
@@ -1381,7 +1345,7 @@ export const RobotState = {
      * Recovery mode state for moving robot into the operation range when that robot has stopped due to errors such as getting out of robot operation range.
      * (로봇 구동 범위 초과 등과 같은 오류로 인한 로봇 정지시, 구동 범위 이내로 이동시키기 위한 복구 모드 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RECOVERY: 8,
@@ -1389,7 +1353,7 @@ export const RobotState = {
      * A state in which conversion into recovery mode is needed due to getting out of robot operation range, although it is the same as the eSTATE_SAFE_STOP state.
      * (eSTATE_SAFE_STOP 상태와 동일하나, 로봇 구동 범위 초과로 인해 복구 모드로 전환해야 하는 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_STOP2: 9,
@@ -1397,7 +1361,7 @@ export const RobotState = {
      * A state in which conversion into recovery mode is needed due to getting out of robot operation range, although it is the same as the eSTATE_SAFE_OFF state.
      * (eSTATE_SAFE_OFF 상태와 동일하나, 로봇 구동 범위 초과로 인해 복구 모드로 전환해야 하는 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_OFF2: 10,
@@ -1405,28 +1369,28 @@ export const RobotState = {
      * Update state.
      * (업데이트 시작상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UPDATE: 11,
     /**
      * Reservation used.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESERVED1: 12,
     /**
      * Reservation used.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESERVED2: 13,
     /**
      * Reservation used.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESERVED3: 14,
@@ -1434,7 +1398,7 @@ export const RobotState = {
      * State for initialization after boot-up of robot controller It is converted into the initialization state by the T/P application.
      * (로봇제어기 부트업이후 초기화를 위한 대기 상태임. T/P 어플리케이션에 의해 초기화 상태로 전환됨)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     POWER_ON_STANDBY: 15
@@ -1448,21 +1412,21 @@ export type RobotState = typeof RobotState[keyof typeof RobotState];
  * This is an enumeration type constant that power off target.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const PowerManageTarget = {
     /**
      * Safety board Power off(include inverter, controller)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SAFETYBOARD: 0,
     /**
      * Controller Power off
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DRCF: 1
@@ -1476,28 +1440,28 @@ export type PowerManageTarget = typeof PowerManageTarget[keyof typeof PowerManag
  * This is an enumeration type constant that power manage type.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const PowerManageType = {
     /**
      * Power OFF
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     POWER_OFF: 0,
     /**
      * Restart
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RESTART: 1,
     /**
      * Program close
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     PROGRAM_CLOSE: 2
@@ -1511,7 +1475,7 @@ export type PowerManageType = typeof PowerManageType[keyof typeof PowerManageTyp
  * This is an enumeration type constant that refers to the operation mode of the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotMode = {
@@ -1519,7 +1483,7 @@ export const RobotMode = {
      * Manual Mode.
      * Manual mode is the mode to perform single motion such as jog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MANUAL: 0,
@@ -1527,14 +1491,14 @@ export const RobotMode = {
      * Automatic Mode.
      * Auto mode is the mode to automatically perform motion program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AUTONOMOUS: 1,
     /**
      * Measurement Mode (currently not supported).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MEASURE: 2
@@ -1548,53 +1512,53 @@ export type RobotMode = typeof RobotMode[keyof typeof RobotMode];
  * Safety Stop 상태에서 Stanby 상태로 전환하기 위한 입력모드 정보
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyStopType = {
     /**
      * 지령 입력( 버튼? )
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BUTTON_INPUT: 0,
     /**
      * IO 입력
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     IO_INPUT: 1,
     /**
      * Nudge 입력
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NUDGE_INPUT_SS2: 2,
     /**
      * Nudge 입력(DRL) 사용안함 <확인필요>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NUDGE_INPUT_DRL: 3,
     /**
      * Nudge 불가 (단독작업 공간)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NUDGE_INPUT_UNAVAILABLE_BY_ZONE: 4,
     /**
      * Nudge 불가 (특이점)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NUDGE_INPUT_UNAVAILABLE_BY_SINGULAR: 5
-}as const;
+} as const;
 /**
  * @ignore
  */
@@ -1605,14 +1569,14 @@ export type SafetyStopType = typeof SafetyStopType[keyof typeof SafetyStopType];
  * (로봇 제어기의 안전 모드 정보를 의미하는 열거형 상수)
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyMode = {
     /**
      * Not connected with Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DISCONNECTED: -1,
@@ -1620,7 +1584,7 @@ export const SafetyMode = {
      * Manual Mode
      * (수동 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MANUAL: 0,
@@ -1628,7 +1592,7 @@ export const SafetyMode = {
      * Auto Mode
      * (자동 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AUTO: 1,
@@ -1636,7 +1600,7 @@ export const SafetyMode = {
      * Recovery Mode
      * (복구 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RECOVERY: 2,
@@ -1644,7 +1608,7 @@ export const SafetyMode = {
      * Backdrive Mode
      * (백드라이브 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BACK_DRIVE: 3,
@@ -1652,7 +1616,7 @@ export const SafetyMode = {
      * Measure Mode
      * (측정 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MEASURING: 4,
@@ -1660,7 +1624,7 @@ export const SafetyMode = {
      * Initial Mode
      * (초기 모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INITIAL: 5
@@ -1675,7 +1639,7 @@ export type SafetyMode = typeof SafetyMode[keyof typeof SafetyMode];
  * (로봇 제어기의 안전 모드 설정의 실행 모드)
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const SafetyModeEvent = {
@@ -1683,7 +1647,7 @@ export const SafetyModeEvent = {
      * Enter
      * (진입)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     ENTER: 0,
@@ -1691,7 +1655,7 @@ export const SafetyModeEvent = {
      * Execution
      * (실행)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     MOVE: 1,
@@ -1699,7 +1663,7 @@ export const SafetyModeEvent = {
      * Complete
      * (완료)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     STOP: 2
@@ -1713,147 +1677,147 @@ export type SafetyModeEvent = typeof SafetyModeEvent[keyof typeof SafetyModeEven
  * Status of Safety Board
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const SafetyState = {
     /**
      * Not connected with Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DISCONNECTED: -1,
     /**
      * 시작
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     BOOT_UP: 0,
     /**
      * 초기화모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     INITIAL: 1,
     /**
      * 정지상태(브레이크, 모터전원해제)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SAFETY_STO: 2,
     /**
      * 정지상태(브레이크, 모터전원인가)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SAFETY_SOS: 3,
     /**
      * 수동모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     JOG_HOMMING_SOS: 4,
     /**
      * 수동모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     JOG_HOMMING_MOVE: 5,
     /**
      * 직접교시 모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     HAND_GUIDE_MOVE: 6,
     /**
      * 복구모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RECOVERY_SOS: 7,
     /**
      * 복구모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RECOVERY_MOVE: 8,
     /**
      * 백드라이브 모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RECOVERY_BACK_DRIVE: 9,
     /**
      * 복구모드 직접교시 모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RECOVERY_HAND_GUIDE_MOVE: 10,
     /**
      * 자동모드(DRL실행모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     STANDARD_WORKSPACE_SOS: 11,
     /**
      * 자동모드(DRL실행모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     STANDARD_WORKSPACE_MOVE: 12,
     /**
      * 자동모드(DRL실행모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     COLLABORATIVE_WORKSPACE_SOS: 13,
     /**
      * 자동모드(DRL실행모드)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     COLLABORATIVE_WORKSPACE_MOVE: 14,
     /**
      * 충돌 감시 무효 지역
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     COLLISION_OFF_RUN: 15,
     /**
      * 측정모드
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     AUTO_MEASURE_RUN: 16,
     /**
      * 자동모드(DRL 실행모드, 대기 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     AUTO_JOG_HOMMING_SOS: 17,
     /**
      * 자동모드(DRL 실행모드, 교시 상태)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     AUTO_JOG_HOMMING_MOVE: 18
@@ -1867,28 +1831,28 @@ export type SafetyState = typeof SafetyState[keyof typeof SafetyState];
  * This is an enumeration type constant that refers to the operation system of the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotSystem = {
     /**
      * Not connected with Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DISCONNECTED: -1,
     /**
      * Actual Robot System
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REAL: 0,
     /**
      * Virtual Robot System
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     VIRTUAL: 1,
@@ -1902,25 +1866,25 @@ export type RobotSystem = typeof RobotSystem[keyof typeof RobotSystem];
  * Ethernet ip general purpose register data type.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const EthernetIpGprDataType = {
     /**
      * Bit
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BIT: 0,
     /**
      * Integer
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INT: 1,
     /**
      * Float
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FLOAT: 2
@@ -1929,7 +1893,7 @@ export const EthernetIpGprDataType = {
  * Industrial Ethernet general purpose register data type.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const IEGprDataType = EthernetIpGprDataType;
@@ -1946,49 +1910,49 @@ export type IEGprDataType = typeof IEGprDataType[keyof typeof IEGprDataType];
  * This is an enumeration type constant that refers to the GPIO digital input/output terminal installed in the edge of the robot, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioFlangeDigitalIndex = {
     /**
      * Robot Edge GPIO No. 1 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_1: 0,
     /**
      * Robot Edge GPIO No. 2 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_2: 1,
     /**
      * Robot Edge GPIO No. 3 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_3: 2,
     /**
      * Robot Edge GPIO No. 4 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_4: 3,
     /**
      * Robot Edge GPIO No. 5 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_5: 4,
     /**
      * Robot Edge GPIO No. 6 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_6: 5
@@ -2002,21 +1966,21 @@ export type GpioFlangeDigitalIndex = typeof GpioFlangeDigitalIndex[keyof typeof 
  * 로봇 제어기의 컨트롤 박스에 장착된 GPIO 아날로그 입출력 단자를 의미하는 열거형 상수
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioControlBoxAnalogIndex = {
     /**
      * Control box analog GPIO input/output port No.1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_1: 0,
     /**
      * Control box analog GPIO input/output port No.2
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_2: 1
@@ -2030,21 +1994,21 @@ export type GpioControlBoxAnalogIndex = typeof GpioControlBoxAnalogIndex[keyof t
  * An enumerated constant indicating the input/output type of the GPIO digital input/output port installed in the control box of the robot controller.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioDigitalType = {
     /**
      * PNP
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PNP: 0,
     /**
      * NPN
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NPN: 1,
@@ -2058,21 +2022,21 @@ export type GpioDigitalType = typeof GpioDigitalType[keyof typeof GpioDigitalTyp
  * An enumerated constant indicating the input/output type of the GPIO analog input/output port installed in the control box of the robot controller.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioAnalogType = {
     /**
      * 전류 입출력
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CURRENT: 0,
     /**
      * 전압 입출력
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     VOLTAGE: 1,
@@ -2086,7 +2050,7 @@ export type GpioAnalogType = typeof GpioAnalogType[keyof typeof GpioAnalogType];
  * The enumerated constants representing the version of the flange.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const FlangeHardwareVersion = {
@@ -2095,7 +2059,7 @@ export const FlangeHardwareVersion = {
      * A/E Series: Digital Input 2, Digital Output 2, RS-485 1, Supply Voltage 24V
      * M/H Series: Digital Input 6, Digital Output 6, Supply Voltage 24V
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     OLD: 0xFF,
@@ -2103,7 +2067,7 @@ export const FlangeHardwareVersion = {
      * NEW version flange for M/H
      * Digital Input 4, Digital Output 4, Analog Input 4/RS-485 2, Supply Voltage 0V, 12V, 24V
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MH: 0xBE,
@@ -2111,7 +2075,7 @@ export const FlangeHardwareVersion = {
      * NEW version flange for A/E
      * Digital Input 2, Digital Output 2, Analog Input 2/RS-485 1, Supply Voltage 0V, 12V, 24V
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     AE: 0xDE,
@@ -2125,21 +2089,21 @@ export type FlangeHardwareVersion = typeof FlangeHardwareVersion[keyof typeof Fl
  * An enumerated constant indicating the input type of the GPIO analog input port installed in the flange.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const FlangeAnalogPinMode = {
     /**
      * RS485
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RS485: 0,
     /**
      * Anlog
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ANALOG: 1,
@@ -2154,21 +2118,21 @@ export type FlangeAnalogPinMode = typeof FlangeAnalogPinMode[keyof typeof Flange
  * An enumerated constant representing the interrupt type of the digital port on the robot flange.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const FlangeInterlockServoOff = {
     /**
      * Maintaining power voltage & digital output.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MAINTAIN: 0,
     /**
      * Switch the power voltage & digital output to 0V and revert to the last state when ‘Servo On’.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SWITCH: 1,
@@ -2182,21 +2146,21 @@ export type FlangeInterlockServoOff = typeof FlangeInterlockServoOff[keyof typeo
  * An enumerated constant representing the interrupt type of the digital port on the robot flange.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const FlangeInterlockInterrupted = {
     /**
      * Maintaining power voltage & digital output.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MAINTAIN: 0,
     /**
      * Switch the power voltage & digital output to 0V and revert to the last state when reset.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SWITCH: 1,
@@ -2210,35 +2174,35 @@ export type FlangeInterlockInterrupted = typeof FlangeInterlockInterrupted[keyof
  * Enumerated constant representing flange-mounted GPIO analog input/output terminals
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioFlangeAnalogIndex = {
     /**
      * Flange analog GPIO input/output port No.1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_1: 0, // GPIO 1번 입출력 포트
     /**
      * Flange analog GPIO input/output port No.2
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_2: 1, // GPIO 2번 입출력 포트
     /**
      * Flange analog GPIO input/output port No.3
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_3: 2, // GPIO 3번 입출력 포트
     /**
      * Flange analog GPIO input/output port No.4
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_4: 3, // GPIO 4번 입출력 포트
@@ -2252,21 +2216,21 @@ export type GpioFlangeAnalogIndex = typeof GpioFlangeAnalogIndex[keyof typeof Gp
  * The type of Digital IO port
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioTypeIndex = {
     /**
      * Connect DigitalIO to Control Box port
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CONTROLLER: 0,
     /**
      * Connect DigitalIO to Flange port
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FLANGE: 1
@@ -2280,147 +2244,147 @@ export type GpioTypeIndex = typeof GpioTypeIndex[keyof typeof GpioTypeIndex];
  * This is an enumeration type constant that refers to the GPIO digital input/output terminal installed in the control box of the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioControlBoxDigitalIndex = {
     /**
      * Control Box GPIO No. 1 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_1: 0,
     /**
      * Control Box GPIO No. 2 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_2: 1,
     /**
      * Control Box GPIO No. 3 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_3: 2,
     /**
      * Control Box GPIO No. 4 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_4: 3,
     /**
      * Control Box GPIO No. 5 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_5: 4,
     /**
      * Control Box GPIO No. 6 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_6: 5,
     /**
      * Control Box GPIO No. 7 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_7: 6,
     /**
      * Control Box GPIO No. 8 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_8: 7,
     /**
      * Control Box GPIO No. 9 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_9: 8,
     /**
      * Control Box GPIO No. 10 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_10: 9,
     /**
      * Control Box GPIO No. 11 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_11: 10,
     /**
      * Control Box GPIO No. 12 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_12: 11,
     /**
      * Control Box GPIO No. 13 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_13: 12,
     /**
      * Control Box GPIO No. 14 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_14: 13,
     /**
      * Control Box GPIO No. 15 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_15: 14,
     /**
      * Control Box GPIO No. 16 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_16: 15,
     /**
      * Control Box GPIO No. 17 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_17: 16,
     /**
      * Control Box GPIO No. 18 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_18: 17,
     /**
      * Control Box GPIO No. 19 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_19: 18,
     /**
      * Control Box GPIO No. 20 Input/Output Port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INDEX_20: 19,
@@ -2434,21 +2398,21 @@ export type GpioControlBoxDigitalIndex = typeof GpioControlBoxDigitalIndex[keyof
  * The enumaration of the flange serial port id.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioFlangePortIndex = {
     /**
      * X1 Serial port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     X1: 1,
     /**
      * X2 Serial port.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     X2: 2
@@ -2462,28 +2426,28 @@ export type GpioFlangePortIndex = typeof GpioFlangePortIndex[keyof typeof GpioFl
  * GPIO digital output signal voltage.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const GpioDigitalVoltage = {
     /**
      * 0 voltage
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     VOLTAGE_0: 0,
     /**
      * 12 voltage
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     VOLTAGE_12: 12,
     /**
      * 24 voltage
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     VOLTAGE_24: 24,
@@ -2497,52 +2461,59 @@ export type GpioDigitalVoltage = typeof GpioDigitalVoltage[keyof typeof GpioDigi
  * Doosan robot series
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotSeries = {
     /**
      * Unkonwn Series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNKNOWN: 0,
     /**
      * M series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     M_SERIES: 1,
     /**
      * H series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     H_SERIES: 2,
     /**
      * A series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A_SERIES: 3,
     /**
      * AS series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AS_SERIES: 4,
     /**
      * E series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     E_SERIES: 5,
+    /**
+     * P series
+     *
+     * @apiVersion 4
+     * @user
+     */
+    P_SERIES: 6,
 } as const;
 /**
  * @ignore
@@ -2553,43 +2524,46 @@ export type RobotSeries = typeof RobotSeries[keyof typeof RobotSeries];
  * This is an enumeration type constant that refers to the motion pause type that can stop the motion control when motion is controlled in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const StopType = {
     /**
      * Internal reservation used.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @deprecated This stop type is not supported. Use QUICK or SLOW instead.
      */
     QUICK_STO: 0,
     /**
      * Quick Stop (maintenance of motion trajectory).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     QUICK: 1,
     /**
      * Slow Stop (maintenance of motion trajectory).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SLOW: 2,
     /**
      * Emergency Stop.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @deprecated This stop type is not supported. Use QUICK or SLOW instead.
      */
     HOLD: 3,
     /**
      * Emergency Stop.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @deprecated This stop type is not supported. Use QUICK or SLOW instead.
      */
     EMERGENCY: 3
 } as const;
@@ -2602,24 +2576,24 @@ export type StopType = typeof StopType[keyof typeof StopType];
  * This is an enumeration type constant that refers to the coordinate space controlling robot in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotSpace = {
     /**
      * Joint Space.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     JOINT: 0,
     /**
      * Task Space.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    TASK:1
+    TASK: 1
 } as const;
 /**
  * @ignore
@@ -2630,24 +2604,38 @@ export type RobotSpace = typeof RobotSpace[keyof typeof RobotSpace];
  * Pattern Type.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const PatternType = {
     /**
      * Snake pattern Type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SNAKE: 0,
     /**
      * Zigzag pattern Type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    ZIGZAG:1
+    ZIGZAG: 1,
+    /**
+     * Rhombus Snake pattern Type.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    RHOMBUS_SNAKE: 2,
+    /**
+     * Rhombus Zigzag pattern Type.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    RHOMBUS_ZIGZAG: 3
 } as const;
 /**
  * @ignore
@@ -2658,28 +2646,28 @@ export type PatternType = typeof PatternType[keyof typeof PatternType];
  * This is an enumeration type constant that refers to the termination reason when the program is terminated in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ProgramStopCause = {
     /**
      * Normal Program Termination
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NORMAL: 0,
     /**
      * Forced Program Termination
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FORCE: 1,
     /**
      * Program Termination Caused by Inside/Outside Errors
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR: 2,
@@ -2693,42 +2681,42 @@ export type ProgramStopCause = typeof ProgramStopCause[keyof typeof ProgramStopC
  * This is an enumeration type constant that refers to the execution state of program in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ProgramState = {
     /**
      * Program Waiting State
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NONE: 0,
     /**
      * Program Playing State
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PLAY: 1,
     /**
      * Program Stopped State
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STOP: 2,
     /**
      * Program Paused State
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HOLD: 3,
     /**
      * Program Cancelled State
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CANCELLED: 4,
@@ -2742,21 +2730,21 @@ export type ProgramState = typeof ProgramState[keyof typeof ProgramState];
  * This is an enumeration type constant that refers to the save mode of drl program in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ProgramSaveMode = {
     /**
      * Delete program
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DELETE: 0,
     /**
      * Save program
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAVE: 1,
@@ -2770,21 +2758,21 @@ export type ProgramSaveMode = typeof ProgramSaveMode[keyof typeof ProgramSaveMod
  * This is an enumeration type constant that refers to the motion pause type that can stop the motion control when motion is controlled in the robot controller, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ProgramStopType = {
     /**
      * Slow Stop (maintenance of motion trajectory)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SLOW: 0,
     /**
      * Quick Stop (maintenance of motion trajectory)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     QUICK: 1,
@@ -2797,14 +2785,14 @@ export type ProgramStopType = typeof ProgramStopType[keyof typeof ProgramStopTyp
 /**
  * This is a type that refers to the program execution line information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ProgramExecuteLine = {
     /**
      * Line number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     lineNumber: number,
@@ -2812,7 +2800,7 @@ export type ProgramExecuteLine = {
      * Elapse time (second)
      * This value is the time information for the execution of the line starting from the start of the program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     elapseTime: number,
@@ -2820,7 +2808,7 @@ export type ProgramExecuteLine = {
      * DRL file name
      * If main program is running, then this value is set as '<string>', otherwise (sub program) DRL file name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     fileName: string
@@ -2830,28 +2818,28 @@ export type ProgramExecuteLine = {
  * Enumeration constants that mean each axis of the robot based on the workspace coordinate system in the robot controller.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const TaskAxis = {
     /**
      * X-direction of the coordinate
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     X: 0,
     /**
      * Y-direction of the coordinate
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     Y: 1,
     /**
      * Z-direction of the coordinate
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     Z: 2,
@@ -2865,45 +2853,45 @@ export type TaskAxis = typeof TaskAxis[keyof typeof TaskAxis];
  * Enumeration constants that mean each axis of the robot based on the joint space coordinate system in the robot controller.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const JointAxis = {
     /**
      * 1-st joint
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_1: 0,
     /**
      * 2-nd joint
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_2: 1,
     /**
      * 3-th joint
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_3: 2,
     /**
      * 4-th joint
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_4: 3,
     /**
      * 5-th joint
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_5: 4,
     /**
      * 6-th joint
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AXIS_6: 5
@@ -2918,91 +2906,91 @@ export type JointAxis = typeof JointAxis[keyof typeof JointAxis];
  * Enumeration constants that mean jog axis.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const JogAxis = {
     /**
      * J1 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J1: 1,
     /**
      * J2 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J2: 2,
     /**
      * J3 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J3: 3,
     /**
      * J4 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J4: 4,
     /**
      * J5 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J5: 5,
     /**
      * J6 Axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     J6: 6,
     /**
      * X-axis translation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     TX: 1,
     /**
      * Y-axis translation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     TY: 2,
     /**
      * Z-axis translation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     TZ: 3,
     /**
      * X-axis rotation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     RX: 4,
     /**
      * Y-axis rotation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     RY: 5,
     /**
      * Z-axis rotation of TCP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     RZ: 6,
@@ -3017,21 +3005,21 @@ export type JogAxis = typeof JogAxis[keyof typeof JogAxis];
  * Internal and external enumerated constants when querying controller IP.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const SystemIpUsage = {
     /**
      * IP address for internal use in the controller
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     INTERNAL: 0,
     /**
      * IP address for external use in the controller
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     EXTERNAL: 1,
@@ -3045,21 +3033,21 @@ export type SystemIpUsage = typeof SystemIpUsage[keyof typeof SystemIpUsage];
  * dhcp, static enumeration constant when looking up the controller IP.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const SystemIpType = {
     /**
      * Use the controller's ip as dhcp
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DHCP: 0,
     /**
      * Using the controller's IP as static
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     STATIC: 1,
@@ -3073,46 +3061,46 @@ export type SystemIpType = typeof SystemIpType[keyof typeof SystemIpType];
  * reference coordinate enumerated value
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const CoordinateSystem = {
     /**
      * Robot base
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BASE: 0,
     /**
      * Tool
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TOOL: 1,
     /**
      * World
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     WORLD: 2,
     /**
      * 1-st user coordinate.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     USER: 101,
     /**
      * The minimum id of user coordinate. (Range: 101 ~ 200)
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     USER_MIN: 101,
     /**
      * The maximum id of user coordinate. (Range: 101 ~ 200)
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     USER_MAX: 200,
@@ -3126,21 +3114,21 @@ export type CoordinateSystem = typeof CoordinateSystem[keyof typeof CoordinateSy
  * Information on modbus.
  * It is used to set values for Modbus communication.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ModbusInfo = {
     /**
      * A unique symbol of Modbus communication for which you want to set a value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     symbol: string,
     /**
      * Value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerValue: number,
@@ -3149,21 +3137,21 @@ export type ModbusInfo = {
 /**
  * The list of modbus data.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ModbusDataList = {
     /**
      * The number of data in the list.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     count: number,
     /**
      * data list.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerList: ModbusData[]
@@ -3172,21 +3160,21 @@ export type ModbusDataList = {
 /**
  * Serial port list and connected device information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SerialPortData = {
     /**
      * Port name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     serialPort: string,
     /**
      * Device name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     name: string
@@ -3195,21 +3183,21 @@ export type SerialPortData = {
 /**
  * Information on the serial port of the controller.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SerialPortList = {
     /**
      * The number of data in the list.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     count: number,
     /**
      * Serial port data. up to 100.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     serialList: SerialPortData[]
@@ -3218,98 +3206,98 @@ export type SerialPortList = {
 /**
  * Information on the modbus data.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ModbusData = {
     /**
      * Modbus datat type. 0:TCP, 1:RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    type: 0|1,
+    type: 0 | 1,
     /**
      * The unique symbol of the modbus
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     symbol: string,
     /**
      * IP address. Used for TCP
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ipAddress: string,
     /**
      * Serial port name. Used for RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     serialPort: string,
     /**
      * TCP port. Used for TCP
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     portIndex: number,
     /**
      * Slave id. used for RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     slaveId: number,
     /**
      * Baud rate. used for RTU.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    baudrate: 1200|2400|4800|9600|19200|38400|57600|115200,
+    baudrate: 1200 | 2400 | 4800 | 9600 | 19200 | 38400 | 57600 | 115200,
     /**
      * Byte size. used for RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     byteSize: number,
     /**
      * Parity bit. One of N, O, E. used for RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    parityBit: "N"|"O"|"E",
+    parityBit: "N" | "O" | "E",
     /**
      * Stop bit. used for RTU
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopBit: number,
     /**
      * I/O Type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerType: number,
     /**
      * Register address.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerIndex: number,
     /**
      * Register value for writable modbus type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerValue: number
@@ -3318,79 +3306,79 @@ export type ModbusData = {
 /**
  * Robot joint brake control for non-motorized control
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type ControlBrake = {
     /**
      * Target joint to control brake (0~5: specific joint, 6: All joint)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    targetAxis: JointAxis|6,
+    targetAxis: JointAxis | 6,
     /**
      * Brake active state control 0:off 1:on
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    value: 0|1,
+    value: 0 | 1,
 }
 
 /**
  * System ip address.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SystemIpAddress = {
     /**
      * Current IP address usage status Internal:0, External:1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     usage: SystemIpUsage,
     /**
      * Current IP address setting status dhcp:0, static:1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ipType: SystemIpType,
     /**
      * Host ip address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     hostIp: string,
     /**
      * Subnet mask address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     subnetMask: string,
     /**
      * Default gateway address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gateway: string,
     /**
      * Primary dns address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     primaryDNS: string,
     /**
      * Secondary dns address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     secondaryDNS: string,
@@ -3400,56 +3388,56 @@ export type SystemIpAddress = {
  * data type of targetExternalForceMonitoring monitorable variable
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ExternalForceMonitoringData = {
     /**
      * target 0:Base coordinate, 1:Tool coordinate, 2:World coordinate, 3:Active user coordinate, 101~200:User coordinate
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     target: number,
     /**
      * X element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     x: number,
     /**
      * Y element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     y: number,
     /**
      * Z element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     z: number,
     /**
      * RX element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     rx: number,
     /**
      * RY element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ry: number,
     /**
      * RZ element of external force
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     rz: number,
@@ -3459,35 +3447,35 @@ export type ExternalForceMonitoringData = {
  * 로봇 제어기에서 등록할 수 있는 모드버스 레지스터 타입에 관한 열거형 상수
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ModbusRegisterType = {
     /**
      * Dircrete Input
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DISCRETE_INPUTS: 0,
     /**
      * Coils
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COILS: 1,
     /**
      * Input Register
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INPUT_REGISTER: 2,
     /**
      * Holding Register
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HOLDING_REGISTER: 3
@@ -3497,54 +3485,53 @@ export const ModbusRegisterType = {
  */
 export type ModbusRegisterType = typeof ModbusRegisterType[keyof typeof ModbusRegisterType];
 
-
 /**
  * Enumeration constant for Modbus register type that can be registered in robot controller including multi function
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export const ExtendModbusRegisterType = {
+export const ExtendModbusRegisterType = {
     /**
      * Dircrete Input
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     DISCRETE_INPUTS: 0,
     /**
      * Coils
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     COILS: 1,
     /**
      * Input Register
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INPUT_REGISTER: 2,
     /**
      * Holding Register
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     HOLDING_REGISTER: 3,
     /**
      * Multiple Coils
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MULTIPLE_COILS_FC15: 4,
     /**
      * Multiple Holding Register
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MULTIPLE_HOLDING_REGISTERS_FC16: 5,
@@ -3557,21 +3544,21 @@ export type ExtendModbusRegisterType = typeof ExtendModbusRegisterType[keyof typ
 /**
  * Robot Install Posture Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ConfigInstallPose = {
     /**
      * Robot slope on ground [°]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gradient: Number,
     /**
      * Robot rotation angle [°]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     rotation: Number
@@ -3580,111 +3567,44 @@ export type ConfigInstallPose = {
 /**
  * Calibration information for JTS sensors.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type JtsParameterData = {
     /**
      * Offset of the six axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     offset: SixNumArray,
     /**
      * Scale of the six axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     scale: SixNumArray
 }
 
 /**
- * Information on the conveyor coordinate and pulse calculation.
- *
- * @api-version 1
- * @user
- */
-export type ConveyorCoordinateCalculationResult = {
-    /**
-     * Conveyor Coordinate
-     *
-     * @api-version 1
-     * @user
-     */
-    coordinate: SixNumArray,
-    /**
-     * Count per distance (mm/pulse or deg/pulse)
-     *
-     * @api-version 1
-     * @user
-     */
-    distance2Count: number,
-}
-
-/**
- * Information on the conveyor distance
- *
- * @api-version 1
- * @user
- */
-export type ConveyorDistanceCalculationResult = {
-    /**
-     * Conveyor speed (mm/s or deg/s)
-     *
-     * @api-version 1
-     * @user
-     */
-    speed: number,
-    /**
-     * Minimum distance (mm or degree)
-     *
-     * @api-version 1
-     * @user
-     */
-    minDistance: number,
-    /**
-     * Watch window distance (mm or degree)
-     *
-     * @api-version 1
-     * @user
-     */
-    watchWindowDistance: number,
-    /**
-     * Maximum distance (mm or degree)
-     *
-     * @api-version 1
-     * @user
-     */
-    maxDistance: number,
-    /**
-     * Sync out distance (mm or degree)
-     *
-     * @api-version 1
-     * @user
-     */
-    syncOutDistance: number,
-}
-
-/**
  * Information on the calculated tcp
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpCoordinateCalculationResult = {
     /**
      * Error (mm)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     error: number,
     /**
      * Flange to TCP.
      *₩
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcp: SixNumArray
@@ -3693,38 +3613,37 @@ export type TcpCoordinateCalculationResult = {
 /**
  * Information on the calculated tool data.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type MeasureToolResponse = {
     /**
      * Weight
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     weight: number,
     /**
      * Center of gravity.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cog: ThreeNumArray
 }
 
-
 /**
  * Information of 3PE Switch Setting.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type Pos3EnableSwitch = {
     /**
      * Whether to use 3 Position Eanble switch.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     enable: boolean,
@@ -3732,7 +3651,7 @@ export type Pos3EnableSwitch = {
     /**
      * 3PE Switch state. deactivate(0), activate(1)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     state: number
@@ -3742,49 +3661,49 @@ export type Pos3EnableSwitch = {
  * Digital signal active level
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const DigitalSignalActiveLevel = {
     /**
      * Low edge. (~ 2.8)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOW_EDGED_LEGACY: 0,
     /**
      * High edge. (~ 2.8)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HIGH_EDGED_LEGACY: 1,
     /**
      * Low edge (2.8 ~)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOW_EDGED: 2,
     /**
      * High edge (2.8 ~)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HIGH_EDGED: 3,
     /**
      * Low level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOW_LEVELED: 4,
     /**
      * High level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HIGH_LEVELED: 5,
@@ -3797,21 +3716,21 @@ export type DigitalSignalActiveLevel = typeof DigitalSignalActiveLevel[keyof typ
 /**
  * Information on the IO mapping function in the remote mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ConfigIoFunction = {
     /**
      * Port index.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    portIndex: -1|0|1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19,
+    portIndex: -1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19,
     /**
      * Digital signal active level
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     level: DigitalSignalActiveLevel
@@ -3821,35 +3740,35 @@ export type ConfigIoFunction = {
  * Enumeration constant for the size of data to be transmitted during serial communication
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ByteSize = {
     /**
      * 5 bits
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FIVEBITES: 5,
     /**
      * 6 bits
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SIXBITS: 6,
     /**
      * 7 bits
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SEVENBITS: 7,
     /**
      * 8 bits `default`
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EIGHTBITS: 8,
@@ -3863,42 +3782,42 @@ export type ByteSize = typeof ByteSize[keyof typeof ByteSize];
  * Enumeration constant for the size of data to be transmitted during flange serial communication
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const FlangeByteSize = {
     /**
      * 5 bits
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FIVEBITS: 5,
     /**
      * 6 bits
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SIXBITS: 6,
     /**
      * 7 bits
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SEVENBITS: 7,
     /**
      * 8 bits `default`
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     EIGHTBITS: 8,
     /**
      * 9 bits
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NINEBITS: 9,
@@ -3911,53 +3830,53 @@ export type FlangeByteSize = typeof FlangeByteSize[keyof typeof FlangeByteSize];
 /**
  * GPIO digital port setting information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
-export type GpioPort ={
+export type GpioPort = {
     /**
      * I/O Port index
      * Control box digital input(20 ports), digital output (16 ports), Robot Arm Digital Output (6 ports) 0~5
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-     index: number,
-     /**
-      * Output setting - If it is a digital port, only 0 and 1 are possible
-      *
-      * @api-version 1
-      * @user
-      */
-     value: number
+    index: number,
+    /**
+     * Output setting - If it is a digital port, only 0 and 1 are possible
+     *
+     * @apiVersion 1
+     * @user
+     */
+    value: number
 }
 
 /**
  * Enumeration constant for parityBit check in serial communication
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ParityCheck = {
     /**
      * None `default`
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NONE: 0,
     /**
      * Even
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EVEN: 1,
     /**
      * Odd
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ODD: 2,
@@ -3971,21 +3890,21 @@ export type ParityCheck = typeof ParityCheck[keyof typeof ParityCheck];
  * Enumeration constant for stopBit indicating the end of frame during serial communication
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const StopBit = {
     /**
      * 1 bit `default`
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ONE: 1,
     /**
      * Two bit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TWO: 2,
@@ -3999,52 +3918,52 @@ export type StopBit = typeof StopBit[keyof typeof StopBit];
  * Shape data for safety zone.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyZoneShapeType = {
     /**
      * Shpere
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SPHERE: 0,
     /**
      * Cylinder
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CYLINDER: 1,
     /**
      * Cuboid
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CUBOID: 2,
     /**
      * Tilted Cuboid
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    TILTED_CUBOID:3,
+    TILTED_CUBOID: 3,
     /**
      * Multiple plane
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    MULTI_PLNAE:4,
+    MULTI_PLNAE: 4,
     /**
      * Capsule
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    CAPSULE:5
+    CAPSULE: 5
 
 } as const;
 /**
@@ -4053,38 +3972,73 @@ export const SafetyZoneShapeType = {
 export type SafetyZoneShapeType = typeof SafetyZoneShapeType[keyof typeof SafetyZoneShapeType];
 
 /**
+ * Shape data for tool.
+ *
+ * @enum
+ * @apiVersion 3
+ * @user
+ */
+export const ToolShapeType = {
+    /**
+     * Sphere
+     *
+     * @apiVersion 3
+     * @user
+     */
+    SPHERE: 0,
+    /**
+     * Capsule
+     *
+     * @apiVersion 3
+     * @user
+     */
+    CAPSULE: 1,
+    /**
+     * Cuboid
+     *
+     * @apiVersion 3
+     * @user
+     */
+    CUBOID: 2
+} as const;
+/**
+ * @ignore
+ */
+export type ToolShapeType = typeof ToolShapeType[keyof typeof ToolShapeType];
+
+/**
  * Protective stop 시 이후 작업을 설정하기 위한 열거형 상수
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ReleaseMode = {
     /**
      * 프로그램 정지
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STOP: 0,
     /**
      * 프로그램 재개
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESUME: 1,
     /**
      * 안전 정지 해제
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RELEASE: 2,
     /**
      * Interlock Reset
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESET: 3
@@ -4097,21 +4051,21 @@ export type ReleaseMode = typeof ReleaseMode[keyof typeof ReleaseMode];
 /**
  * TCP Communication Type
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const TcpCommunicationType = {
     /**
      * Server
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SERVER: 1,
     /**
      * Client
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CLIENT: 2
@@ -4124,63 +4078,63 @@ export type TcpCommunicationMode = typeof TcpCommunicationType[keyof typeof TcpC
 /**
  * TCP Communication Server Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpCommunicationServerInfo = {
     /**
-     * Communication Mode
+     * Communication Mode {@link TcpCommunicationMode}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     mode: TcpCommunicationMode,
     /**
      * Port id
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     portIndex: number
     /**
      * Time out
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     timeout: number
     /**
      * Connected client count.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     clientConnectedNumber: number
     /**
      * Process id.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pidProcessId: number
     /**
      * Client ID
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     clientId: number[]
     /**
      * IP Address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ipAddress: string
     /**
      * Unique ID
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     uniqueId: number
@@ -4189,28 +4143,28 @@ export type TcpCommunicationServerInfo = {
 /**
  * TCP Communication Client Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpCommunicationClientInfo = {
     /**
      * Client ID
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     clientId: number,
     /**
      * Port id
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     portIndex: number
     /**
      * IP Address
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ipAddress: string
@@ -4219,49 +4173,49 @@ export type TcpCommunicationClientInfo = {
 /**
  * Serial Communication Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SerialCommunicationConfig = {
     /**
      * Serial port
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     serialPort: string,
     /**
      * Baudrate.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     baudrate: number,
     /**
      * Parity check.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     parityBit: ParityCheck,
     /**
      * Byte size.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     byteSize: ByteSize,
     /**
      * Stop bits
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopBit: StopBit,
     /**
      * Timeout
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     timeout: number,
@@ -4271,35 +4225,35 @@ export type SerialCommunicationConfig = {
 /**
  * Flange Serial Communication Information
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type FlangeSerialCommunicationConfig = {
     /**
      * Baudrate.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     baudrate: number,
     /**
      * Parity check. {@link ParityCheck}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     parityBit: ParityCheck,
     /**
      * Byte Size. {@link FlangeByteSize}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     byteSize: FlangeByteSize,
     /**
      * Stop bits {@link StopBit}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     stopBit: StopBit
@@ -4309,35 +4263,35 @@ export type FlangeSerialCommunicationConfig = {
  * Types of user input.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const UserInputType = {
     /**
      * integer type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INT: 0,
     /**
      * float type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FLOAT: 1,
     /**
      * string type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STRING: 2,
     /**
      * boolean type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BOOL: 3
@@ -4351,28 +4305,28 @@ export type UserInputType = typeof UserInputType[keyof typeof UserInputType];
  * Level of user popup.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const UserPopupLevel = {
     /**
      * Message level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MESSAGE: 0,
     /**
      * Warning level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     WARNING: 1,
     /**
      * Alarm level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ALARM: 2
@@ -4386,21 +4340,21 @@ export type UserPopupLevel = typeof UserPopupLevel[keyof typeof UserPopupLevel];
  * Button type of user popup.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const UserPopupButtonType = {
     /**
      * Resume and Stop button.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESUME_AND_STOP: 0,
     /**
      * OK button.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     OK: 1
@@ -4414,28 +4368,28 @@ export type UserPopupButtonType = typeof UserPopupButtonType[keyof typeof UserPo
  * Level of alarm log.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const AlarmLogLevel = {
     /**
      * Message level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MESSAGE: 1,
     /**
      * Warning level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     WARNING: 2,
     /**
      * Alarm level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ALARM: 3
@@ -4449,7 +4403,7 @@ export type AlarmLogLevel = typeof AlarmLogLevel[keyof typeof AlarmLogLevel];
  * Category of alarm log.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const AlarmLogCategory = {
@@ -4457,28 +4411,28 @@ export const AlarmLogCategory = {
      * Control framework
      *
      * @enum
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CONTROL_FRAMEWORK: 1,
     /**
      * Control algorithm
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CONTROL_ALGORITHM: 2,
     /**
      * Inverter.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INVERTER: 4,
     /**
      * Safety
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFETY_CONTROLLER: 5
@@ -4492,21 +4446,21 @@ export type AlarmLogCategory = typeof AlarmLogCategory[keyof typeof AlarmLogCate
  * 로봇 제어기의 속도 모드 상수
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SpeedMode = {
     /**
      * Normal speed mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NORMAL_MODE: 0,
     /**
      * Reduced speed mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REDUCED_MODE: 1
@@ -4520,70 +4474,70 @@ export type SpeedMode = typeof SpeedMode[keyof typeof SpeedMode];
  * Types of solution space.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SolutionSpace = {
     /**
      * Shoulder: Lefty, Elbow: Below, Wrist: No Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_0: 0,
     /**
      * Shoulder: Lefty, Elbow: Below, Wrist: Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_1: 1,
     /**
      * Shoulder: Lefty, Elbow: Above, Wrist: No Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_2: 2,
     /**
      * Shoulder: Lefty, Elbow: Above, Wrist: Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_3: 3,
     /**
      * Shoulder: Righty, Elbow: Below, Wrist: No Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_4: 4,
     /**
      * Shoulder: Righty, Elbow: Below, Wrist: Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_5: 5,
     /**
      * Shoulder: Righty, Elbow: Above, Wrist: No Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_6: 6,
     /**
      * Shoulder: Righty, Elbow: Above, Wrist: Flip
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TYPE_7: 7,
     /**
      * Auto.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TYPE_AUTO: 255
@@ -4599,21 +4553,21 @@ export type SolutionSpace = typeof SolutionSpace[keyof typeof SolutionSpace];
  * Types of Cockpit.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const CockpitType = {
     /**
      * 5 buttons cockpit.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FIVE_BUTTONS: 0,
     /**
      * 6 buttons cockpit.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SIX_BUTTONS: 1
@@ -4624,24 +4578,73 @@ export const CockpitType = {
 export type CockpitType = typeof CockpitType[keyof typeof CockpitType];
 
 /**
+ * Types of singular handling mode.
+ *
+ * @enum
+ * @apiVersion 4
+ * @user
+ */
+export const SingularHandlingMode = {
+    /**
+     * Generates motion while stably avoiding singularities.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    DAMPED_LEAST_SQUARES: 0,
+    /**
+     * Generates motion by calculating the position of each waypoint and the corresponding robot posture during motion.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ANALYTIC_INVERSE_KINEMATICS: 1,
+    /**
+     * Generates a trajectory by stably avoiding singularities within the allowable joint speed range in specific singularity ranges.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ADAPTIVE_VELOCITY: 2,
+    /**
+     * Minimizes the movement of the 4-axis to limit excessive wrist movements during palletizing motion.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    PALLETIZING: 3,
+    /**
+     * A mode used when operating jogging in the P3020 model.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    PALLETIZING_JOG: 4
+} as const;
+/**
+ * @ignore
+ */
+export type SingularHandlingMode = typeof SingularHandlingMode[keyof typeof SingularHandlingMode];
+
+/**
  * 용접 조건 조정 구간 정보
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 // export const WeldingAdjustAvailableStatus = {
 //     /**
 //      * 조정 불가 구간
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     ADJUST_UNAVAILABLE: 0,
 //     /**
 //      * 조정 가능 구간
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     ADJUST_AVAILABLE: 1
@@ -4655,35 +4658,35 @@ export type CockpitType = typeof CockpitType[keyof typeof CockpitType];
 //  * 용접 상태 정보
 //  *
 //  * @enum
-//  * @api-version 1
+//  * @apiVersion 1
 //  * @user
 //  */
 // export const WeldingStatus = {
 //     /**
 //      * 비용접
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     NOT_WELDING: 0,
 //     /**
 //      * 용접 (정상)
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     WELDING: 1,
 //     /**
 //      * 용접 (이상)
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     ERROR: 9,
 //     /**
 //      * 모의 용접 (dry-run)
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     DRY_RUN: 99
@@ -4697,21 +4700,21 @@ export type CockpitType = typeof CockpitType[keyof typeof CockpitType];
 //  * Welding Machine communication state.
 //  *
 //  * @enum
-//  * @api-version 1
+//  * @apiVersion 1
 //  * @user
 //  */
 // export const WeldingCommunicationState = {
 //     /**
 //      * Offline.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     OFFLINE: 0,
 //     /**
 //      * Online.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     ONLINE: 1
@@ -4725,42 +4728,42 @@ export type CockpitType = typeof CockpitType[keyof typeof CockpitType];
 //  * Ethernet / IP Slave communication state.
 //  *
 //  * @enum
-//  * @api-version 1
+//  * @apiVersion 1
 //  * @user
 //  */
 // export const WeldingSlaveCommunicationState = {
 //     /**
 //      * EIP Slave Offline.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     EIP_SLAVE_OFFLINE: 0,
 //     /**
 //      * Master Online.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     MASTER_ONLINE: 1,
 //     /**
 //      * Robot data Online.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     ROBOT_DATA_ONLINE: 2,
 //     /**
 //      * Interface Incomplete.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     INTERFACE_INCOMPLETE: 3,
 //     /**
 //      * Welding Machine Online.
 //      *
-//      * @api-version 1
+//      * @apiVersion 1
 //      * @user
 //      */
 //     WELDING_MACHINE_ONLINE: 4
@@ -4773,77 +4776,77 @@ export type CockpitType = typeof CockpitType[keyof typeof CockpitType];
 /**
  * Modbus slave coil information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EthernetIpMonitoringModbusCoil = {
     /**
      * Controlbox digital input 1~20 (coil 0 ~ 19) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ctrlDigitalInput: TwentyNumArray,
     /**
      * Controlbox digital output 1~16 (coil 16 ~ 31) read/write
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ctrlDigitalOutput: SixteenNumArray,
     /**
      * Tool digital input 1~6 (coil 32 ~ 37) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolDigitalInput: SixNumArray,
     /**
      * Tool digital output 1~6 (coil 38 ~ 43) read/write
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolDigitalOutput: SixNumArray,
     /**
      * Servo on robot (col 260) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     servoOnRobot: number,
     /**
      * Emergency Stopped (col 261) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     emergencyStopped: number,
     /**
      * Safety Stopped (col 262) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyStopped: number,
     /**
      * Direct teach button pressed (col 263) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     directTeachButtonPress: number,
     /**
      * Power button pressed (col 264) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     powerButtonPress: number,
     /**
      * Safety stopped requireing recovery mode (col 265) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyStoppedRequiredRecoveryMode: number,
@@ -4852,7 +4855,7 @@ export type EthernetIpMonitoringModbusCoil = {
 /**
  * Modbus slave coil information
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type IEMonitoringModbusCoil = EthernetIpMonitoringModbusCoil
@@ -4860,287 +4863,289 @@ export type IEMonitoringModbusCoil = EthernetIpMonitoringModbusCoil
 /**
  * Modbus slave register information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EthernetIpMonitoringModbusRegister = {
     /**
      * Controlbox digital input 1~20 (H Reg 0) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ctrlDigitalInput: TwentyNumArray,
     /**
      * Controlbox digital output 1~16 (H Reg 1) read/write
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ctrlDigitalOutput: SixteenNumArray,
     /**
      * Controlbox analog input 1 (H Reg 4) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogInput1: number,
     /**
      * Controlbox analog input 1 type (H Reg 5) read/write
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogInput1Type: number,
     /**
      * Controlbox analog input 2 (H Reg 6) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogInput2: number,
     /**
      * Controlbox analog input 2 type (H Reg 7) read/write
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogInput2Type: number,
     /**
      * Controlbox analog output 1 (H Reg 16) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogOutput1: number,
     /**
      * Controlbox analog output 1 type (H Reg 17) read/write
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogOutput1Type: number,
     /**
      * Controlbox analog output 2 (H Reg 18) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogOutput2: number,
     /**
      * Controlbox analog output 2 type (H Reg 19) read/write
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlAnalogOutput2Type: number,
     /**
      * Tool digital input 1~6 (H Reg 21) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolDigitalInput: SixNumArray,
     /**
      * Tool digital output 1~6 (H Reg 22) write only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolDigitalOutput: SixNumArray,
     /**
      * Tool analog intput 1 (H Reg 23) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInput1: number,
     /**
      * The type of tool analog intput 1 (H Reg 24) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInputType1: number,
     /**
      * Tool analog intput 2 (H Reg 25) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInput2: number,
     /**
      * The type of tool analog intput 2 (H Reg 26) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInputType2: number,
     /**
      * The type of tool analog intput 3 (H Reg 27) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInput3: number,
     /**
      * The type of tool analog intput 3 (H Reg 28) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInputType3: number,
     /**
      * The type of tool analog intput 4 (H Reg 29) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInput4: number,
     /**
      * The type of tool analog intput 4 (H Reg 30) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolAnalogInputType4: number,
     /**
      * Tool voltage output level (H Reg 31) read only
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     toolVoltageOutputLevel: number,
     /**
-     * General pupose 16bit register (size 128) (H Reg 128~255) read/write
+     * General pupose 16bit register
+     * - 0 ~ 127 : (H Reg 128~255) read/write
+     * - 128 ~ 639 : (H Reg 600~1111) read/write
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gpr: number[],
     /**
      * Controller major version (H Reg 256) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlMajorVer: number,
     /**
      * Controller minor version (H Reg 257) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlMinorVer: number,
     /**
      * Controller patch version (H Reg 258) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ctrlPatchVer: number,
     /**
      * Robot state (H Reg 259) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     robotState: number,
     /**
      * Servo on robot (H Reg 260) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     servoOnRobot: number,
     /**
      * Emergency Stopped (H Reg 261) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     emergencyStopped: number,
     /**
      * Safty Stopped (H Reg 262) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyStopped: number,
     /**
      * Direct teach button pressed (H Reg 263) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     directTeachButtonPressed: number,
     /**
      * Servo on robot (H Reg 264) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     powerButtonPressed: number,
     /**
      * Joint position (H Reg 270~275) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointPosition: SixNumArray,
     /**
      * Joint velocity (H Reg 280~285) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointVelocity: SixNumArray,
     /**
      * Joint Motor Current (H Reg 290~295) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointMotorCurrent: SixNumArray,
     /**
      * Joint Motor Temperature (H Reg 300~305) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointMotorTemp: SixNumArray,
     /**
      * Joint Torque (H Reg 310~315) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointTorque: SixNumArray,
     /**
      * Task Position (H Reg 400~405) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     taskPosition: SixNumArray,
     /**
      * Task Velocity (H Reg 410~415) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     taskVelocity: SixNumArray,
     /**
      * Tool offset length (H Reg 420~425) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     toolOffsetLength: SixNumArray,
     /**
      * Task external force (H Reg 430~435) read only
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     taskExternalForce: SixNumArray,
@@ -5148,106 +5153,251 @@ export type EthernetIpMonitoringModbusRegister = {
 /**
  * Modbus slave register information
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type IEMonitoringModbusRegister = EthernetIpMonitoringModbusRegister
 
 /**
- * General purpose data
+ * General purpose register data (If set to {@link EtherNetIPMode.MONITORING_GPR} or {@link EtherNetIPMode.GPR})
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EthernetIpMonitoringGpr = {
     /**
-     * General pulpose data (size 464)
+     * General purpose register data
+     * @returns {number[]} An array with 464 elements
+     * 0-7 : bit input register(0-63), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
+     * 8-103 : integer input register(0-23)
+     * 104-199 : float input register(0-23)
+     * 200-231 : bit input register(0-255), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
+     * 232-239 : bit output register(0-63), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
+     * 240-335 : integer output register(0-23)
+     * 336-431 : float output register(0-23)
+     * 432-463 : bit output register(0-255), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    gpr: number[]
+    gpr: number[],
+    /**
+     * bit input register(0-63) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitInputRegister: boolean[],
+    /**
+     * integer input register(0-23) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    integerInputRegister: number[],
+    /**
+     * float input register(0-23) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    floatInputRegister: number[],
+    /**
+     * bit output register(0-63) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitOutputRegister: boolean[],
+    /**
+     * integer output register(0-23) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    integerOutputRegister: number[],
+    /**
+     * float output register(0-23) (If set to {@link EtherNetIPMode.MONITORING_GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    floatOutputRegister: number[],
+    /**
+     * bit input register(0-255) (If set to {@link EtherNetIPMode.GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitOnlyInputRegister: boolean[],
+    /**
+     * bit output register(0-255) (If set to {@link EtherNetIPMode.GPR})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitOnlyOutputRegister: boolean[],
 };
 
 /**
- * General purpose data
+ * General purpose register data (If set to {@link EtherNetIPMode.MONITORING_GPR} or {@link EtherNetIPMode.GPR})
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type IEMonitoringGpr = EthernetIpMonitoringGpr;
 
 /**
- * Ethernet ip monitoring data
+ * General purpose register data (If set to {@link EtherNetIPMode.GPR_EXPAND})
  *
- * @api-version 1
+ * @apiVersion 4
  * @user
+ */
+export type IEMonitoringGprExpand = {
+    /**
+     * General purpose register data
+     * @returns {number[]} An array with 992 elements
+     * 0-95 : bit input register(0-767), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
+     * 96-295 : integer input register(0-199)
+     * 296-495 : float input register(0-199)
+     * 496-591 : bit output register(0-767), Each element is represented in decimal format, so to find the bit position, it must be converted to binary format.
+     * 592-791 : integer output register(0-199)
+     * 792-991 : float output register(0-199)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    gpr: number[],
+    /**
+     * bit input register(0-767) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitInputRegister: boolean[],
+    /**
+     * integer input register(0-199) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    integerInputRegister: number[],
+    /**
+     * float input register(0-199) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    floatInputRegister: number[],
+    /**
+     * bit output register(0-767) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    bitOutputRegister: boolean[],
+    /**
+     * integer output register(0-199) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    integerOutputRegister: number[],
+    /**
+     * float output register(0-199) (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    floatOutputRegister: number[],
+};
+
+/**
+ * Monitoring data for Modbus, Industrial Ethernet Slave
+ *
+ * @apiVersion 1
+ * @user
+ * @deprecated Use {@link IEMonitoring} instead.
  */
 export type EthernetIpMonitoring = {
     /**
-     * Modbus coil
+     * Modbus coil data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     mbusCoil: EthernetIpMonitoringModbusCoil,
     /**
-     * Modbus register
+     * Modbus register data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     mbusHoldingRegister: EthernetIpMonitoringModbusRegister,
     /**
-     * General pulpose data
+     * General purpose register data (If set to {@link EtherNetIPMode.MONITORING_GPR} or {@link EtherNetIPMode.GPR})
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    industrialEthernetGPR: EthernetIpMonitoringGpr
+    industrialEthernetGPR: EthernetIpMonitoringGpr,
+    /**
+     * General purpose register data (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ethernetIPGPRExpand: IEMonitoringGprExpand
 }
 
 /**
  * IndustrialEthernet monitoring data
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type IEMonitoring = {
     /**
      * Modbus coil
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     mbusCoil: IEMonitoringModbusCoil,
     /**
      * Modbus register
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     mbusHoldingRegister: IEMonitoringModbusRegister,
     /**
-     * General pulpose data
+     * General purpose register data (If set to {@link EtherNetIPMode.MONITORING_GPR} or {@link EtherNetIPMode.GPR})
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    industrialEthernetGPR: IEMonitoringGpr
+    industrialEthernetGPR: IEMonitoringGpr,
+    /**
+     * General purpose register data (If set to {@link EtherNetIPMode.GPR_EXPAND})
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ethernetIPGPRExpand: IEMonitoringGprExpand
 }
 
 /**
  * Robot Task space pose.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TaskPose = {
     /**
      * Robot Task space pose. (X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose: SixNumArray,
@@ -5255,26 +5405,24 @@ export type TaskPose = {
     /**
      * Solution space index.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetSolutionSpace: SolutionSpace
 }
 
-
-
 /**
  * Robot pose expression type.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export const OrientationType = {
+export const OrientationType = {
     /**
      * (x,y,z,rz1,ry,rz2)
      * RotZ*RotY*RotZ
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     EULER_ZYZ: 0,
@@ -5282,7 +5430,7 @@ export type TaskPose = {
      * (x,y,z,rz,ry,rx)
      * RotZ*RotY*RotX
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     EULER_ZYX: 1,
@@ -5290,7 +5438,7 @@ export type TaskPose = {
      * (x,y,z,rx,ry,rz)
      * RotX*RotY*RotZ
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     EULER_XYZ: 2,
@@ -5298,32 +5446,32 @@ export type TaskPose = {
      * (x,y,z,rx,ry,rz)
      * RotZ*RotY*RotX
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FIXED_XYZ: 3,
     /**
-     * (x,y,z,vx,vy,vz,theta)
+     * (x,y,z,vx,vy,vz)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ROTVEC: 4,
     /**
      * (x,y,z,q0,q1,q2,q3)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     QUATERNION: 5,
     /**
      * using default orientation type. (EULER_ZYX)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NONE: 255,
-}as const;
+} as const;
 /**
  * @ignore
  */
@@ -5332,14 +5480,14 @@ export type OrientationType = typeof OrientationType[keyof typeof OrientationTyp
 /**
  * Manipulator pose
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export type ManipulatorPose = {
+export type ManipulatorPose = {
     /**
      * pose variables
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     pose: number[],
@@ -5347,7 +5495,7 @@ export type OrientationType = typeof OrientationType[keyof typeof OrientationTyp
     /**
      * solution space that determines robot pose
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     solutionSpace: SolutionSpace | 255;
@@ -5357,7 +5505,7 @@ export type OrientationType = typeof OrientationType[keyof typeof OrientationTyp
      * turn no that determines robot pose
      * if set 255. robot will move to the nearest target position.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     turnNo: number | 255;
@@ -5365,24 +5513,24 @@ export type OrientationType = typeof OrientationType[keyof typeof OrientationTyp
     /**
      * Orientation Type
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    orientationType:OrientationType;
+    orientationType: OrientationType;
 }
 
 
 /**
  * Safety Zone Type
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyZoneType = {
     /**
      * Space Limit Zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SPACE_LIMIT_ZONE: 0,
@@ -5390,35 +5538,35 @@ export const SafetyZoneType = {
      * Custom Zone
      * Custom zone includes all properties of Collaborative Zone, Crushing Prevention Zone, Collision Sensitivity Reduction Zone, and Tool Orientation Limit Zone.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CUSTOM_ZONE: 1,
     /**
      * Collaborative Zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLLABORATIVE_ZONE: 2,
     /**
      * Crushing Prevention Zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CRUSHING_PREVENTION_ZONE: 3,
     /**
      * Collision Sensitivity Reduction Zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLLISION_SENSITIVITY_REDUCTION_ZONE: 4,
     /**
      * Tool Orientation Limit Zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TOOL_ORIENTATION_LIMIT_ZONE: 5
@@ -5431,14 +5579,14 @@ export type SafetyZoneType = typeof SafetyZoneType[keyof typeof SafetyZoneType];
 /**
  * The received data of tcp server.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpCommunicationMonitoringData = {
     /**
      * The uniqueId of server socket.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     uniqueId: number,
@@ -5446,7 +5594,7 @@ export type TcpCommunicationMonitoringData = {
     /**
      * ID of the client that sent the data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     clientId: number,
@@ -5456,7 +5604,7 @@ export type TcpCommunicationMonitoringData = {
     /**
      * Total data length
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     totalLength: number,
@@ -5464,7 +5612,7 @@ export type TcpCommunicationMonitoringData = {
     /**
      * Current sequence no of data stream
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     currentSequenceNo: number,
@@ -5473,7 +5621,7 @@ export type TcpCommunicationMonitoringData = {
     /**
      * Last sequence no of data stream
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     endSequenceNo: number,
@@ -5481,7 +5629,7 @@ export type TcpCommunicationMonitoringData = {
     /**
      * The recieved data.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: Uint8Array
@@ -5489,7 +5637,7 @@ export type TcpCommunicationMonitoringData = {
 
 /**
  * authentication for paid app
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type StoreAuthenticationData = {
@@ -5498,17 +5646,131 @@ export type StoreAuthenticationData = {
     packageName: string
 };
 
+
+/**
+ * type annotation about module name and package name.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ModuleNameData = {
+    /**
+     * The name of the module
+     *
+     * @apiVersion 4
+     * @system
+     */
+    moduleName: string,
+
+    /**
+     * The name of the package
+     *
+     * @apiVersion 4
+     * @system
+     */
+    packageName: string,
+};
+
+
+/**
+ * information for module(package)'s latest version.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type LatestVersionData = {
+    /**
+     * The name of the module
+     *
+     * @apiVersion 4
+     * @system
+     */
+    moduleName: string,
+
+    /**
+     * The name of the package
+     *
+     * @apiVersion 4
+     * @system
+     */
+    packageName: string,
+
+    /**
+     * The latest version of the package.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    latestVersion: string,
+
+    /**
+     * The SDK version of the package.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    sdkVersion: string,
+};
+
+/**
+ * Information required for update.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type InputAboutModuleUpdateData = {
+    /**
+     * The name of the module
+     *
+     * @apiVersion 4
+     * @system
+     */
+    moduleName: string,
+
+    /**
+     * The name of the package
+     *
+     * @apiVersion 4
+     * @system
+     */
+    packageName: string,
+
+    /**
+     * Module's buyer account of user.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    buyerAccount: string | null,
+
+    /**
+     * Controller's serial number.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    serialNumber: string,
+
+    /**
+     * The target version to update the package.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    version: string
+};
+
 /**
  * Installed framework module package info.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FrameworkModulePackageInfo = {
     /**
      * Package name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     packageName: string,
@@ -5516,7 +5778,7 @@ export type FrameworkModulePackageInfo = {
     /**
      * package version
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     version: string,
@@ -5524,7 +5786,7 @@ export type FrameworkModulePackageInfo = {
     /**
      * List of modules in the package
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     moduleList: string[]
@@ -5533,231 +5795,231 @@ export type FrameworkModulePackageInfo = {
 /**
  * Framework module status
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const FrameworkModuleStatus = {
     /**
      * Not support framework module feature.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NOT_SUPPORT: -1,
     /**
      * Success
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SUCCESS: 0,
     /**
      * Failed caused by unknown error
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FAIL: 1,
     /**
      * Invalid unique id
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INVALID_UNIQUE_ID: 2,
     /**
      * Invalid execute file
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INVALID_EXECUTE_FILE: 3,
     /**
      * Time error
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     GET_TIME_ERROR: 4,
     /**
      * Failed to open semaphore
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     OPEN_SEMAPHORE_FAIL: 5,
     /**
      * Failed to install caused by package exist
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_PACKAGE_EXIST: 20,
     /**
      * Failed to install caused by download fail
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_DOWNLOAD_FAIL: 21,
     /**
      * Failed to install caused by package not found
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_PACKAGE_NOT_FOUND: 22,
     /**
      * Failed to install caused by wrong extension file
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_WRONG_EXTENSION_FILE: 23,
     /**
      * Failed to install caused by invalid manifest file
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_INVALID_MANIFEST_FILE: 24,
     /**
      * Failed to install caused by invalid package path
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALL_PACKAGE_PATH_INVALID: 25,
     /**
      * Failed to load caused by not installed
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_MODULE_NOT_INSTALL: 40,
     /**
      * Failed to load
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_MODULE_FAIL: 41,
     /**
      * Failed to load caused by init fail
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_MODULE_INIT_FAIL: 42,
     /**
      * Failed to load caused by not found
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_MODULE_NOT_FOUND: 43,
     /**
      * Failed to load caused already loaded
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_MODULE_ALREADY_LOADED: 44,
     /**
      * Failed to load caused not installed
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LOAD_PACKAGE_NOT_INSTALL: 45,
     /**
      * Failed to unload caused not installed
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNLOAD_MODULE_NOT_INSTALL: 60,
     /**
      * Failed to unload caused not not running
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNLOAD_MODULE_NOT_RUNNING: 61,
     /**
      * Failed to unload caused force kill
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNLOAD_MODULE_FORCE_KILL: 62,
     /**
      * Failed to delete caused invalid package name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DELETE_INVALID_PACKAGE_NAME: 80,
     /**
      * Failed to delete caused not installed
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DELETE_PACKAGE_NOT_INSTALL: 81,
     /**
      * Failed to delete caused running
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DELETE_PACKAGE_RUNNING: 82,
     /**
      * Failed to reload
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RELOAD_MODULE_FAIL: 100,
     /**
      * Failed to insert SQL
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SQL_INSERT_FAIL: 120,
     /**
      * Failed to delete SQL
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SQL_DELETE_FAIL: 121,
     /**
      * Failed to query SQL
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SQL_QUERY_FAIL: 122,
     /**
      * Installed folder empty
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALLED_FOLDER_EMPTY: 140,
     /**
      * Restore target package is not installed
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESTORE_PKG_INSTALLED_NOT_FOUND: 160,
     /**
      * Backup file for restore not found
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     RESTORE_BAK_FILE_NOT_FOUND: 161
@@ -5770,14 +6032,14 @@ export type FrameworkModuleStatus = typeof FrameworkModuleStatus[keyof typeof Fr
 /**
  * TCP Comm Result
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpCommunicationResult = {
     /**
      * return value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     result: number,
@@ -5785,31 +6047,136 @@ export type TcpCommunicationResult = {
     /**
      * unique id
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     uniqueId: number
 }
 
 /**
+ * Serial communication return status codes
+ *
+ * @enum
+ * @apiVersion 1
+ * @user
+ */
+export const SerialCommStatus = {
+    /**
+     * Operation successful
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SUCCESS: 0,
+    /**
+     * Operation failed
+     *
+     * @apiVersion 1
+     * @user
+     */
+    FAILED: 1,
+    /**
+     * Serial port already opened
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPENED: 50,
+    /**
+     * Not loaded
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_NOT_LOADED: 51,
+    /**
+     * No configuration for serial open
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_NO_CONFIG: 52,
+    /**
+     * Invalid port
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_PORT: 53,
+    /**
+     * Invalid baud rate
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_BAURATE: 54,
+    /**
+     * Invalid parity
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_PARITY: 55,
+    /**
+     * Invalid byte size
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_BYTESIZE: 56,
+    /**
+     * Invalid stop bits
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_STOPBITS: 57,
+    /**
+     * Invalid timeout
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_OPEN_INVALID_TIMEOUT: 58,
+    /**
+     * Unknown data for write
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_WRITE_UNKNOWN_DATA: 59,
+    /**
+     * Serial connection not found
+     *
+     * @apiVersion 1
+     * @user
+     */
+    SERIAL_CONNECTION_NOT_FOUND: 61,
+} as const;
+/**
+ * @ignore
+ */
+export type SerialCommStatus = typeof SerialCommStatus[keyof typeof SerialCommStatus];
+
+/**
  * Serial Comm Result
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SerialCommunicationResult = {
     /**
-     * return value
+     * Return status code {@link SerialCommStatus}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    result: number,
+    result: SerialCommStatus,
 
     /**
      * unique id
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     uniqueId: number
@@ -5818,84 +6185,84 @@ export type SerialCommunicationResult = {
 /**
  * System Version Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SystemVersionInfo = {
     /**
      * Package Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     package: string,
     /**
      * Smart TP Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     smartTp: string,
     /**
      * Controller Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     controller: string,
     /**
      * Interpreter Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     interpreter: string,
     /**
      * Inverter Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    inverter: SixNumArray,
+    inverter: [string, string, string, string, string, string],
     /**
      * SafetyBoard Version Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyBoard: string,
     /**
      * Robot Serial Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     robotSerial: string,
     /**
      * Robot Model Name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     robotModel: string,
     /**
      * JTS Board Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jtsBoard: string,
     /**
      * Flange Board Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     flangeBoard: string,
     /**
      * SVM Board Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     svmBoard: string,
@@ -5903,7 +6270,7 @@ export type SystemVersionInfo = {
     /**
      * System information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     system: string,
@@ -5911,7 +6278,7 @@ export type SystemVersionInfo = {
     /**
      * OS Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     os: string,
@@ -5919,7 +6286,7 @@ export type SystemVersionInfo = {
     /**
      * Process Button Enable
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     processButton: boolean,
@@ -5927,7 +6294,7 @@ export type SystemVersionInfo = {
     /**
      * FTS Enable
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     fts: boolean,
@@ -5935,7 +6302,7 @@ export type SystemVersionInfo = {
     /**
      * FTS Enable
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cockpit: CockpitType
@@ -5945,28 +6312,28 @@ export type SystemVersionInfo = {
  *  Connected robot type.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const RobotType = {
     /**
      * Not connected to Controller.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_CONNECTED: 0,
     /**
      * Connected to real robot.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     REAL: 1,
     /**
      * Connected to Dart-Simulator.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SIMULATOR: 2
@@ -5980,28 +6347,28 @@ export type RobotType = typeof RobotType[keyof typeof RobotType];
  * Enumeration constant for robot checksum state
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ChecksumState = {
     /**
      * state of matched normal & safety data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MATCHED_DATA: 0,
     /**
      * state of unmatched normal data state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNMATCHED_NORMAL_DATA: 1,
     /**
      * state of unmatched safety data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNMATCHED_SAFETY_DATA: 2,
@@ -6014,28 +6381,28 @@ export type ChecksumState = typeof ChecksumState[keyof typeof ChecksumState];
 /**
  * State of Mode Changed Callback
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export const ModeChangeState = {
+export const ModeChangeState = {
     /**
      * Enter recovery mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ENTER_RECOVERY_MODE: 0,
     /**
      * Enter backdrive mode
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ENTER_BACKDRIVE_MODE: 1,
     /**
      * Mode off
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MODE_OFF: 2,
@@ -6049,14 +6416,14 @@ export type ModeChangeState = typeof ModeChangeState[keyof typeof ModeChangeStat
 /**
  * enumulation of remote control command
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export const RemoteControlCommand = {
+export const RemoteControlCommand = {
     /**
      * unknown state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNKNOWN: 0,
@@ -6064,52 +6431,52 @@ export type ModeChangeState = typeof ModeChangeState[keyof typeof ModeChangeStat
     /**
      * servo on
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SERVO_ON: 1,
     /**
      * program start
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROGRAM_START: 2,
     /**
      * program stop
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    PROGRAM_STOP:3,
+    PROGRAM_STOP: 3,
     /**
      * program pause
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    PROGRAM_PAUSE:4,
+    PROGRAM_PAUSE: 4,
     /**
      * program resume
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    PROGRAM_RESUME:5,
+    PROGRAM_RESUME: 5,
     /**
      * power on
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    POWER_ON:6,
+    POWER_ON: 6,
     /**
      * power off
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    POWER_OFF:7,
+    POWER_OFF: 7,
 } as const;
 /**
  * @ignore
@@ -6120,119 +6487,119 @@ export type RemoteControlCommand = typeof RemoteControlCommand[keyof typeof Remo
  * Supported functions are different for each robot model.
  * A list of robot functions and whether they are supported.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export type RobotFeatureList = {
+export type RobotFeatureList = {
     /**
     * Whether the FTS sensor is present.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     FTS: boolean,
     /**
     * Whether the JTS sensor is present.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     JTS: boolean,
     /**
     * Whether the free motion type direct teaching is available
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     FreeTeaching: boolean,
     /**
     * Whether the constraints motion type direct teaching is available
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     ConstraintsTeaching: boolean,
     /**
     * Whether collision detection is possible.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     CollisionDetection: boolean,
     /**
     * Whether or not the installation posture measurement function is supported.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     MeasureInstallPose: boolean,
     /**
     * Whether or not the tool weight measurement function is supported.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     MeasureToolWeight: boolean,
     /**
     * Whether the friction coefficient measurement function is supported.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     MeasureFriction: boolean,
     /**
     * Whether nudge is supported
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     Nudge: boolean,
     /**
     * Whether cockpit is supported
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     Cockpit: boolean,
     /**
     * Whether force control is available
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     ForceControl: boolean,
     /**
     * Whether compliance control is available
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     ComplianceControl: boolean,
     /**
     * Whether the force monitoring is supported.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     ForceMonitoring: boolean,
     /**
     * Whether home mastering is needed
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     HomeMastering: boolean,
     /**
     * Whether it supports various installation postures.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     VariousInstallPose: boolean,
     /**
     * Whether to support gravity compensation function.
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     GravityCompensation: boolean
@@ -6241,59 +6608,59 @@ export type RemoteControlCommand = typeof RemoteControlCommand[keyof typeof Remo
 /**
 * Hardware specification
 *
-* @api-version 2
+* @apiVersion 2
 * @user
 */
 export type RobotHardwareSpecification = {
     /**
     * Maximum reach. (mm)
     *
-    * @api-version 2
+    * @apiVersion 2
     * @user
     */
     maxReach: number,
 
-     /**
-     * Maximum payload. (kg)
-     *
-     * @api-version 2
-     * @user
-     */
+    /**
+    * Maximum payload. (kg)
+    *
+    * @apiVersion 2
+    * @user
+    */
     payload: number,
 
-     /**
-     * Maximum payload when acceleration is limited (kg)
-     *
-     * @api-version 2
-     * @user
-     */
+    /**
+    * Maximum payload when acceleration is limited (kg)
+    *
+    * @apiVersion 2
+    * @user
+    */
     payloadWithAceelerationLimit: number,
 
-     /**
-     * Hardware limitations related to joint space.
-     *
-     * @api-version 2
-     * @user
-     */
+    /**
+    * Hardware limitations related to joint space.
+    *
+    * @apiVersion 2
+    * @user
+    */
     jointHardLimit: {
         /**
          * Minimum joint range (degree)
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         minRange: SixNumArray,
         /**
          * Maximum joint range (degree)
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         maxRange: SixNumArray,
         /**
          * Maximum joint velocity (degree/s)
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         maxVelocity: SixNumArray
@@ -6303,63 +6670,63 @@ export type RobotHardwareSpecification = {
 /**
  * List of measureFrictionValue Result
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FrictionValueResult = {
     /**
      * target Friction
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    result : SixNumArray,
+    result: SixNumArray,
 
     /**
      * Friction error
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    error : SixNumArray,
+    error: SixNumArray,
 
     /**
      * positive Speed Factor
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    positive : FourSixNumArray,
+    positive: FourSixNumArray,
 
     /**
      * negative Speed Factor
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    negative : FourSixNumArray,
+    negative: FourSixNumArray,
 
     /**
      * temperature
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    temperature : SixNumArray,
+    temperature: SixNumArray,
 }
 
 
 /**
  * Task data indicated by position and direction of each axis
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TaskPositionAndDirection = {
     /**
      * pose. X,Y,Z,RZ,RY,RX
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pose: SixNumArray,
@@ -6367,7 +6734,7 @@ export type TaskPositionAndDirection = {
     /**
      * Direction along X
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     directionX: ThreeNumArray,
@@ -6375,7 +6742,7 @@ export type TaskPositionAndDirection = {
     /**
      * Direction along Y
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     directionY: ThreeNumArray,
@@ -6383,7 +6750,7 @@ export type TaskPositionAndDirection = {
     /**
      * Direction along Z
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     directionZ: ThreeNumArray,
@@ -6392,51 +6759,236 @@ export type TaskPositionAndDirection = {
 /**
  * TCP pose w.r.t Base, World, and Active User coordinate systems
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TCPPoseInfo = {
     /**
      * TCP pose w.r.t Base
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     baseToTCP: TaskPositionAndDirection,
     /**
      * TCP pose w.r.t World
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     worldToTCP: TaskPositionAndDirection,
     /**
      * TCP pose w.r.t Active User
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     userToTCP: TaskPositionAndDirection,
 }
 
 /**
- * error handling error
+ * operator intervention appstate
  *
- * @api-version 2
+ * @apiVersion 4
  * @user
  */
- export const ErrorHandlingState = {
+export const OperatorInterventionAppState = {
+    /**
+     * IDLE
+     *
+     * @apiVersion 4
+     * @user
+     */
+    IDLE: 0,
+    /**
+     * RUNNING
+     *
+     * @apiVersion 4
+     * @user
+     */
+    RUNNING: 1,
+    /**
+     * MANGUIDING
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MANGUIDING: 2,
+    /**
+     * WELDING
+     *
+     * @apiVersion 4
+     * @user
+     */
+    WELDING: 4,
+} as const;
+/**
+ * @ignore
+ */
+export type OperatorInterventionAppState = typeof OperatorInterventionAppState[keyof typeof OperatorInterventionAppState];
+
+/**
+ * operator intervention motionState
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const OperatorInterventionMotionState = {
+    /**
+     * Before move along the path motion
+     *
+     * @apiVersion 4
+     * @user
+     */
+    BEFORE_MOVE_ALONG_THE_PATH: 0,
+    /**
+     * After move along the path motion
+     *
+     * @apiVersion 4
+     * @user
+     */
+    AFTER_MOVE_ALONG_THE_PATH: 1,
+} as const;
+/**
+ * @ignore
+ */
+export type OperatorInterventionMotionState = typeof OperatorInterventionMotionState[keyof typeof OperatorInterventionMotionState];
+
+/**
+ * operator intervention pausestate
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const OperatorInterventionPauseState = {
+    /**
+     * Pausing
+     *
+     * @apiVersion 4
+     * @user
+     */
+    PAUSING: 0,
+    /**
+     * Pause completed
+     *
+     * @apiVersion 4
+     * @user
+     */
+    PAUSE_COMPLETED: 1,
+} as const;
+/**
+ * @ignore
+ */
+export type OperatorInterventionPauseState = typeof OperatorInterventionPauseState[keyof typeof OperatorInterventionPauseState];
+
+
+/**
+ * operator intervention error
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const OperatorInterventionError = {
     /**
      * Normal
      *
-     * @api-version 2
+     * @apiVersion 4
+     * @user
+     */
+    NORMAL: 0,
+    /**
+     * joint error
+     *
+     * @apiVersion 4
+     * @user
+     */
+    JOINT_ERROR: 1,
+    /**
+     * task error
+     *
+     * @apiVersion 4
+     * @user
+     */
+    TASK_ERROR: 2,
+    /**
+     * joint, task error
+     *
+     * @apiVersion 4
+     * @user
+     */
+    JOINT_TASK_ERROR: 3,
+    /**
+     * move along the path offset error
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MOVE_ALONG_THE_PATH_OFFSET_ERROR: 4,
+    /**
+     * digital welding state
+     *
+     * @apiVersion 4
+     * @user
+     */
+    DIGITAL_WELDING: 5,
+    /**
+     * blending state
+     *
+     * @apiVersion 5
+     * @user
+     */
+    BLENDING: 6,
+} as const;
+/**
+ * @ignore
+ */
+export type OperatorInterventionError = typeof OperatorInterventionError[keyof typeof OperatorInterventionError];
+
+/**
+ * operator intervention state
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const OperatorInterventionState = {
+    /**
+     * Normal
+     *
+     * @apiVersion 4
      * @user
      */
     NORMAL: 0,
     /**
      * Error
      *
-     * @api-version 2
+     * @apiVersion 4
+     * @user
+     */
+    ERROR: 1,
+} as const;
+/**
+ * @ignore
+ */
+export type OperatorInterventionState = typeof OperatorInterventionState[keyof typeof OperatorInterventionState];
+
+/**
+ * error handling state
+ *
+ * @apiVersion 2
+ * @user
+ */
+export const ErrorHandlingState = {
+    /**
+     * Normal
+     *
+     * @apiVersion 2
+     * @user
+     */
+    NORMAL: 0,
+    /**
+     * Error
+     *
+     * @apiVersion 2
      * @user
      */
     ERROR: 1,
@@ -6449,21 +7001,21 @@ export type ErrorHandlingState = typeof ErrorHandlingState[keyof typeof ErrorHan
 /**
  * error handling mode
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export const ErrorHandlingMode = {
+export const ErrorHandlingMode = {
     /**
      * Normal
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NORMAL: 0,
     /**
      * Error
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     WELDING: 1,
@@ -6476,21 +7028,21 @@ export type ErrorHandlingMode = typeof ErrorHandlingMode[keyof typeof ErrorHandl
 /**
  * switch relay contract
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export const SwitchRelayContact = {
+export const SwitchRelayContact = {
     /**
      * Normally open
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     A: 0,
     /**
      * Normally close
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     B: 1,
@@ -6499,7 +7051,6 @@ export type ErrorHandlingMode = typeof ErrorHandlingMode[keyof typeof ErrorHandl
  * @ignore
  */
 export type SwitchRelayContact = typeof SwitchRelayContact[keyof typeof SwitchRelayContact];
-
 // [END] DRAS API /////////////////////////
 
 
@@ -6507,7 +7058,7 @@ export type SwitchRelayContact = typeof SwitchRelayContact[keyof typeof SwitchRe
 /**
  * A class of set with APIs to interact with DART-Platform's system.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export class System {
@@ -6530,7 +7081,7 @@ export class System {
      * @param creator A function to create instance of module's main class which is inherited {@link BaseModule}.
      * @return Return true if the creator is registered successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static registerModuleMainClassCreator<T extends BaseModule>(creator: (packageInfo: IModulePackageInfo) => T): boolean {
@@ -6542,18 +7093,17 @@ export class System {
 /**
  * A parent interface to be inherited on all system managers.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ISystemManager {
 }
 
-
 /**
  * An abstract class to information about an environment.
  * It supports APIs to interact with DART-Platform's system.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class Context {
@@ -6561,28 +7111,28 @@ export abstract class Context {
     /**
      * Use with {@link getSystemManager} to retrieve {@link IModulePackageManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MODULE_PACKAGE_MANAGER = "ModulePackageManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IModuleScreenManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MODULE_SCREEN_MANAGER = "ModuleScreenManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IModuleServiceManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MODULE_SERVICE_MANAGER = "ModuleServiceManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IDartStoreManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly DART_STORE_MANAGER = "DartStoreManager";
@@ -6593,127 +7143,160 @@ export abstract class Context {
     /**
      * Use with {@link getSystemManager} to retrieve {@link IPositionManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly POSITION_MANAGER = "PositionManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link ICommunicationManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly COMMUNICATION_MANAGER = "CommunicationManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IMotionManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MOTION_MANAGER = "MotionManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IProgramManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly PROGRAM_MANAGER = "ProgramManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IRobotManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ROBOT_MANAGER = "RobotManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IAuthorityManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly AUTHORITY_MANGER = "AuthorityManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IMeasureManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MEASURE_MANAGER = "MeasureManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IArcweldingManager}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly ARCWELDING_MANAGER = "ArcweldingManager";
     /**
+     * Use with {@link getSystemManager} to retrieve {@link IConveyorManager}.
+     *
+     * @apiVersion 2
+     * @user
+     */
+    static readonly CONVEYOR_MANAGER = "ConveyorManager";
+    /**
      * Use with {@link getSystemManager} to retrieve {@link IRobotParameterManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ROBOT_PARAMETER_MANAGER = "RobotParameterManager";
     // [END] Robot Control System API /////////////////////////
 
 
-    // [START] Hardware Control System API /////////////////////////
+    // [START] Network Control System API /////////////////////////
     /**
      * Use with {@link getSystemManager} to retrieve {@link INetworkManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly NETWORK_MANAGER = "NetworkManager";
-    // [END] Hardware Control System API /////////////////////////
+    // [END] Network Control System API /////////////////////////
+
+
+    // [START] Data Control System API /////////////////////////
+    /**
+     * Use with {@link getSystemLibrary} to retrieve {@link IDartDatabase}.
+     * It enables interacting with the file system in Windows, linux, macOS and Android.
+     *
+     * @apiVersion 1
+     * @user
+     */
+    static readonly DART_DATABASE = "dart_database";
+    /**
+     * Use with {@link getSystemManager} to retrieve {@link IDartBridgeManager}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    static readonly DART_BRIDGE_MANAGER = "DartBridgeManager";
+    // [END] Data Control System API /////////////////////////
 
 
     // [START] Etc Control System API /////////////////////////
     /**
+     * Use with {@link getSystemManager} to retrieve {@link ISystemStateManager}.
+     *
+     * @apiVersion 1
+     * @system
+     */
+    static readonly SYSTEM_STATE_MANAGER = "SystemStateManager";
+    /**
      * Use with {@link getSystemManager} to retrieve {@link IConfigurationManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly CONFIGURATION_MANAGER = "ConfigurationManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link ISafetyPasswordManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly SAFETYPASSWORD_MANAGER = "SafetyPasswordManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IUpdateAndRestoreManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly UPDATE_AND_RESTORE_MANAGER = "UpdateAndRestoreManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IResetAndRestoreManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly RESET_RESTORE_MANAGER = "ResetAndRestoreManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IUserManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly USER_MANAGER = "UserManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IClipboardManager}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     static readonly CLIPBOARD_MANAGER = "ClipboardManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IAiManager}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly AI_MANAGER = "AiManager";
@@ -6724,14 +7307,14 @@ export abstract class Context {
     /**
      * Use with {@link getSystemManager} to retrieve {@link IDartIdeManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly DART_IDE_MANAGER = "DartIdeManager";
     /**
      * Use with {@link getSystemManager} to retrieve {@link IDevManager}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly DEV_MANAGER = "DevManager";
@@ -6743,7 +7326,7 @@ export abstract class Context {
      * Use with {@link getSystemLibrary} to retrieve {@link IDartFileSystem}.
      * It enables interacting with the file system in Windows, linux, macOS and Android.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly DART_FILE_SYSTEM = "dart_file_system";
@@ -6751,23 +7334,15 @@ export abstract class Context {
      * Use with {@link getSystemLibrary} to retrieve {@link IFilePicker}.
      * The library provide APIs to get file from local storage.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly FILE_PICKER = "file_picker";
     /**
-     * Use with {@link getSystemLibrary} to retrieve {@link IDartDatabase}.
-     * It enables interacting with the file system in Windows, linux, macOS and Android.
-     *
-     * @api-version 1
-     * @user
-     */
-    static readonly DART_DATABASE = "dart_database";
-    /**
      * Use with {@link getSystemLibrary} to retrieve {@link IDartProcess}.ts
      * The library provide APIs to control process.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly DART_PROCESS = "dart_process";
@@ -6776,7 +7351,7 @@ export abstract class Context {
      * Use with {@link getSystemLibrary} to retrieve {@link IExternalProcess}.ts
      * The library provide APIs to control process.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     static readonly EXTERNAL_PROCESS = "external_process";
@@ -6784,14 +7359,14 @@ export abstract class Context {
     /**
      * Use with {@link getSystemLibrary} to retrieve {@link IMathLibrary}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly MATH_LIBRARY = "MathLib";
     /**
      * Use with {@link getSystemLibrary} to retrieve {@link ITcpSocketLibrary}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly TCP_SOCKET_LIBRARY = "TcpSocketLibrary";
@@ -6802,7 +7377,7 @@ export abstract class Context {
      * The unique name of the module package.
      * If the context is inherits SystemContext then this is set as 'system'.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageName: string;
@@ -6811,7 +7386,7 @@ export abstract class Context {
      * The component id.
      * If the context is inherits SystemContext then this is set as 'system'.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly componentId: string;
@@ -6819,13 +7394,21 @@ export abstract class Context {
     /**
      * A constructor to instantiate {@link Context}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     protected constructor(packageName: string, componentId: string) {
         this.packageName = packageName;
         this.componentId = componentId;
     }
+
+    /**
+     * Whether the context has been destroyed or not.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    abstract setConfigurations(configs: { i18n?: i18n, stringResources?: Resource, t?: TFunction<string> }): Promise<void>;
 
     /**
      * Return a manager which is running in DART-Platform.
@@ -6844,6 +7427,8 @@ export abstract class Context {
      * - {@link MEASURE_MANAGER}
      * - {@link ROBOT_PARAMETER_MANAGER}
      * - {@link NETWORK_MANAGER}
+     * - {@link DART_BRIDGE_MANAGER}
+     * - {@link SYSTEM_STATE_MANAGER}
      * - {@link CONFIGURATION_MANAGER}
      * - {@link SAFETYPASSWORD_MANAGER}
      * - {@link UPDATE_AND_RESTORE_MANAGER}
@@ -6855,9 +7440,9 @@ export abstract class Context {
      * - {@link DEV_MANAGER}
      *
      * @param name The name of the desired manager.
-     * @return The manager or {@link null} if there is no manager which is matched with the name.
+     * @return The manager or null if there is no manager which is matched with the name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract getSystemManager(name: string): ISystemManager | null;
@@ -6866,9 +7451,9 @@ export abstract class Context {
      * Return a system library which is support from DART-Platform.
      * The library of the returned object varies by the requested name.
      * Available names are:
+     * - {@link DART_DATABASE}
      * - {@link DART_FILE_SYSTEM}
      * - {@link FILE_PICKER}
-     * - {@link DART_DATABASE}
      * - {@link DART_PROCESS}
      * - {@link EXTERNAL_PROCESS}
      * - {@link MATH_LIBRARY}
@@ -6876,18 +7461,30 @@ export abstract class Context {
      *
      * @param name The name of the desired library.
      * @param options Options for the desired library.
-     * @return The library or {@link null} if there is no library which is matched with the name.
+     * @return The library or null if there is no library which is matched with the name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract getSystemLibrary(name: string, options?: any): any;
+
+    /**
+     * Return the string value associated with a particular resource ID. It will be stripped of any styled text information.
+     *
+     * @param stringResourceName The desired resource key name.
+     * @param options Options i18next options ({@link https://www.i18next.com/}).
+     * @return A string matched with {@link stringResourceName}.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    abstract getString(stringResourceName: string, options?: TOptions<{ [key: string]: any }> | string): string;
 }
 
 /**
  * A {@link Context} for module.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class ModuleContext extends Context {
@@ -6895,7 +7492,7 @@ export abstract class ModuleContext extends Context {
      * An object that is described about the module package.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageInfo: IModulePackageInfo;
@@ -6904,7 +7501,7 @@ export abstract class ModuleContext extends Context {
      * An object that is described about the component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly componentInfo: IModuleComponentInfo;
@@ -6912,7 +7509,7 @@ export abstract class ModuleContext extends Context {
     /**
      * An object to apply system theme on the component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly systemTheme: any;
@@ -6921,7 +7518,7 @@ export abstract class ModuleContext extends Context {
      * A screen's id which the ModuleScreen has been rendered.
      * It will be set as undefined if this context is for ModuleService component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly screenId?: string;
@@ -6930,7 +7527,7 @@ export abstract class ModuleContext extends Context {
      * A screen's type which the ModuleScreen has been rendered.
      * It will be set as undefined if this context is for ModuleService component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly screenType?: ScreenType;
@@ -6938,7 +7535,7 @@ export abstract class ModuleContext extends Context {
     /**
      * A constructor to instantiate {@link ModuleContext}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     protected constructor(packageInfo: IModulePackageInfo, componentInfo: IModuleComponentInfo, systemTheme: any, screenId?: string, screenType?: ScreenType) {
@@ -6953,7 +7550,7 @@ export abstract class ModuleContext extends Context {
     /**
      * Call to initialize the requested User Component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     abstract initializeUserComponent(component: UserComponent<any, any>, i18n: i18n, stringResources?: Resource): Promise<void>;
@@ -6979,7 +7576,7 @@ export abstract class ModuleContext extends Context {
  * ],
  * ```
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export class Message {
@@ -6992,7 +7589,7 @@ export class Message {
      * - {@link CATEGORY_FULL_SCREEN}
      * - {@link CATEGORY_POPUP_SCREEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_MAIN = "dart.message.action.MAIN";
@@ -7006,7 +7603,7 @@ export class Message {
      * - {@link CATEGORY_FULL_SCREEN}
      * - {@link CATEGORY_POPUP_SCREEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_RUN_PROGRAM = "dart.message.action.RUN_PROGRAM";
@@ -7017,7 +7614,7 @@ export class Message {
      * Now it is used with:
      * - {@link CATEGORY_FULL_SCREEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_RECOVERY = "dart.message.action.RECOVERY";
@@ -7028,7 +7625,7 @@ export class Message {
      * Now it is used with:
      * - {@link CATEGORY_FULL_SCREEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_BACKDRIVE = "dart.message.action.BACKDRIVE";
@@ -7039,7 +7636,7 @@ export class Message {
      * Now it is used with:
      * - {@link CATEGORY_POPUP_SCREEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_GNB_SIMULATOR = "dart.message.action.GNB_SIMULATOR";
@@ -7050,7 +7647,7 @@ export class Message {
      * Now it is used with:
      * - {@link CATEGORY_DATABASE}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly ACTION_DEVICE_SETTINGS_DATABASE_READER = "dart.message.action.DEVICE_SETTINGS_DATABASE_READER";
@@ -7061,7 +7658,7 @@ export class Message {
      * Now it is used with:
      * - {@link CATEGORY_SERVICE}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly ACTION_GET_REST_APIS_TO_COMMUNICATE_WITH_AI_SERVER = "dart.message.action.GET_REST_APIS_TO_COMMUNICATE_WITH_AI_SERVER";
@@ -7074,7 +7671,7 @@ export class Message {
      * - {@link ACTION_RUN_PROGRAM}
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly CATEGORY_SCREEN = "dart.message.category.SCREEN";
@@ -7089,7 +7686,7 @@ export class Message {
      * - {@link ACTION_BACKDRIVE}
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly CATEGORY_FULL_SCREEN = "dart.message.category.FULL_SCREEN";
@@ -7103,7 +7700,7 @@ export class Message {
      * - {@link ACTION_GNB_SIMULATOR}
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly CATEGORY_POPUP_SCREEN = "dart.message.category.POPUP_SCREEN";
@@ -7114,7 +7711,7 @@ export class Message {
      * Now it is used with:
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly CATEGORY_PIP_SCREEN = "dart.message.category.PIP_SCREEN";
@@ -7125,7 +7722,7 @@ export class Message {
      * Now it is used with:
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly CATEGORY_SERVICE = "dart.message.category.SERVICE";
@@ -7136,7 +7733,7 @@ export class Message {
      * Now it is used with:
      * - custom actions
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly CATEGORY_DATABASE = "dart.message.category.DATABASE";
@@ -7144,7 +7741,7 @@ export class Message {
     /**
      * The action to be performed, such as {@link ACTION_MAIN}, etc.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     action?: string;
@@ -7152,7 +7749,7 @@ export class Message {
     /**
      * Additional information about the action to execute, such as {@link CATEGORY_SCREEN}, {@link CATEGORY_SERVICE}, etc.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     category?: string;
@@ -7160,7 +7757,7 @@ export class Message {
     /**
      * Specifies an explicit module's package name to operate.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     packageName?: string;
@@ -7169,7 +7766,7 @@ export class Message {
      * Specifies an explicit service or screen component id of {@link packageName} module.
      * This property should be used with {@link packageName}, if not it will be ignored.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     componentId?: string;
@@ -7178,7 +7775,7 @@ export class Message {
      * The data to operate on the action.
      * It is a {@link Record} with a set of properties key ({@link string}) of value ({@link any}).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data?: Record<string, any>;
@@ -7186,7 +7783,7 @@ export class Message {
     /**
      * A constructor to instantiate {@link Message}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     constructor(args?: { action?: string, category?: string, packageName?: string, componentId?: string, data?: Record<string, any> }) {
@@ -7202,14 +7799,14 @@ export class Message {
  * Structured description of {@link Message} values to be matched.
  * A MessageFilter can match against actions and categories in a {@link Message}.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export class MessageFilter {
     /**
      * The action to match, such as {@link Message.ACTION_MAIN}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly action?: string;
@@ -7217,7 +7814,7 @@ export class MessageFilter {
     /**
      * The category to match, such as {@link Message.CATEGORY_SCREEN}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly category?: string;
@@ -7225,7 +7822,7 @@ export class MessageFilter {
     /**
      * The packageName to match.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageName?: string;
@@ -7233,7 +7830,7 @@ export class MessageFilter {
     /**
      * The component id to match.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly componentId?: string;
@@ -7251,7 +7848,7 @@ export class MessageFilter {
      * @param message The message to compare with this filter.
      * @return Return true if the message's action and category are matched with the action and category.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     match(message: Message) {
@@ -7264,16 +7861,39 @@ export class MessageFilter {
 }
 
 /**
+ * Monitorable register option
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type MonitorableRegisterOption = {
+    /**
+     * Whether to receive callback of the current value after registering the callback.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    callbackAfterRegister?: boolean;
+    /**
+     * Whether to enable Debounce.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    enableDebounce?: boolean;
+}
+
+/**
  * An abstract class for monitor-able value.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class Monitorable<T> {
     /**
      * A current value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract get value(): T;
@@ -7281,7 +7901,7 @@ export abstract class Monitorable<T> {
     /**
      * A previous value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract get prevValue(): T;
@@ -7292,10 +7912,22 @@ export abstract class Monitorable<T> {
      * @param callback A function to callback when value has been changed.
      * @param callbackAfterRegister Whether to receive callback of the current value after registering the callback.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract register(context: Context, callback: ((value: T) => void), callbackAfterRegister?: boolean): void;
+
+    /**
+     * Register a function to callback when value has been changed.
+     *
+     * @param context A caller's context.
+     * @param callback A function to callback when value has been changed.
+     * @param option Callback register options. {@link MonitorableRegisterOption}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    abstract register(context: Context, callback: ((value: T) => void), option?: MonitorableRegisterOption): void;
 
     /**
      * Unregister a function which has been registered.
@@ -7303,11 +7935,52 @@ export abstract class Monitorable<T> {
      * @param context A caller's context.
      * @param callback A function to unregister.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract unregister(context: Context, callback: ((value: T) => void)): void;
 }
+
+/**
+ * Build type of Dart-Platform that is running.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const BuildType = {
+    /**
+     * Production environment.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    PRODUCT: "prod",
+    /**
+     * Development environment.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    DEVELOPMENT: "dev",
+    /**
+     * Test environment.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    TEST: "test",
+    /**
+     * Staging environment.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    STAGING: "staging",
+} as const;
+/**
+ * @ignore
+ */
+export type BuildType = typeof BuildType[keyof typeof BuildType];
 
 /** @inheritDoc IEnvironment */
 // @ts-ignore
@@ -7315,7 +7988,7 @@ export const Environment = (() => window.environment)() as IEnvironment;
 /**
  * Provides system environment information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class IEnvironment {
@@ -7329,6 +8002,7 @@ export abstract class IEnvironment {
     abstract getVersion(): string;
     abstract getSdkVersion(): string;
     abstract getCompatibleModuleSdkVersion(): string[];
+    abstract getBuildType(): BuildType;
 }
 
 /** @inheritDoc ILogger */
@@ -7337,7 +8011,7 @@ export const logger = (() => window.logger)() as ILogger;
 /**
  * Logger to logging a message on console or local storage.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ILogger {
@@ -7345,7 +8019,7 @@ export interface ILogger {
      * Prints a log. See {@link Console.debug}.
      *
      * @param msg A log to prints.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     debug(msg: unknown): void;
@@ -7354,7 +8028,7 @@ export interface ILogger {
      * Prints a log. See {@link Console.info}.
      *
      * @param msg A log to prints.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     info(msg: unknown): void;
@@ -7363,7 +8037,7 @@ export interface ILogger {
      * Prints a log. See {@link Console.error}.
      *
      * @param msg A log to prints.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     error(msg: unknown): void;
@@ -7372,10 +8046,42 @@ export interface ILogger {
      * Prints a log. See {@link Console.warn}.
      *
      * @param msg A log to prints.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     warn(msg: unknown): void;
+
+    /**
+     * Get the current timestamp.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    getCurrentTimestamp(): string;
+}
+
+/**
+ * Define text resource to be displayed.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type TextRes = {
+    /**
+     * Text resource key to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    key: string;
+
+    /**
+     * Options i18next options ({@link https://www.i18next.com/}).
+     *
+     * @apiVersion 4
+     * @user
+     */
+    options?: TOptions<{ [key: string]: any }>;
 }
 // [END] Common (like as Parent interface/class) API /////////////////////////
 
@@ -7384,7 +8090,7 @@ export interface ILogger {
 /**
  * An abstract class that contains information about a panel.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class Panel {
@@ -7392,94 +8098,94 @@ export abstract class Panel {
      * Type of panels.
      *
      * @enum
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly TYPE = {
         /**
          * Panel for Module's tab.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        MODULE_TAB:                 0x1000,
+        MODULE_TAB: 0x1000,
         /**
          * Panel for Module's popup screen.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        MODULE_POPUP_SCREEN:        0x1100,
+        MODULE_POPUP_SCREEN: 0x1100,
         /**
          * Panel for Footer.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        FOOTER:                     0x1200,
+        FOOTER: 0x1200,
         /**
          * Panel for Module's full screen.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        MODULE_FULL_SCREEN:         0x1300,
+        MODULE_FULL_SCREEN: 0x1300,
         /**
          * Panel for Header.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        HEADER:                     0x1400,
+        HEADER: 0x1400,
         /**
          * Panel for System Dialog.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        SYSTEM_DIALOG:              0x1500,
+        SYSTEM_DIALOG: 0x1500,
         /**
          * Panel for Toast.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        TOAST:                      0x1600,
+        TOAST: 0x1600,
         /**
          * Panel for Special popup such as Emergency Stop, Protective Stop, etc.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        SPECIAL:                    0x1700,
+        SPECIAL: 0x1700,
         /**
          * Panel for System's full screen such as Factory reset, Data export / import, etc.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        SYSTEM_FULL_SCREEN:         0x1800,
+        SYSTEM_FULL_SCREEN: 0x1800,
         /**
          * Panel for System Connection.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        SYSTEM_CONNECTION:          0x1900,
+        SYSTEM_CONNECTION: 0x1900,
         /**
          * Panel for System error such as Connection Error, Version Mismatch, etc.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        SYSTEM_ERROR:               0x1A00
+        SYSTEM_ERROR: 0x1A00
     } as const;
 }
 
 /**
  * Interface used to allow the creator of a dialog to run some code when the dialog is shown.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnShowListener {
@@ -7488,7 +8194,7 @@ export interface OnShowListener {
      *
      * @param dialog the dialog that received the click
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onShow(dialog: DialogInterface): void;
@@ -7497,7 +8203,7 @@ export interface OnShowListener {
 /**
  * Interface used to allow the creator of a dialog to run some code when the dialog is canceled.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnCancelListener {
@@ -7506,16 +8212,16 @@ export interface OnCancelListener {
      *
      * @param dialog the dialog that received the click
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    onCancel (dialog: DialogInterface): void;
+    onCancel(dialog: DialogInterface): void;
 }
 
 /**
  * Interface used to allow the creator of a dialog to run some code when the dialog is dismissed.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnDismissListener {
@@ -7524,7 +8230,7 @@ export interface OnDismissListener {
      *
      * @param dialog the dialog that received the click
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onDismiss(dialog: DialogInterface): void;
@@ -7533,7 +8239,7 @@ export interface OnDismissListener {
 /**
  * Interface used to allow the creator of a dialog to run some code when an item on the dialog is clicked.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnClickListener {
@@ -7543,7 +8249,7 @@ export interface OnClickListener {
      * @param dialog the dialog that received the click
      * @param which the button that was clicked (ex. {@link DialogInterface.BUTTON_POSITIVE}).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onClick(dialog: DialogInterface, which: number): void;
@@ -7553,7 +8259,7 @@ export interface OnClickListener {
  * Interface used to handle a dialog.
  * Constants for dialog are defined in {@link DialogInterface} namespace.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  *
  */
@@ -7563,7 +8269,7 @@ export interface DialogInterface {
      *
      * @return Return the dialog id.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getId(): string;
@@ -7573,7 +8279,7 @@ export interface DialogInterface {
      *
      * @return Return true if the dialog is showing, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     isShowing(): boolean;
@@ -7581,7 +8287,7 @@ export interface DialogInterface {
     /**
      * Cancels the dialog, invoking the OnCancelListener.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cancel(): void;
@@ -7589,7 +8295,7 @@ export interface DialogInterface {
     /**
      * Dismisses the dialog, invoking the OnDismissListener.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dismiss(): void;
@@ -7598,14 +8304,14 @@ export interface DialogInterface {
 /**
  * Interface used to handle a dialog.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export module DialogInterface {
     /**
      * The id for the positive button.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const BUTTON_POSITIVE = 0;
@@ -7613,15 +8319,23 @@ export module DialogInterface {
     /**
      * The id for the negative button.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const BUTTON_NEGATIVE = 1;
 
     /**
+     * The id for the neutral button.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    export const BUTTON_NEUTRAL = 2;
+
+    /**
      * The id for the information icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ICON_INFO = 0;
@@ -7629,7 +8343,7 @@ export module DialogInterface {
     /**
      * The id for the warning icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ICON_WARN = 1;
@@ -7637,7 +8351,7 @@ export module DialogInterface {
     /**
      * The id for the error icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ICON_ERROR = 2;
@@ -7645,7 +8359,7 @@ export module DialogInterface {
     /**
      * The id for the success icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ICON_SUCCESS = 3;
@@ -7653,7 +8367,7 @@ export module DialogInterface {
     /**
      * The id for the normal width dialog (default).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const SIZE_NORMAL = 0;
@@ -7661,7 +8375,7 @@ export module DialogInterface {
     /**
      * The id for the extra small width dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const SIZE_EXTRA_SMALL = 0x01;
@@ -7669,7 +8383,7 @@ export module DialogInterface {
     /**
      * The id for the small width dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const SIZE_SMALL = 0x02;
@@ -7677,7 +8391,7 @@ export module DialogInterface {
     /**
      * The id for the large width dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const SIZE_LARGE = 0x10;
@@ -7685,7 +8399,7 @@ export module DialogInterface {
     /**
      * The id for the alignment of dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ALIGN_CENTER = 0;
@@ -7693,7 +8407,7 @@ export module DialogInterface {
     /**
      * The id for the alignment of dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ALIGN_START = 1;
@@ -7701,7 +8415,7 @@ export module DialogInterface {
     /**
      * The id for the alignment of dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ALIGN_END = 2;
@@ -7709,7 +8423,7 @@ export module DialogInterface {
     /**
      * The id for the anchor type for dialog's position.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ANCHOR_TYPE_TOP_LEFT = 0;
@@ -7717,7 +8431,7 @@ export module DialogInterface {
     /**
      * The id for the anchor type for dialog's position.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ANCHOR_TYPE_TOP_RIGHT = 1;
@@ -7725,7 +8439,7 @@ export module DialogInterface {
     /**
      * The id for the anchor type for dialog's position.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ANCHOR_TYPE_BOTTOM_LEFT = 2;
@@ -7733,7 +8447,7 @@ export module DialogInterface {
     /**
      * The id for the anchor type for dialog's position.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const ANCHOR_TYPE_BOTTOM_RIGHT = 3;
@@ -7742,35 +8456,49 @@ export module DialogInterface {
 /**
  * Interface to handle a button.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ButtonInterface {
     /**
      * Sets the text to be displayed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setText(text: string): void;
     /**
      * Set the enabled state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setEnabled(enabled: boolean): void;
     /**
      * Set the hidden state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setHidden(hidden: boolean): void;
     /**
+     * Set the start icon.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setStartIcon(icon?: React.ReactNode): void;
+    /**
+     * Set the end icon.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setEndIcon(icon?: React.ReactNode): void;
+    /**
      * Set the {@link OnClickListener} to be invoked when this button is pressed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnClickListener(listener: OnClickListener): void;
@@ -7779,14 +8507,14 @@ export interface ButtonInterface {
 /**
  * Interface to handle a close button.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface CloseButtonInterface {
     /**
      * Set the enabled state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setEnabled(enabled: boolean): void;
@@ -7794,11 +8522,153 @@ export interface CloseButtonInterface {
     /**
      * Set the hidden state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setHidden(hidden: boolean): void;
 }
+
+/**
+ * Properties for title on Dialog.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type TitleProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+};
+
+/**
+ * Properties for message on Dialog.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type MessageProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+};
+
+/**
+ * Properties for detail message on Dialog.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type DetailMessageProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+
+    /**
+     * Set as collapsible a detail message view.
+     * Default is false.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    collapsible?: boolean;
+
+    /**
+     * Set as expand a detail message view. It works when you set {@link collapsible} as true.
+     * Default is true.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    expanded?: boolean;
+};
+
+/**
+ * Properties for button on Dialog.
+ *
+ * @apiVersion 3
+ * @user
+ */
+export type ButtonProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+
+    /**
+     * Enabled state. Default is true.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    enabled?: boolean;
+
+    /**
+     * Element placed before the text.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    startIcon?: React.ReactNode;
+
+    /**
+     * Element placed after the text.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    endIcon?: React.ReactNode;
+};
 
 /** @inheritDoc IDialog */
 // @ts-ignore
@@ -7806,7 +8676,7 @@ export const Dialog = (() => window.Dialog)() as (new <T extends IDialog>(...arg
 /**
  * A class to handle a dialog.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDialog extends DialogInterface {
@@ -7820,20 +8690,39 @@ export interface IDialog extends DialogInterface {
      *
      * @param icon Type of an icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setIcon(icon: number): void;
+
+    /**
+     * Set a custom icon.
+     * @param icon icon.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setCustomIcon(icon: React.ReactNode): void;
 
     /**
      * Set the title text for this dialog.
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string): void;
+
+    /**
+     * Set title properties for this dialog.
+     *
+     * @param props {@link TitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: TitleProps): void;
 
     /**
      * Set the title view for this dialog.
@@ -7841,7 +8730,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param view A view to display in the custom title view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitleView(view: JSX.Element): void;
@@ -7851,30 +8740,60 @@ export interface IDialog extends DialogInterface {
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): void;
+
+    /**
+     * Set message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: MessageProps): void;
 
     /**
      * Set the secondary message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setSecondaryMessage(text: string): void;
+
+    /**
+     * Set secondary message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setSecondaryMessage(props: MessageProps): void;
 
     /**
      * Set the emphasis message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setEmphasisMessage(text: string): void;
+
+    /**
+     * Set emphasis message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setEmphasisMessage(props: MessageProps): void;
 
     /**
      * Set the detail message for this dialog.
@@ -7883,10 +8802,20 @@ export interface IDialog extends DialogInterface {
      * @param collapsible Set as collapsible a detail message view.
      * @param expanded Set as expand a detail message view. It works when you set {@link collapsible} as true.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setDetailMessage(text: string, collapsible: boolean, expanded: boolean): void;
+
+    /**
+     * Set detail message properties for this dialog.
+     *
+     * @param props {@link DetailMessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setDetailMessage(props: DetailMessageProps): void;
 
     /**
      * Set the content view for this dialog.
@@ -7894,7 +8823,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param view A view to display in the custom content view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setContentView(view: JSX.Element): void;
@@ -7905,7 +8834,7 @@ export interface IDialog extends DialogInterface {
      * @param which Which button to get a {@link ButtonInterface}.
      * @return Return a {@link ButtonInterface} about the {@link which}, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getButtonInterface(which: number): ButtonInterface | null;
@@ -7918,17 +8847,29 @@ export interface IDialog extends DialogInterface {
      * @param enabled Whether the button is enabled or not.
      * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setButton(which: number, text: string, enabled: boolean, listener: OnClickListener): void;
 
     /**
-     * Gets an interface to handle close button. Returns null if the Dialog is not set ' button does not exist or the dialog has not yet been fully created.
+     * Set a button.
+     *
+     * @param which Which button to set.
+     * @param props {@link ButtonProps}
+     * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setButtonWithProps(which: number, props: ButtonProps, listener: OnClickListener): void;
+
+    /**
+     * Gets an interface to handle close button. Returns null if the button does not set or the dialog has not yet been fully created.
      *
      * @return Return a {@link CloseButtonInterface} about the {@link which}, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCloseButtonInterface(): CloseButtonInterface | null;
@@ -7940,7 +8881,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param enabled Set whether the close button is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCloseButton(enabled: boolean): void;
@@ -7951,7 +8892,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param cancelable Whether the dialog should be canceled when touched outside the dialog's bounds.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCancelable(cancelable: boolean): void;
@@ -7962,7 +8903,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param enabled Set whether the background dim is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setBackgroundDim(enabled: boolean): void;
@@ -7972,7 +8913,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param listener The {@link OnShowListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnShowListener(listener: OnShowListener): void;
@@ -7982,7 +8923,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param listener The {@link OnDismissListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnDismissListener(listener: OnDismissListener): void;
@@ -7992,7 +8933,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param listener The {@link OnCancelListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnCancelListener(listener: OnCancelListener): void;
@@ -8013,7 +8954,7 @@ export interface IDialog extends DialogInterface {
      *
      * @param panelType A Panel type (ex. {@link Panel.TYPE.SYSTEM_DIALOG}) to show the dialog. If the context is an instance of System context, than the default is {@link Panel.TYPE.SYSTEM_DIALOG}, otherwise {@link Panel.TYPE.MODULE_TAB}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @permission {@link Manifest.PERMISSION_SYSTEM_DIALOG}
      */
@@ -8026,7 +8967,7 @@ export const DialogBuilder = (() => window.DialogBuilder)() as (new <T extends I
 /**
  * A class to build a dialog.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDialogBuilder {
@@ -8040,7 +8981,7 @@ export interface IDialogBuilder {
      *
      * @param icon Type of an icon.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setIcon(icon: number): IDialogBuilder;
@@ -8050,17 +8991,27 @@ export interface IDialogBuilder {
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string): IDialogBuilder;
+
+    /**
+     * Set title properties for this dialog.
+     *
+     * @param props {@link TitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: TitleProps): IDialogBuilder;
 
     /**
      * Set the title view for this dialog.
      *
      * @param view A view to display in the custom title view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitleView(view: JSX.Element): IDialogBuilder;
@@ -8070,30 +9021,60 @@ export interface IDialogBuilder {
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): IDialogBuilder;
+
+    /**
+     * Set message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: MessageProps): IDialogBuilder;
 
     /**
      * Set the secondary message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setSecondaryMessage(text: string): IDialogBuilder;
+
+    /**
+     * Set secondary message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setSecondaryMessage(props: MessageProps): IDialogBuilder;
 
     /**
      * Set the emphasis message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setEmphasisMessage(text: string): IDialogBuilder;
+
+    /**
+     * Set emphasis message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setEmphasisMessage(props: MessageProps): IDialogBuilder;
 
     /**
      * Set the detail message for this dialog.
@@ -8102,17 +9083,27 @@ export interface IDialogBuilder {
      * @param collapsible Set as collapsible a detail message view.
      * @param expanded Set as expand a detail message view. It works when you set {@link collapsible} as true.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setDetailMessage(text: string, collapsible: boolean, expanded: boolean): IDialogBuilder;
+
+    /**
+     * Set detail message properties for this dialog.
+     *
+     * @param props {@link DetailMessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setDetailMessage(props: DetailMessageProps): IDialogBuilder;
 
     /**
      * Set the content view for this dialog.
      *
      * @param view A view to display in the custom content view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setContentView(view: JSX.Element): IDialogBuilder;
@@ -8125,10 +9116,22 @@ export interface IDialogBuilder {
      * @param enabled True if this view is enabled, false otherwise.
      * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setButton(which: number, text: string, enabled: boolean, listener: OnClickListener): IDialogBuilder;
+
+    /**
+     * Set a button.
+     *
+     * @param which Which button to set.
+     * @param props {@link ButtonProps}
+     * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setButtonWithProps(which: number, props: ButtonProps, listener: OnClickListener): IDialogBuilder;
 
     /**
      * Sets a close button in the dialog.
@@ -8137,7 +9140,7 @@ export interface IDialogBuilder {
      *
      * @param enabled Set whether the close button is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCloseButton(enabled: boolean): IDialogBuilder;
@@ -8148,7 +9151,7 @@ export interface IDialogBuilder {
      *
      * @param cancelable Whether the dialog should be canceled when touched outside the dialog's bounds.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCancelable(cancelable: boolean): IDialogBuilder;
@@ -8158,7 +9161,7 @@ export interface IDialogBuilder {
      *
      * @param enabled Set whether the background dim is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setBackgroundDim(enabled: boolean): IDialogBuilder;
@@ -8168,7 +9171,7 @@ export interface IDialogBuilder {
      *
      * @param listener The {@link OnShowListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnShowListener(listener: OnShowListener): IDialogBuilder;
@@ -8178,7 +9181,7 @@ export interface IDialogBuilder {
      *
      * @param listener The {@link OnDismissListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnDismissListener(listener: OnDismissListener): IDialogBuilder;
@@ -8188,7 +9191,7 @@ export interface IDialogBuilder {
      *
      * @param listener The {@link OnCancelListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnCancelListener(listener: OnCancelListener): IDialogBuilder;
@@ -8198,7 +9201,7 @@ export interface IDialogBuilder {
      *
      * @return Return an instance of {@link IDialog}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     build(): IDialog;
@@ -8210,7 +9213,7 @@ export const BoardDialog = (() => window.BoardDialog)() as (new <T extends IBoar
 /**
  * A class to handle a board dialog.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IBoardDialog extends DialogInterface {
@@ -8226,7 +9229,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param size Type of a width size.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setSize(size: number): void;
@@ -8245,7 +9248,7 @@ export interface IBoardDialog extends DialogInterface {
      * @param anchorType A type of anchor where is for  dialog.
      * @param position A two positions that may be to set the position of the dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setAnchor(anchorType: number, position: number[]): void;
@@ -8263,7 +9266,7 @@ export interface IBoardDialog extends DialogInterface {
      * @param horizontal A type of horizontal alignment. Default is {@link DialogInterface.ALIGN_CENTER}.
      * @param vertical A type of vertical alignment. Default is {@link DialogInterface.ALIGN_CENTER}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setAlignment(horizontal: number, vertical: number): void;
@@ -8274,20 +9277,41 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string): void;
+
+    /**
+     * Set title properties for this dialog. If trimmed text's length is 0, then title area will be hidden.
+     * But, it is impossible use only close button without title. So if you want to remove title then remove close button before.
+     *
+     * @param props {@link TitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: TitleProps): void;
 
     /**
      * Set the message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): void;
+
+    /**
+     * Set message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: MessageProps): void;
 
     /**
      * Set the content view for this dialog.
@@ -8295,7 +9319,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param view A view to display in the custom content view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setContentView(view: JSX.Element): void;
@@ -8306,7 +9330,7 @@ export interface IBoardDialog extends DialogInterface {
      * @param which Which button to get a {@link ButtonInterface}.
      * @return Return a {@link ButtonInterface} about the {@link which}, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getButtonInterface(which: number): ButtonInterface | null;
@@ -8319,29 +9343,41 @@ export interface IBoardDialog extends DialogInterface {
      * @param enabled Whether the button is enabled or not.
      * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setButton(which: number, text: string, enabled: boolean, listener: OnClickListener): void;
 
     /**
-     * Gets an interface to handle close button. Returns null if the Dialog is not set ' button does not exist or the dialog has not yet been fully created.
+     * Set a button.
+     *
+     * @param which Which button to set.
+     * @param props {@link ButtonProps}
+     * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setButtonWithProps(which: number, props: ButtonProps, listener: OnClickListener): void;
+
+    /**
+     * Gets an interface to handle close button. Returns null if the button does not set or the dialog has not yet been fully created.
      *
      * @return Return a {@link CloseButtonInterface} about the {@link which}, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCloseButtonInterface(): CloseButtonInterface | null;
 
     /**
      * Set a close button in the dialog. The button is shown at top right corner in the dialog.
-     * It is impossible use only close button without title. So if you wanna use close button, then set title before.
+     * It is impossible use only close button without title. So if you want to use close button, then set title before.
      * If user close a dialog via this button, then {@link OnCancelListener} will be called.
      *
      * @param enabled Set whether the close button is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCloseButton(enabled: boolean): void;
@@ -8352,7 +9388,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param cancelable Whether the dialog should be canceled when touched outside the dialog's bounds.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCancelable(cancelable: boolean): void;
@@ -8365,7 +9401,7 @@ export interface IBoardDialog extends DialogInterface {
      * @param draggable Whether the dialog is draggable.
      * @param defaultPosition The [x, y] position at which the popup screen will be displayed. If is not set, then the dialog will be positioned at center.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setDraggable(draggable: boolean, defaultPosition?: { x?: number, y?: number }): void;
@@ -8376,7 +9412,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param enabled Set whether the background dim is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setBackgroundDim(enabled: boolean): void;
@@ -8386,7 +9422,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param listener The {@link OnShowListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnShowListener(listener: OnShowListener): void;
@@ -8396,7 +9432,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param listener The {@link OnDismissListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnDismissListener(listener: OnDismissListener): void;
@@ -8406,7 +9442,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param listener The {@link OnCancelListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnCancelListener(listener: OnCancelListener): void;
@@ -8427,7 +9463,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @param panelType A Panel type (ex. {@link Panel.TYPE.SYSTEM_DIALOG}) to show the dialog. If the context is an instance of System context, than the default is {@link Panel.TYPE.SYSTEM_DIALOG}, otherwise {@link Panel.TYPE.MODULE_TAB}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @permission {@link Manifest.PERMISSION_SYSTEM_DIALOG}
      */
@@ -8438,7 +9474,7 @@ export interface IBoardDialog extends DialogInterface {
      *
      * @return Return true if the dialog is showing, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     isShowing(): boolean;
@@ -8446,7 +9482,7 @@ export interface IBoardDialog extends DialogInterface {
     /**
      * Cancels the dialog, invoking the OnCancelListener.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cancel(): void;
@@ -8454,7 +9490,7 @@ export interface IBoardDialog extends DialogInterface {
     /**
      * Dismisses the dialog, invoking the OnDismissListener.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dismiss(): void;
@@ -8466,7 +9502,7 @@ export const BoardDialogBuilder = (() => window.BoardDialogBuilder)() as (new <T
 /**
  * A class to build a board dialog.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IBoardDialogBuilder {
@@ -8481,7 +9517,7 @@ export interface IBoardDialogBuilder {
      *
      * @param size Type of a width size.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setSize(size: number): IBoardDialogBuilder;
@@ -8499,7 +9535,7 @@ export interface IBoardDialogBuilder {
      * @param anchorType A type of anchor where is for  dialog.
      * @param position A two positions that may be to set the position of the dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setAnchor(anchorType: number, position: number[]): IBoardDialogBuilder;
@@ -8516,7 +9552,7 @@ export interface IBoardDialogBuilder {
      * @param horizontal A type of horizontal alignment. Default is {@link DialogInterface.ALIGN_CENTER}.
      * @param vertical A type of vertical alignment. Default is {@link DialogInterface.ALIGN_CENTER}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setAlignment(horizontal: number, vertical: number): IBoardDialogBuilder;
@@ -8526,27 +9562,47 @@ export interface IBoardDialogBuilder {
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string): IBoardDialogBuilder;
+
+    /**
+     * Set title properties text for this dialog.
+     *
+     * @param props {@link TitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: TitleProps): IBoardDialogBuilder;
 
     /**
      * Set the message for this dialog.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): IBoardDialogBuilder;
+
+    /**
+     * Set message properties for this dialog.
+     *
+     * @param props {@link MessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: MessageProps): IBoardDialogBuilder;
 
     /**
      * Set the content view for this dialog.
      *
      * @param view A view to display in the custom content view area.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setContentView(view: JSX.Element): IBoardDialogBuilder;
@@ -8559,10 +9615,22 @@ export interface IBoardDialogBuilder {
      * @param enabled True if this view is enabled, false otherwise.
      * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setButton(which: number, text: string, enabled: boolean, listener: OnClickListener): IBoardDialogBuilder;
+
+    /**
+     * Set a button.
+     *
+     * @param which Which button to set.
+     * @param props {@link ButtonProps}
+     * @param listener A {@link OnClickListener} to be invoked when this button is pressed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    setButtonWithProps(which: number, props: ButtonProps, listener: OnClickListener): IBoardDialogBuilder;
 
     /**
      * Sets a close button in the dialog.
@@ -8571,7 +9639,7 @@ export interface IBoardDialogBuilder {
      *
      * @param enabled Set whether the close button is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCloseButton(enabled: boolean): IBoardDialogBuilder;
@@ -8582,7 +9650,7 @@ export interface IBoardDialogBuilder {
      *
      * @param cancelable Whether the dialog should be canceled when touched outside the dialog's bounds.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCancelable(cancelable: boolean): IBoardDialogBuilder;
@@ -8594,7 +9662,7 @@ export interface IBoardDialogBuilder {
      * @param draggable Whether the dialog is draggable.
      * @param defaultPosition The [x, y] position at which the popup screen will be displayed. If is not set, then the dialog will be positioned at center.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setDraggable(draggable: boolean, defaultPosition?: { x?: number, y?: number }): IBoardDialogBuilder;
@@ -8604,7 +9672,7 @@ export interface IBoardDialogBuilder {
      *
      * @param enabled Set whether the background dim is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setBackgroundDim(enabled: boolean): IBoardDialogBuilder;
@@ -8614,7 +9682,7 @@ export interface IBoardDialogBuilder {
      *
      * @param listener The {@link OnShowListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnShowListener(listener: OnShowListener): IBoardDialogBuilder;
@@ -8624,7 +9692,7 @@ export interface IBoardDialogBuilder {
      *
      * @param listener The {@link OnDismissListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnDismissListener(listener: OnDismissListener): IBoardDialogBuilder;
@@ -8634,7 +9702,7 @@ export interface IBoardDialogBuilder {
      *
      * @param listener The {@link OnCancelListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnCancelListener(listener: OnCancelListener): IBoardDialogBuilder;
@@ -8644,11 +9712,77 @@ export interface IBoardDialogBuilder {
      *
      * @return Return an instance of {@link IBoardDialog}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     build(): IBoardDialog;
 }
+
+/**
+ * Parameters for toast.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type ToastParams = {
+    /**
+     * Caller's context.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    context: Context,
+
+    /**
+     * Type of the toast {@link IToast.TYPE}.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    type: number;
+
+    /**
+     * Title text to show. It cannot exceed one line.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    title?: string;
+
+    /**
+     * Title resource to be displayed.
+     * If this value is specified, {@link title} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    titleRes?: TextRes;
+
+    /**
+     * Message text to show. It cannot exceed two line.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    message?: string;
+
+    /**
+     * Message resource to be displayed.
+     * If this value is specified, {@link message} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    messageRes?: TextRes;
+
+    /**
+     * Ignores displaying multiple snackbars with the same 'type', 'title' and 'message'.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    preventDuplicated?: boolean;
+};
 
 /** @inheritDoc IToast */
 // @ts-ignore
@@ -8657,14 +9791,14 @@ export const Toast = (() => window.Toast)() as IToast;
  * A class to display message as Toast.
  * Only 5 Toasts can be displayed at the same time, each toast will be displayed for 3 seconds and then disappear automatically.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class IToast {
     /**
      * Information message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly TYPE_INFO = 0;
@@ -8672,7 +9806,7 @@ export abstract class IToast {
     /**
      * Warning message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly TYPE_WARN = 1;
@@ -8680,7 +9814,7 @@ export abstract class IToast {
     /**
      * Error message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly TYPE_ERROR = 2;
@@ -8688,7 +9822,7 @@ export abstract class IToast {
     /**
      * Success message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly TYPE_SUCCESS = 3;
@@ -8701,16 +9835,26 @@ export abstract class IToast {
      * @param message A message text to show. It cannot exceed two line.
      * @param preventDuplicated Ignores displaying multiple snackbars with the same 'type', 'title' and 'message'.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract show(type: number, title: string | null, message: string, preventDuplicated?: boolean): void;
+
+    /**
+     * Show toast title and message.
+     *
+     * @param params {@link ToastParams}.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    abstract show(params: ToastParams): void;
 }
 
 /**
  * Interface used to handle a snackbar.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface SnackbarInterface {
@@ -8720,27 +9864,47 @@ export interface SnackbarInterface {
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string | null): void;
+
+    /**
+     * Set title properties.
+     *
+     * @param props {@link SnackbarTitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: SnackbarTitleProps): void;
 
     /**
      * Set a message. The message is mandatory, so it couldn't be empty.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): void;
+
+    /**
+     * Set message properties.
+     *
+     * @param props {@link SnackbarMessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: SnackbarMessageProps): void;
 
     /**
      * Get current progress. If progress is not set as 'determinate' then it will be return 0 always.
      *
      * @return A value of the current progress.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getProgress(): number;
@@ -8751,7 +9915,7 @@ export interface SnackbarInterface {
      *
      * @param progress A value of the progress indicator for the determinate. Value between 0 and 100.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setProgress(progress: number): void;
@@ -8759,7 +9923,7 @@ export interface SnackbarInterface {
     /**
      * Dismisses the snackbar.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dismiss(): void;
@@ -8768,14 +9932,14 @@ export interface SnackbarInterface {
 /**
  * Interface used to handle a snackbar.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export module SnackbarInterface {
     /**
      * Information message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const TYPE_INFO = 0;
@@ -8783,7 +9947,7 @@ export module SnackbarInterface {
     /**
      * Warning message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const TYPE_WARN = 1;
@@ -8791,7 +9955,7 @@ export module SnackbarInterface {
     /**
      * Error message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const TYPE_ERROR = 2;
@@ -8799,7 +9963,7 @@ export module SnackbarInterface {
     /**
      * Success message type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     export const TYPE_SUCCESS = 3;
@@ -8808,7 +9972,7 @@ export module SnackbarInterface {
 /**
  * Interface used to allow the creator of a snackbar to run some code when action button is clicked.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnActionClickListener {
@@ -8817,7 +9981,7 @@ export interface OnActionClickListener {
      *
      * @param snackbar the snackbar that received the click
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onClick(snackbar: SnackbarInterface): void;
@@ -8826,7 +9990,7 @@ export interface OnActionClickListener {
 /**
  * Interface used to allow the creator of a snackbar to run some code when the snackbar is dismissed.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface OnSnackbarDismissListener {
@@ -8835,11 +9999,94 @@ export interface OnSnackbarDismissListener {
      *
      * @param snackbar the snackbar that received the event.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onDismiss(snackbar: SnackbarInterface): void;
 }
+
+/**
+ * Properties for title on Snackbar.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type SnackbarTitleProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+};
+
+/**
+ * Properties for message on Snackbar.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type SnackbarMessageProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+};
+
+/**
+ * Properties for action button on Snackbar.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type SnackbarActionButtonProps = {
+    /**
+     * Text to be displayed.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    text?: string;
+
+    /**
+     * Text resource to be displayed.
+     * If this value is specified, {@link text} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    textRes?: TextRes;
+
+    /**
+     * Enabled state. Default is true.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    enabled?: boolean;
+};
 
 /** @inheritDoc ISnackbar */
 // @ts-ignore
@@ -8847,14 +10094,14 @@ export const Snackbar = (() => window.Snackbar)() as ISnackbar;
 /**
  * A class to display message as Snackbar.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class ISnackbar {
     /**
      * Show a snackbar.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     abstract show(builder: ISnackbarBuilder): SnackbarInterface | null;
@@ -8866,7 +10113,7 @@ export const SnackbarBuilder = (() => window.SnackbarBuilder)() as (new <T exten
 /**
  * A class to build a snackbar.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ISnackbarBuilder {
@@ -8880,7 +10127,7 @@ export interface ISnackbarBuilder {
      *
      * @param type A type of snackbar.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setType(type: number): ISnackbarBuilder;
@@ -8890,20 +10137,40 @@ export interface ISnackbarBuilder {
      *
      * @param text A text to display in the title.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setTitle(text: string): ISnackbarBuilder;
+
+    /**
+     * Set title properties.
+     *
+     * @param props {@link SnackbarTitleProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setTitle(props: SnackbarTitleProps): ISnackbarBuilder;
 
     /**
      * Set a message. The message is mandatory, so it couldn't be empty.
      *
      * @param text A text to display in the content.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setMessage(text: string): ISnackbarBuilder;
+
+    /**
+     * Set message properties.
+     *
+     * @param props {SnackbarMessageProps}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setMessage(props: SnackbarMessageProps): ISnackbarBuilder;
 
     /**
      * Set an action button.
@@ -8912,10 +10179,21 @@ export interface ISnackbarBuilder {
      * @param enabled True if this view is enabled, false otherwise.
      * @param listener This method will be invoked when an action button in the snackbar is clicked.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setActionButton(text: string, enabled: boolean, listener: OnActionClickListener): ISnackbarBuilder;
+
+    /**
+     * Set an action button.
+     *
+     * @param props {@link SnackbarActionButtonProps}
+     * @param listener This method will be invoked when an action button in the snackbar is clicked.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setActionButton(props: SnackbarActionButtonProps, listener: OnActionClickListener): ISnackbarBuilder;
 
     /**
      * Set a progressbar. If this is set, then {@link @mui/material/LinearProgress} will be shown in the snackbar.
@@ -8923,7 +10201,7 @@ export interface ISnackbarBuilder {
      * @param determinate Whether allows to enable the indeterminate mode or determinate.
      * @param progress Default progress value. Value between 0 and 100. It is work on only determinate mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setProgress(determinate: boolean, progress: number): ISnackbarBuilder;
@@ -8934,7 +10212,7 @@ export interface ISnackbarBuilder {
      *
      * @param enabled Set whether the close button is enabled or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setCloseButton(enabled: boolean): ISnackbarBuilder;
@@ -8945,7 +10223,7 @@ export interface ISnackbarBuilder {
      *
      * @param persistent Set whether to persistently display snackbar.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setPersistent(persistent: boolean): ISnackbarBuilder;
@@ -8955,7 +10233,7 @@ export interface ISnackbarBuilder {
      *
      * @param preventDuplicated Ignores displaying multiple snackbars with the same 'type', 'title' and 'message'.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setPreventDuplicated(preventDuplicated: boolean): ISnackbarBuilder;
@@ -8965,7 +10243,7 @@ export interface ISnackbarBuilder {
      *
      * @param listener The {@link OnSnackbarDismissListener} to use.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setOnDismissListener(listener: OnSnackbarDismissListener): ISnackbarBuilder;
@@ -8977,14 +10255,14 @@ export interface ISnackbarBuilder {
 /**
  * A class of set with APIs to interact with manifest.json.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export class Manifest {
     /**
      * Dart-SDK Version 1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly SDK_VERSION_1 = "1";
@@ -8992,16 +10270,40 @@ export class Manifest {
     /**
      * Dart-SDK Version 2
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     static readonly SDK_VERSION_2 = "2";
 
     /**
+     * Dart-SDK Version 3
+     *
+     * @apiVersion 3
+     * @user
+     */
+    static readonly SDK_VERSION_3 = "3";
+
+    /**
+     * Dart-SDK Version 4
+     *
+     * @apiVersion 4
+     * @user
+     */
+    static readonly SDK_VERSION_4 = "4";
+
+    /**
+     * Dart-SDK Version 5
+     *
+     * @apiVersion 5
+     * @user
+     */
+    static readonly SDK_VERSION_5 = "5";
+
+    /**
      * Types of user module.
      *
      * @enum
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly USER_TYPE = {
@@ -9009,7 +10311,7 @@ export class Manifest {
          * 'Home' type module.
          * Under current policy, this is system module. And only Doosan Robotics can implement system modules.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         HOME: "HOME",
@@ -9018,7 +10320,7 @@ export class Manifest {
          * 'Store' type module.
          * Under current policy, this is system module. And only Doosan Robotics can implement system modules.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         STORE: "STORE",
@@ -9027,7 +10329,7 @@ export class Manifest {
          * 'Recovery' type module.
          * Under current policy, this is system module. And only Doosan Robotics can implement system modules.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         RECOVERY: "RECOVERY",
@@ -9036,7 +10338,7 @@ export class Manifest {
          * 'Setting' type module.
          * Under current policy, this is system module. And only Doosan Robotics can implement system modules.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         SETTING: "SETTING",
@@ -9044,7 +10346,7 @@ export class Manifest {
         /**
          * 'Process' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         PROCESS: "PROCESS",
@@ -9052,7 +10354,7 @@ export class Manifest {
         /**
          * 'Task Editor' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         TASK_EDITOR: "TASK_EDITOR",
@@ -9060,7 +10362,7 @@ export class Manifest {
         /**
          * 'Device Setting' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         DEVICE_SETTING: "DEVICE_SETTING",
@@ -9068,7 +10370,7 @@ export class Manifest {
         /**
          * 'User Command' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         USER_COMMAND: "USER_COMMAND",
@@ -9076,7 +10378,7 @@ export class Manifest {
         /**
          * 'Jog' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         JOG: "JOG",
@@ -9084,7 +10386,7 @@ export class Manifest {
         /**
          * 'Dashboard' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         DASHBOARD: "DASHBOARD",
@@ -9092,7 +10394,7 @@ export class Manifest {
         /**
          * Custom type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         ETC: "ETC"
@@ -9102,14 +10404,14 @@ export class Manifest {
      * Types of framework module.
      *
      * @enum
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly FRAMEWORK_TYPE = {
         /**
          * 'Communication' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         COMMUNICATION: "Communication",
@@ -9117,7 +10419,7 @@ export class Manifest {
         /**
          * 'Control' type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         CONTROL: "Control",
@@ -9127,14 +10429,14 @@ export class Manifest {
      * Sub Types of framework module.
      *
      * @enum
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly FRAMEWORK_SUB_TYPE = {
         /**
          * 'TCP' type module in Communication type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         TCP: "TCP",
@@ -9142,7 +10444,7 @@ export class Manifest {
         /**
          * 'Serial' module in Communication type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         SERIAL: "Serial",
@@ -9150,7 +10452,7 @@ export class Manifest {
         /**
          * 'Modbus' module in Communication type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         MODBUS: "Modbus",
@@ -9158,7 +10460,7 @@ export class Manifest {
         /**
          * 'ModbusIO' module in Communication type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         MODBUS_IO: "ModbusIO",
@@ -9166,15 +10468,15 @@ export class Manifest {
         /**
          * 'Force/Compliance' module in Control type module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
-        FORCE_COMPLIANCE : "Force/Compliance",
+        FORCE_COMPLIANCE: "Force/Compliance",
 
         /**
          * 'Others' module.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         OTHERS: "Others"
@@ -9188,7 +10490,7 @@ export class Manifest {
      * - {@link Manifest.USER_TYPE.RECOVERY}
      * - {@link Manifest.USER_TYPE.SETTING}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     static readonly PERMISSION_SYSTEM_MODULE: string = "dart.permission.SYSTEM_MODULE";
@@ -9196,10 +10498,67 @@ export class Manifest {
     /**
      * Allows to show a system dialog.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     static readonly PERMISSION_SYSTEM_DIALOG: string = "dart.permission.SYSTEM_DIALOG";
+}
+
+/**
+ * Parameters for {@link BaseModule.onModulePackageInstalledWith}
+ *
+ * @apiVersion 3
+ * @user
+ */
+export type InstallPackageParams = {
+    /**
+     * Installed package's context.
+     * With this context, only call {@link Context.DART_DATABASE} with {@link Context.getSystemLibrary} methods are possible.
+     * This context will be destroyed after end {@link BaseModule.onModulePackageInstalledWith}
+     *
+     * @apiVersion 3
+     * @user
+     */
+    context: ModuleContext;
+    /**
+     * Installed package's version.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    version: string;
+}
+
+/**
+ * Parameters for {@link BaseModule.onModulePackageUpdatedWith}
+ *
+ * @apiVersion 3
+ * @user
+ */
+export type UpdatePackageParams = {
+    /**
+     * Updated package's context.
+     * With this context, only call {@link Context.DART_DATABASE} with {@link Context.getSystemLibrary} methods are possible.
+     * This context will be destroyed after end {@link BaseModule.onModulePackageUpdatedWith}
+     *
+     * @apiVersion 3
+     * @user
+     */
+    context: Context;
+    /**
+     * The package's old version.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    oldVersion: string;
+    /**
+     * The package's new version.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    newVersion: string;
 }
 
 /**
@@ -9222,14 +10581,14 @@ export class Manifest {
  * }
  * ```
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class BaseModule {
     /**
      * Module package Info
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageInfo: IModulePackageInfo;
@@ -9237,12 +10596,12 @@ export abstract class BaseModule {
     /**
      * A constructor to instantiate {@link BaseModule}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     constructor(packageInfo: IModulePackageInfo) {
         this.packageInfo = packageInfo;
-        logger.debug(`BaseModule (${packageInfo.packageName}) is instantiated.`);
+        logger.debug(`[${packageInfo.packageName}] BaseModule is instantiated`);
     }
 
     /**
@@ -9252,7 +10611,7 @@ export abstract class BaseModule {
      * @param componentId A component id to retrieve a component.
      * @return An object that is consists of a class which is inherited the {@link ModuleScreen} and CSS file's relative path array that are should be loaded at HTML.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getModuleScreen(componentId: string): typeof ModuleScreen | null {
@@ -9266,7 +10625,7 @@ export abstract class BaseModule {
      * @param componentId A component id to retrieve a component.
      * @return A class which is inherited the {@link ModuleService}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getModuleService(componentId: string): typeof ModuleService | null {
@@ -9278,10 +10637,24 @@ export abstract class BaseModule {
      * If there is any jobs which are need to do after install the module package, then this method should be overridden and implement code in the method.
      * The method could be called by only system.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onModulePackageInstalled(): void {
+        // empty
+    }
+
+    /**
+     * This method is called only when the module package is first installed.
+     * If there is any jobs which are need to do after install the module package, then this method should be overridden and implement code in the method.
+     * The method could be called by only system.
+     *
+     * @param params {@link InstallPackageParams}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    async onModulePackageInstalledWith(params: InstallPackageParams): Promise<void> {
         // empty
     }
 
@@ -9293,10 +10666,24 @@ export abstract class BaseModule {
      * @param oldVersion A module package version before it was updated.
      * @param newVersion A module package version after it has been updated.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onModulePackageUpdated(oldVersion: string, newVersion: string): void {
+        // empty
+    }
+
+    /**
+     * This method is called when the module package is updated.
+     * If there is any jobs which are need to do after update the module package, then this method should be overridden and implement code in the method.
+     * The method could be called by only system.
+     *
+     * @param params {@link UpdatePackageParams}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    async onModulePackageUpdatedWith(params: UpdatePackageParams): Promise<void> {
         // empty
     }
 
@@ -9307,7 +10694,7 @@ export abstract class BaseModule {
      *
      * @return The ReactDOM class that is imported in the module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly getReactDom = () => {
@@ -9316,9 +10703,25 @@ export abstract class BaseModule {
 }
 
 /**
+ * Data structure representing visibility of the navigation components.
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type SetNavigationComponentVisibility = {
+    /**
+     * Status bar's visibility.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    statusBar?: boolean;
+}
+
+/**
  * An interface to interact with a ModuleScreen component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IModuleScreenInterface {
@@ -9327,7 +10730,7 @@ export interface IModuleScreenInterface {
      *
      * @return Return true if the screen is focused or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     isScreenFocused(): boolean;
@@ -9338,7 +10741,7 @@ export interface IModuleScreenInterface {
      *
      * @return Return true if the screen is visible or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     isScreenVisible(): boolean;
@@ -9348,19 +10751,31 @@ export interface IModuleScreenInterface {
      * Available modes are:
      * - {@link PopupScreenMode.SINGLE}
      * - {@link PopupScreenMode.DUAL}
+     * - {@link PopupScreenMode.ISOLATED_SINGLE}
      *
      * @return Return a current screen mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getScreenMode(): PopupScreenMode;
+
+    /**
+     * Sets visibilities of navigation components.
+     *
+     * @param params desired visibilities to apply.
+     * @return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setNavigationComponentVisibility(params: SetNavigationComponentVisibility): Promise<boolean>;
 }
 
 /**
  * This is the type of props object for the screen component constructor {@link ModuleScreen.constructor}.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ModuleScreenProps = {
@@ -9368,7 +10783,7 @@ export type ModuleScreenProps = {
      * An object that is described about a module component environment.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     moduleContext: ModuleContext,
@@ -9376,7 +10791,7 @@ export type ModuleScreenProps = {
      * An object that is requested to execute the component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     message: Message,
@@ -9384,21 +10799,21 @@ export type ModuleScreenProps = {
      * An instance of {@link IModuleMessenger} for communication between components rendered on the same screen.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     messenger: IModuleMessenger,
     /**
      * An callback function. It is called after created ModuleScreen component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onCreated: any
     /**
      * An interface to interact with screen.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     screenInterface: IModuleScreenInterface;
@@ -9413,7 +10828,6 @@ export type ModuleScreenProps = {
  * This component has a lifecycle.
  * For more information on each lifecycle, see [React.Component's lifecycle](https://reactjs.org/docs/react-component.html#the-component-lifecycle).
  *
- * ---
  * ```
  * constructor()
  *      ↓
@@ -9431,11 +10845,10 @@ export type ModuleScreenProps = {
  *      ↓
  * componentWillUnmount()
  * ```
- * ---
  *
  * @typeParam S An type params to describe a React.Component's state object.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class ModuleScreen extends React.Component<ModuleScreenProps, any> {
@@ -9443,7 +10856,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * An object that is described about an environment of the screen component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly moduleContext: ModuleContext;
@@ -9452,7 +10865,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * An object that is requested to execute the screen component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly message: Message;
@@ -9461,7 +10874,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * An instance of {@link IModuleMessenger} for communication between components rendered on the same screen.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly messenger: IModuleMessenger;
@@ -9469,7 +10882,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
     /**
      * An interface to interact with screen.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     private readonly screenInterface: IModuleScreenInterface;
@@ -9494,7 +10907,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *     }
      * }
      * ```
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     protected readonly systemTheme: any;
@@ -9502,7 +10915,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
     /**
      * A constructor to instantiate {@link ModuleScreen}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     protected constructor(props: ModuleScreenProps) {
@@ -9512,21 +10925,38 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
         this.messenger = props.messenger;
         this.screenInterface = props.screenInterface;
         this.systemTheme = this.moduleContext.systemTheme;
-        props.onCreated(this, i18next.use(initReactI18next), stringResources);
-        logger.debug(`ModuleScreen (${this.moduleContext.packageName}-${this.moduleContext.componentId}) is instantiated.`);
+
+        this.moduleContext.setConfigurations({ i18n: i18next.use(initReactI18next), stringResources }).then();
+        props.onCreated(this, undefined, undefined);
+        logger.debug(`[${this.moduleContext.packageName}] ModuleScreen (${this.moduleContext.componentId}) is instantiated`);
     }
 
     /**
+     *
      * Called when a client has been bound to this screen component.
      *
      * @param message A {@link Message} that was used to bind to this screen component.
      * @param channel An empty {@link IModuleChannel}. The screen component should be defined events which are proper about the {@link message}.
      * @return Return true if you implemented events on the {@link IModuleChannel} which is sent as parameter. May return false if the screen component doesn't support interface about the {@link message}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    onBind(message: Message, channel: IModuleChannel): boolean {
+    onBind(message: Message, channel: IModuleChannel): boolean;
+
+    /**
+     *
+     * Called when a client has been bound to this screen component.
+     *
+     * @param message A {@link Message} that was used to bind to this screen component.
+     * @param channel An empty {@link IModuleChannel}. The screen component should be defined events which are proper about the {@link message}.
+     * @param context A caller's context.
+     * @return Return true if you implemented events on the {@link IModuleChannel} which is sent as parameter. May return false if the screen component doesn't support interface about the {@link message}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    onBind(message: Message, channel: IModuleChannel, context?: Context): boolean {
         return false;
     }
 
@@ -9535,7 +10965,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @param message A {@link Message} the was used to bind to this screen component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onUnbind(message: Message): void {
@@ -9547,7 +10977,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @param focused A focused state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onScreenFocused(focused: boolean): void {
@@ -9559,7 +10989,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @param visible A visible state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     onScreenVisible(visible: boolean): void {
@@ -9569,9 +10999,9 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
     /**
      * Called when screen's screen mode state has been changed.
      *
-     * @param screenMode A screen mode. It is either {@link PopupScreenMode.SINGLE} or {@link PopupScreenMode.DUAL}.
+     * @param screenMode A screen mode. It is either {@link PopupScreenMode.SINGLE}, {@link PopupScreenMode.DUAL} or {@link PopupScreenMode.ISOLATED_SINGLE}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onScreenModeChanged(screenMode: PopupScreenMode): void {
@@ -9584,7 +11014,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @param dragEvent A {@link PopupScreenDragEvent}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     onScreenDragged(dragEvent: PopupScreenDragEvent): void {
@@ -9596,7 +11026,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @return Return true if the screen is focused or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly isScreenFocused = () => {
@@ -9609,7 +11039,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      *
      * @return Return true if the screen is visible or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly isScreenVisible = () => {
@@ -9621,10 +11051,11 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * Available modes are:
      * - {@link PopupScreenMode.SINGLE}
      * - {@link PopupScreenMode.DUAL}
+     * - {@link PopupScreenMode.ISOLATED_SINGLE}
      *
      * @return Return a current screen mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly getScreenMode = () => {
@@ -9635,7 +11066,7 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * Called when the module's data have been synchronized.
      * When Dart-Platform gets control, it initializes the Dart-Platform's system and modules internal data to the data that is synchronized with the Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onDataSynchronized(): void {
@@ -9656,14 +11087,28 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
      * @param message A new message.
      * @return Return true if the message has been handled, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onNewMessage(message: Message): Promise<boolean> {
         return new Promise(resolve => {
-            logger.warn(`Received ${JSON.stringify(message)}, but the ${this.moduleContext.packageName} did not handled this.`);
+            logger.warn(`[${this.moduleContext.packageName}] Received ${JSON.stringify(message)}, but the package did not handled this`);
             resolve(false);
         });
+    }
+
+    /**
+     * Sets visibilities of navigation components.
+     * This function works only on {@link Message.CATEGORY_FULL_SCREEN} type component.
+     *
+     * @param params desired visibilities to apply.
+     * @return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    setNavigationComponentVisibility(params: SetNavigationComponentVisibility): Promise<boolean> {
+        return this.screenInterface.setNavigationComponentVisibility(params);
     }
 }
 
@@ -9673,7 +11118,6 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
  *
  * This component has a lifecycle.
  *
- * ---
  * ```
  * constructor()
  *      ↓
@@ -9685,9 +11129,8 @@ export abstract class ModuleScreen extends React.Component<ModuleScreenProps, an
  *      ↓
  * onStop()
  * ```
- * ---
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class ModuleService {
@@ -9695,7 +11138,7 @@ export abstract class ModuleService {
      * An object that is described about an environment of the service component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly moduleContext: ModuleContext;
@@ -9703,18 +11146,19 @@ export abstract class ModuleService {
     /**
      * A constructor to instantiate {@link ModuleService}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     protected constructor(context: ModuleContext) {
         this.moduleContext = context;
-        logger.debug(`ModuleService (${this.moduleContext.packageName}-${this.moduleContext.componentInfo.id}) is instantiated.`);
+        this.moduleContext.setConfigurations({ i18n: i18next.use(initReactI18next), stringResources }).then();
+        logger.debug(`[${context.packageInfo.packageName}] ModuleService (${context.componentInfo.id}) is instantiated`);
     }
 
     /**
      * Called when the service component is started.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onStart(): void {
@@ -9728,10 +11172,23 @@ export abstract class ModuleService {
      * @param channel An empty {@link IModuleChannel}. It should be defined events which are proper about the {@link message}.
      * @return Return true if you implemented events on the {@link IModuleChannel} which is sent as parameter. May return false if the service component doesn't support interface about the {@link message}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    onBind(message: Message, channel: IModuleChannel): boolean {
+    onBind(message: Message, channel: IModuleChannel): boolean;
+
+    /**
+     * Called when a client has been bound to this service component.
+     *
+     * @param message A {@link Message} that was used to bind to this service component.
+     * @param channel An empty {@link IModuleChannel}. It should be defined events which are proper about the {@link message}.
+     * @param context A caller's context.
+     * @return Return true if you implemented events on the {@link IModuleChannel} which is sent as parameter. May return false if the service component doesn't support interface about the {@link message}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    onBind(message: Message, channel: IModuleChannel, context?: Context): boolean {
         return false;
     }
 
@@ -9740,7 +11197,7 @@ export abstract class ModuleService {
      *
      * @param message A {@link Message} the was used to bind to this service component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onUnbind(message: Message): void {
@@ -9751,7 +11208,7 @@ export abstract class ModuleService {
      * Called when the module's data have been synchronized.
      * When Dart-Platform gets control, it initializes the Dart-Platform's system and modules internal data to the data that is synchronized with the Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onDataSynchronized(): void {
@@ -9761,7 +11218,7 @@ export abstract class ModuleService {
     /**
      * Called when the service component is stopped.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     onStop(): void {
@@ -9772,15 +11229,15 @@ export abstract class ModuleService {
 /**
  * This is the type of props object for the Business UI Component's constructor {@link UserComponent.constructor}.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
-export interface UserComponentProps <U> {
+export interface UserComponentProps<U> {
     /**
      * An object that is described about a module component environment which is contains the User Component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     moduleContext: ModuleContext;
@@ -9789,7 +11246,7 @@ export interface UserComponentProps <U> {
      * An MutableRefObject to reference the User Component.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ref?: RefObject<U>;
@@ -9800,7 +11257,7 @@ export interface UserComponentProps <U> {
  *
  * @typeParam S An type params to describe a React.Component's state object.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export abstract class UserComponent<T extends UserComponentProps<U>, U> extends React.Component<any, any> {
@@ -9809,7 +11266,7 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
      * It is used as unique key to distinguish each User Component package in DART-Store and DART-IDE.
      * If DART-Store has already an uploaded content as same package name, then you cannot upload your User Component package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageName: string;
@@ -9818,7 +11275,7 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
      * An object that is described about a module component environment.
      * It is initialized in constructor through props.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly moduleContext: ModuleContext;
@@ -9843,7 +11300,7 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
      *     }
      * }
      * ```
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     protected readonly systemTheme: any;
@@ -9851,7 +11308,7 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
     /**
      * A constructor to instantiate {@link UserComponent}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     protected constructor(props: T) {
@@ -9860,7 +11317,7 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
         this.moduleContext = props.moduleContext;
         this.systemTheme = this.moduleContext.systemTheme;
         this.moduleContext.initializeUserComponent(this, i18next.use(initReactI18next), stringResources)
-            .catch(e => logger.warn(`Failed to initialize ${this.packageName} (User Component) caused by ${e}`));
+            .catch(e => logger.warn(`[${this.packageName}] Failed to initialize ${this.moduleContext.packageName} (User Component) caused by ${e}`));
     }
 }
 // [END] Module Package API /////////////////////////
@@ -9871,14 +11328,14 @@ export abstract class UserComponent<T extends UserComponentProps<U>, U> extends 
  * Module package states.
  *
  * @enum
- * @api-verison 1
+ * @apiVersion 1
  * @user
  */
 export const ModulePackageState = {
     /**
      * Module package is not installed. This is initial state value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NOT_INSTALLED: 0,
@@ -9886,7 +11343,7 @@ export const ModulePackageState = {
     /**
      * Module package has been installed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INSTALLED: 1,
@@ -9894,7 +11351,7 @@ export const ModulePackageState = {
     /**
      * Module package is updating currently.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UPDATING: 2,
@@ -9902,7 +11359,7 @@ export const ModulePackageState = {
     /**
      * Module package is uninstalling currently.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNINSTALLING: 3,
@@ -9910,7 +11367,7 @@ export const ModulePackageState = {
     /**
      * Module package is not broken. This is initial state value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BROKEN: 4
@@ -9924,14 +11381,14 @@ export type ModulePackageState = typeof ModulePackageState[keyof typeof ModulePa
  * Error codes for the module package installation, updating and uninstallation.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ModulePackageInstallErrorCode = {
     /**
      * Success to operation
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NO_ERROR: 0x0000_0000,
@@ -9939,7 +11396,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Canceled by user.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     CANCELED_BY_USER: 0x0000_0001,
@@ -9948,7 +11405,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * An unknown error.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_UNKNOWN: 0x0001_0001,
@@ -9956,7 +11413,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because DRL program is running.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_RUNNING_DRL_PROGRAM: 0x0001_0002,
@@ -9964,7 +11421,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Not enough space in device to install/update the package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_NOT_ENOUGH_SPACE: 0x0001_0003,
@@ -9972,7 +11429,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to parse script files.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_FAILED_TO_PARSE: 0x0001_0004,
@@ -9980,7 +11437,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * The manifest.json of the module package is not valid.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_INVALID_MANIFEST: 0x0001_0005,
@@ -9988,7 +11445,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * The module package is not trusted.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_NOT_TRUSTED: 0x0001_0006,
@@ -9996,7 +11453,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to stop the module package to update because it is running DRL Program or other reasons.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_FAILED_TO_STOP: 0x0001_0007,
@@ -10004,7 +11461,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * The requested module package is not installed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_NOT_INSTALLED: 0x0001_0008,
@@ -10012,7 +11469,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * The module package is not allowed to install on the Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_NOT_ALLOWED_CONTROLLER: 0x0001_0009,
@@ -10020,7 +11477,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * The module package is not allowed to install on the Controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_NOT_COMPATIBLE_SDK_VERSION: 0x0001_000a,
@@ -10028,7 +11485,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because the Dart-Platform does not have a control authority.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_NO_CONTROL_AUTHORITY: 0x0001_000b,
@@ -10036,7 +11493,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * An error occurred on a framework module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_ON_FRAMEWORK_MODULE: 0x0001_0010,
@@ -10044,7 +11501,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is measuring state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_MEASURING: 0x0001_0020,
@@ -10052,7 +11509,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is recovery state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_RECOVERY: 0x0001_0021,
@@ -10060,7 +11517,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is backdrive state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_BACKDRIVE: 0x0001_0022,
@@ -10068,7 +11525,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is handguiding state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_HANDGUIDE: 0x0001_0023,
@@ -10076,7 +11533,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is under remote control.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_REMOTE_CONTROL_MODE: 0x0001_0024,
@@ -10084,7 +11541,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because data is being exported
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_EXPORTING_DATA: 0x0001_0025,
@@ -10092,7 +11549,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because data is being imported
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_IMPORTING_DATA: 0x0001_0026,
@@ -10100,7 +11557,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because update is in progress.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_UPDATE: 0x0001_0027,
@@ -10108,7 +11565,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because restore is in progress.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_RESTORE: 0x0001_0028,
@@ -10116,7 +11573,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because factory reset is in progress.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_DURING_FACTORY_RESET: 0x0001_0029,
@@ -10124,18 +11581,18 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to change state of module package because it is under safety stop.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-     ERROR_DURING_SAFETY_STOP: 0x0001_002a,
+    ERROR_DURING_SAFETY_STOP: 0x0001_002a,
 
-     /**
-      * Failed to change state of module package because it is under emergency stop.
-      *
-      * @api-version 2
-      * @user
-      */
-     ERROR_DURING_EMERGENCY_STOP: 0x0001_002b,
+    /**
+     * Failed to change state of module package because it is under emergency stop.
+     *
+     * @apiVersion 2
+     * @user
+     */
+    ERROR_DURING_EMERGENCY_STOP: 0x0001_002b,
     // [END] COMMON ERRORS /////////////////////////
 
 
@@ -10143,7 +11600,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * A module package which has same package name has been already installed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_ALREADY_INSTALLED: 0x0010_0001,
@@ -10154,7 +11611,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to update the module package because the target module package's version is lower or same with the previous package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_INVALID_VERSION: 0x0100_0001,
@@ -10162,10 +11619,18 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to update the module package because buyer account has been changed.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ERROR_BUYER_ACCOUNT_CHANGED: 0x0100_0002,
+
+    /**
+     * Failed to update the module package because the target module package's sdk version is lower with the previous package.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    ERROR_INVALID_SDK_VERSION: 0x0100_0003,
     // [END] UPDATE ERRORS /////////////////////////
 
 
@@ -10173,7 +11638,7 @@ export const ModulePackageInstallErrorCode = {
     /**
      * Failed to clear data of the module which is requested to uninstall.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ERROR_FAILED_TO_CLEAR_DATA: 0x1000_0001
@@ -10188,28 +11653,28 @@ export type ModulePackageInstallErrorCode = typeof ModulePackageInstallErrorCode
  * Enumeration type constant that refers to types of view in which {@link ModuleScreen} is rendered.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const ScreenType = {
     /**
      * Tab screen.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TAB: 1,
     /**
      * Full screen.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FULL_SCREEN: 2,
     /**
      * Popup screen.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     POPUP_SCREEN: 3
@@ -10223,38 +11688,45 @@ export type ScreenType = typeof ScreenType[keyof typeof ScreenType];
  * Enumeration type constant that refers to types of popup screen's mode.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const PopupScreenMode = {
     /**
      * Single screen mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SINGLE: "single",
     /**
      * Dual screen mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DUAL: "dual",
     /**
      * Single screen mode only.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SINGLE_ONLY: "singleOnly",
     /**
      * Dual screen mode only.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    DUAL_ONLY: "dualOnly"
+    DUAL_ONLY: "dualOnly",
+    /**
+     * Isolated single screen mode.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    ISOLATED_SINGLE: "isolatedSingle"
 } as const;
 /**
  * @ignore
@@ -10265,7 +11737,7 @@ export type PopupScreenMode = typeof PopupScreenMode[keyof typeof PopupScreenMod
  * Metadata for a popup screen component.
  * Popup screen provides a feature of switching between single screen and dual screen.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type PopupScreenData = {
@@ -10276,7 +11748,7 @@ export type PopupScreenData = {
          * - maximum: 1264px x 706px
          * Comes from 'screens - data - size - default' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         default?: {
@@ -10284,7 +11756,7 @@ export type PopupScreenData = {
              * Default width size.
              * Comes from 'screens - data - size - default - width' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             width: number,
@@ -10292,7 +11764,7 @@ export type PopupScreenData = {
              * Default height size.
              * Comes from 'screens - data - size - default - height' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             height: number
@@ -10303,7 +11775,7 @@ export type PopupScreenData = {
          * - maximum: 1264px x 706px
          * Comes from 'screens - data - size - single' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         single?: {
@@ -10311,7 +11783,7 @@ export type PopupScreenData = {
              * Single screen's minimum width size. It cannot be smaller than 300px
              * Comes from 'screens - data - size - single - minWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             minWidth?: number,
@@ -10319,7 +11791,7 @@ export type PopupScreenData = {
              * Single screen's minimum height size. It cannot be smaller than 300px
              * Comes from 'screens - data - size - single - minHeight' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             minHeight?: number,
@@ -10327,7 +11799,7 @@ export type PopupScreenData = {
              * Single screen's maximum width size. It cannot be larger than 1264px.
              * Comes from 'screens - data - size - single - maxWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             maxWidth?: number,
@@ -10335,7 +11807,7 @@ export type PopupScreenData = {
              * Single screen's maximum height size. It cannot be larger than 706px.
              * Comes from 'screens - data - size - single - maxHeight' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             maxHeight?: number
@@ -10346,7 +11818,7 @@ export type PopupScreenData = {
              * The minimum width of a dual screen must be twice as large as the width of {@link PopupScreenData.size.single.minWidth}.
              * Comes from 'screens - data - size - dual - minWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             minWidth?: number,
@@ -10354,7 +11826,7 @@ export type PopupScreenData = {
              * Dual screen's minimum height size. It cannot be smaller than 300px.
              * Comes from 'screens - data - size - dual - minHeight' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             minHeight?: number,
@@ -10362,7 +11834,7 @@ export type PopupScreenData = {
              * Dual screen's maximum width size. It cannot be larger than 1264px.
              * Comes from 'screens - data - size - dual - maxWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             maxWidth?: number,
@@ -10370,7 +11842,7 @@ export type PopupScreenData = {
              * Dual screen's maximum height size. It cannot be larger than 706px.
              * Comes from 'screens - data - size - dual - maxHeight' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             maxHeight?: number,
@@ -10379,7 +11851,7 @@ export type PopupScreenData = {
              * The sum of the minimum widths of the left and right screens must be less than {@link PopupScreenData.size.dual.maxWidth}.
              * Comes from 'screens - data - size - dual - leftMinWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             leftMinWidth?: number,
@@ -10388,10 +11860,44 @@ export type PopupScreenData = {
              * The sum of the minimum widths of the left and right screens must be less than {@link PopupScreenData.size.dual.maxWidth}.
              * Comes from 'screens - data - size - dual - rightMinWidth' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             rightMinWidth?: number
+        },
+        isolatedSingle?: {
+            /**
+             * Isolated single screen's minimum width size. It cannot be smaller than 300px
+             * Comes from 'screens - data - size - isolatedSingle - minWidth' of the manifest.json.
+             *
+             * @apiVersion 4
+             * @system
+             */
+            minWidth?: number,
+            /**
+             * Isolated Single screen's minimum height size. It cannot be smaller than 300px
+             * Comes from 'screens - data - size - isolatedSingle - minHeight' of the manifest.json.
+             *
+             * @apiVersion 4
+             * @system
+             */
+            minHeight?: number,
+            /**
+             * Isolated Single screen's maximum width size. It cannot be larger than 1264px.
+             * Comes from 'screens - data - size - isolatedSingle - maxWidth' of the manifest.json.
+             *
+             * @apiVersion 4
+             * @system
+             */
+            maxWidth?: number,
+            /**
+             * Isolated Single screen's maximum height size. It cannot be larger than 706px.
+             * Comes from 'screens - data - size - isolatedSingle - maxHeight' of the manifest.json.
+             *
+             * @apiVersion 4
+             * @system
+             */
+            maxHeight?: number
         }
     }
     /**
@@ -10399,7 +11905,7 @@ export type PopupScreenData = {
      * Default value is center.
      * Comes from 'screens - data - defaultPosition' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     defaultPosition?: {
@@ -10408,7 +11914,7 @@ export type PopupScreenData = {
          * Default value is center.
          * Comes from 'screens - data - defaultPosition - x' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         x: number,
@@ -10417,7 +11923,7 @@ export type PopupScreenData = {
          * Default value is center.
          * Comes from 'screens - data - defaultPosition - y' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         y: number
@@ -10426,14 +11932,15 @@ export type PopupScreenData = {
      * Set a default screen mode.
      * Default value is {@link PopupScreenMode.SINGLE}.
      * Available types are:
-     * - {@link PopupScreenMode.SINGLE}: start as 'single' mode. user can change to 'dual' mode.
+     * - {@link PopupScreenMode.SINGLE}: start as 'single' mode. user can change to 'dual' or 'isolated single' mode.
      * - {@link PopupScreenMode.DUAL}: start as 'dual' mode. user can change to 'single' mode.
      * - {@link PopupScreenMode.SINGLE_ONLY}: start as 'single' mode and not support 'dual' mode.
      * - {@link PopupScreenMode.DUAL_ONLY}: start as 'dual' mode and not support 'single' mode.
+     * - {@link PopupScreenMode.ISOLATED_SINGLE}: start as 'isolated single' mode.
      *
      * Comes from 'screens - data - defaultScreenMode' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     defaultScreenMode?: PopupScreenMode,
@@ -10442,7 +11949,7 @@ export type PopupScreenData = {
      * Default value is false.
      * Comes from 'screens - data - keepLastSize' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     keepLastSize?: boolean,
@@ -10451,7 +11958,7 @@ export type PopupScreenData = {
      * Default value is false.
      * Comes from 'screens - data - keepLastPosition' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     keepLastPosition?: boolean,
@@ -10460,7 +11967,7 @@ export type PopupScreenData = {
      * Default value is false.
      * Comes from 'screens - data - keepLastScreenMode' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     keepLastScreenMode?: boolean,
@@ -10469,7 +11976,7 @@ export type PopupScreenData = {
      * Default value is false.
      * Comes from 'screens - data - useSeparatorBar' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     useSeparatorBar?: boolean,
@@ -10478,15 +11985,24 @@ export type PopupScreenData = {
      * Default value is false.
      * Comes from 'screens - data - keepLastSeparatorBarRatio' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     keepLastSeparatorBarRatio?: boolean,
     /**
+     * Whether to enable transparency when the header section is long-pressed.
+     * Default value is false.
+     * Comes from 'screens - data - enableTransparencyOnPress' of the manifest.json.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    enableTransparencyOnPress?: boolean,
+    /**
      * Sub popup screen components information for single screen. If you define sub screens in here, then user can select a single screen in single screen.
      * Comes from 'screens - data - subScreens' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     subScreens?: {
@@ -10494,7 +12010,7 @@ export type PopupScreenData = {
          * A component name.
          * Comes from 'screens - data - subScreens - name' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         name: string,
@@ -10502,16 +12018,24 @@ export type PopupScreenData = {
          * A component id to distinguish components which are implemented in the module package.
          * Comes from 'screens - data - subScreens - id' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
-        id: string
+        id: string,
+        /**
+         * Check if it is in isolated single mode
+         * Comes from 'screens - data - subScreens - id' of the manifest.json.
+         *
+         * @apiVersion 4
+         * @system
+         */
+        isolated?: boolean;
     }[],
     /**
      * Information of Popup screen components for dual screen. It is used to initialize dual screen's left and right screen.
      * Comes from 'screens - data - dualScreen' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     dualScreen?: {
@@ -10519,7 +12043,7 @@ export type PopupScreenData = {
          * A title of dual screen.
          * Comes from 'screens - data - dualScreen - name' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         name: string,
@@ -10527,7 +12051,7 @@ export type PopupScreenData = {
          * Left screen component information of dual screen.
          * Comes from 'screens - data - dualScreen - leftScreen' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         leftScreen: {
@@ -10535,7 +12059,7 @@ export type PopupScreenData = {
              * A component id to distinguish components which are implemented in the module package.
              * Comes from 'screens - data - dualScreen - leftScreen - id' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             id: string,
@@ -10544,7 +12068,7 @@ export type PopupScreenData = {
          * Right screen component information of dual screen.
          * Comes from 'screens - data - dualScreen - rightScreen' of the manifest.json.
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         rightScreen: {
@@ -10552,7 +12076,7 @@ export type PopupScreenData = {
              * A component id to distinguish components which are implemented in the module package.
              * Comes from 'screens - data - dualScreen - rightScreen - id' of the manifest.json.
              *
-             * @api-version 1
+             * @apiVersion 1
              * @system
              */
             id: string,
@@ -10563,21 +12087,21 @@ export type PopupScreenData = {
 /**
  * The interface represents events that occur due to the user interacting with a popup screen component.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type PopupScreenDragEvent = {
     /**
      * The event's screen top coordinate.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly top: number;
     /**
      * The event's screen left coordinate.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly left: number;
@@ -10587,7 +12111,7 @@ export type PopupScreenDragEvent = {
  * Overall information about the contents of a module package.
  * This corresponds to all the information collected from manifest.json.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModulePackageInfo {
@@ -10595,7 +12119,7 @@ export interface IModulePackageInfo {
      * The name of the module. Comes from 'name' of the manifest.json.
      * It is used to display name on DART-Platform's Home or DART-Store.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly name: string;
@@ -10605,7 +12129,7 @@ export interface IModulePackageInfo {
      * It is used as unique key to distinguish each module package in DART-Store and DART-Platform.
      * If DART-Store has already an uploaded content as same package name, then you cannot upload your module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageName: string;
@@ -10620,7 +12144,7 @@ export interface IModulePackageInfo {
      *  - We recommend that you follow the [Semantic Versioning](https://semver.org/)({major}. {Minor}. {Patch}).
      *  - (e.g. 1.10.13)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly version: string;
@@ -10628,7 +12152,7 @@ export interface IModulePackageInfo {
     /**
      * An integer designating the DART-API version that the module package targets. Comes from 'skdVersion' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly sdkVersion: string;
@@ -10637,7 +12161,7 @@ export interface IModulePackageInfo {
      * An icon file path that represented the module package.
      * It must be set as a reference to image resource like as: 'assets/images/icon.png"
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly icon: string;
@@ -10645,7 +12169,7 @@ export interface IModulePackageInfo {
     /**
      * A path of user module package file (.dm)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly drscModulePackageFile: string | null;
@@ -10653,31 +12177,31 @@ export interface IModulePackageInfo {
     /**
      * A path of framework module package file (.dm)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly drcfModulePackageFile: string | null;
 
     /**
-     * An array of compatible Robot's model names.
-     *
-     * @api-version 1
-     * @user
-     */
-    readonly compatibleRobotModels: string[];
-
-    /**
      * Whether the module has been certificated through Dart-Store.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly certificated: boolean;
 
     /**
+     * An array of compatible Robot's model names.
+     *
+     * @apiVersion 1
+     * @user
+     */
+    readonly compatibleRobotModels: string[];
+
+    /**
      * An array of Controller's serial ID which are allowed to install.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly allowedControllers: string[];
@@ -10685,7 +12209,7 @@ export interface IModulePackageInfo {
     /**
      * Whether paid module package or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly paid: boolean;
@@ -10693,7 +12217,7 @@ export interface IModulePackageInfo {
     /**
      * A developer name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly developer: string;
@@ -10702,7 +12226,7 @@ export interface IModulePackageInfo {
      * A main script file path that is contains a main class which is inherited {@link BaseModule}.
      * The script file will be loaded by system on HTML to get a main class of the module.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly main: string;
@@ -10711,7 +12235,7 @@ export interface IModulePackageInfo {
      * A permissions array that are needed to run this module package.
      * Comes from 'usesPermissions' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly usesPermissions: string[];
@@ -10720,7 +12244,7 @@ export interface IModulePackageInfo {
      * A supported language code array that are supported language on this module package.
      * Comes from 'supportedLanguages' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly supportedLanguages: string[];
@@ -10729,7 +12253,7 @@ export interface IModulePackageInfo {
      * An array of package name which are needed package to run this.
      * Comes from 'requiredPackageNames' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly requiredPackageNames: string[];
@@ -10749,7 +12273,7 @@ export interface IModulePackageInfo {
      * - {@link Manifest.USER_TYPE.DASHBOARD}
      * - {@link Manifest.USER_TYPE.ETC}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly type: string;
@@ -10758,7 +12282,7 @@ export interface IModulePackageInfo {
      * An array of screen component info ({@link IModuleScreenInfo}).
      * Comes from 'screens' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly screens: IModuleScreenInfo[];
@@ -10767,7 +12291,7 @@ export interface IModulePackageInfo {
      * An array of service component info ({@link IModuleServiceInfo}).
      * Comes from 'services' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly services: IModuleServiceInfo[];
@@ -10776,7 +12300,7 @@ export interface IModulePackageInfo {
      * An array of database component info ({@link IModuleDatabaseInfo}).
      * Comes from 'databases' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly databases: IModuleDatabaseInfo[];
@@ -10785,7 +12309,7 @@ export interface IModulePackageInfo {
      * An array of framework module info ({@link IFrameworkModuleInfo}).
      * Comes from manifest.json of framework module.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly frameworkModules: IFrameworkModuleInfo[];
@@ -10793,7 +12317,7 @@ export interface IModulePackageInfo {
     /**
      * Whether the paid module package is activated or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly activated: boolean;
@@ -10801,7 +12325,7 @@ export interface IModulePackageInfo {
     /**
      * Whether the module package has system permission or not.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly isSystemPackage: boolean;
@@ -10810,7 +12334,7 @@ export interface IModulePackageInfo {
      * Whether the module package is essential package or not.
      * If it is essential package then the module cannot delete from Dart-Platform.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly isEssentialPackage: boolean;
@@ -10818,7 +12342,7 @@ export interface IModulePackageInfo {
     /**
      * A directory path where is installed the module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageDirPath: string;
@@ -10826,7 +12350,7 @@ export interface IModulePackageInfo {
     /**
      * Size of package in bytes.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageSize: number;
@@ -10834,7 +12358,7 @@ export interface IModulePackageInfo {
     /**
      * The package installed date.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly installedDate: number;
@@ -10842,7 +12366,7 @@ export interface IModulePackageInfo {
     /**
      * The package updated date.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly updatedDate: number;
@@ -10856,7 +12380,7 @@ export interface IModulePackageInfo {
      * - {@link ModulePackageState.UNINSTALLING}
      * - {@link ModulePackageState.BROKEN}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     packageState: number;
@@ -10867,7 +12391,7 @@ export interface IModulePackageInfo {
      * @param componentId The component id of the desired module package.
      * @return The {@link IModuleScreenInfo} object about the component id, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getScreenInfo(componentId: string): IModuleScreenInfo | null;
@@ -10878,7 +12402,7 @@ export interface IModulePackageInfo {
      * @param componentId The component id of the desired module package.
      * @return The {@link IModuleServiceInfo} object about the component id, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getServiceInfo(componentId: string): IModuleServiceInfo | null;
@@ -10889,7 +12413,7 @@ export interface IModulePackageInfo {
      * @param permission The permission name to check.
      * @return Return true if the module package has the permission.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     hasPermission(permission: string): boolean;
@@ -10900,28 +12424,52 @@ export interface IModulePackageInfo {
      * @param context A context to check a permission.
      * @return An account information or null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getBuyerAccount(context: Context): string | null;
 
     /**
-     * Compare versions and the desired version for order.
+     * Compare the current version with a target version according to Semantic Versioning (SemVer 2.0.0).
      *
-     * @param version A version to be compared.
-     * @return A negative integer, zero, or a positive integer as this version is less than, equal to, or greater than the argument.
+     * This method compares this object's version (the source version) with the provided target version string
+     * following the Semantic Versioning specification.
      *
-     * @api-version 1
+     * Version normalization:
+     * - Valid SemVer versions are compared as-is (e.g., '1.0.0', '1.0.0-alpha')
+     * - Incomplete or prefixed versions are coerced into valid SemVer (e.g., '1.0' → '1.0.0', 'v1.2.3' → '1.2.3')
+     * - Invalid versions that cannot be parsed return 0 (treated as equal)
+     *
+     * Pre-release version precedence rules:
+     * - Normal versions have higher precedence than pre-release versions (e.g., 1.0.0 > 1.0.0-alpha)
+     * - Pre-release identifiers are compared left to right
+     * - Numeric identifiers are compared numerically (e.g., 1 < 2 < 10)
+     * - Alphanumeric identifiers are compared lexically (e.g., alpha < beta < rc)
+     * - Numeric identifiers have lower precedence than non-numeric identifiers (e.g., 1 < alpha)
+     * - A version with more pre-release fields has higher precedence (e.g., 1.0.0-alpha < 1.0.0-alpha.1)
+     *
+     * @param targetVersion - Target version to compare against.
+     * @returns A negative integer if this version < targetVersion,
+     *          zero if equal or invalid,
+     *          or a positive integer if this version > targetVersion.
+     *
+     * @example
+     * thisVersion.compareVersion('2.0.0');         // returns negative if this < 2.0.0
+     * thisVersion.compareVersion('1.0.0');         // returns 0 if equal
+     * thisVersion.compareVersion('1.0.0-alpha');   // returns positive if this is stable version
+     * thisVersion.compareVersion('invalid');       // returns 0 if invalid version
+     *
+     * @apiVersion 1
      * @user
      */
-    compareVersion(version: string): number;
+    compareVersion(targetVersion: string): number;
 
     /**
      * Get a display name about {@link type}.
      *
      * @return A display name about user module type if package has a user module, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getUserModuleTypeName(): string | null;
@@ -10931,7 +12479,7 @@ export interface IModulePackageInfo {
      *
      * @return An array of display name about framework module types if package has framework modules, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getFrameworkModuleTypeNames(): string[] | null;
@@ -10941,7 +12489,7 @@ export interface IModulePackageInfo {
      *
      * @return An array of display name about framework module sub types if package has framework modules, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getFrameworkModuleSubTypeNames(): string[] | null;
@@ -10949,7 +12497,7 @@ export interface IModulePackageInfo {
     /**
      * Return information as formatted string about this module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dump(): string;
@@ -10958,7 +12506,7 @@ export interface IModulePackageInfo {
 /**
  * Base type containing information common to all module components ({@link IModuleScreenInfo}, {@link IModuleServiceInfo}).
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleComponentInfo {
@@ -10968,7 +12516,7 @@ export interface IModuleComponentInfo {
      * - typeof {@link ModuleScreen}
      * - typeof {@link ModuleService}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     type: string;
@@ -10976,7 +12524,7 @@ export interface IModuleComponentInfo {
     /**
      * A component name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     name: string;
@@ -10984,7 +12532,7 @@ export interface IModuleComponentInfo {
     /**
      * A component id to distinguish components which are implemented in the module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     id: string;
@@ -10992,17 +12540,25 @@ export interface IModuleComponentInfo {
     /**
      * A list of messageFilter to retrieve an appropriate component about a {@link Message}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     messageFilters: MessageFilter[];
+
+    /**
+     * A set of additional data that is consists of key and value pair.
+     *
+     * @apiVersion 1
+     * @user
+     */
+    data?: Record<string, any> | PopupScreenData;
 }
 
 /**
  * Information you can retrieve about a particular module screen.
  * This corresponds to information collected from the manifest.json's 'screens'.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleScreenInfo extends IModuleComponentInfo {
@@ -11010,7 +12566,7 @@ export interface IModuleScreenInfo extends IModuleComponentInfo {
      * An icon file path that represented the screen component.
      * It must be set as a reference to image resource like as: 'assets/images/icon.png"
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     icon: string;
@@ -11020,7 +12576,7 @@ export interface IModuleScreenInfo extends IModuleComponentInfo {
  * Information you can retrieve about a particular module service.
  * This corresponds to information collected from the manifest.json's 'services'.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleServiceInfo extends IModuleComponentInfo {
@@ -11031,7 +12587,7 @@ export interface IModuleServiceInfo extends IModuleComponentInfo {
  * Information you can retrieve about a particular module service.
  * This corresponds to information collected from the manifest.json's 'services'.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleDatabaseInfo extends IModuleComponentInfo {
@@ -11042,14 +12598,14 @@ export interface IModuleDatabaseInfo extends IModuleComponentInfo {
  * Information you can retrieve about a particular framework module.
  * This corresponds to information collected from the framework module's manifest.json.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type IFrameworkModuleInfo = {
     /**
      * The name of the framework module. Comes from 'ModuleName' of the manifest.json.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     name: string,
@@ -11058,7 +12614,7 @@ export type IFrameworkModuleInfo = {
      * - {@link Manifest.FRAMEWORK_TYPE.COMMUNICATION}
      * - {@link Manifest.FRAMEWORK_TYPE.CONTROL}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     type: string,
@@ -11071,7 +12627,7 @@ export type IFrameworkModuleInfo = {
      * - {@link Manifest.FRAMEWORK_SUB_TYPE.FORCE_COMPLIANCE}
      * - {@link Manifest.FRAMEWORK_SUB_TYPE.OTHERS}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     subType: string
@@ -11080,14 +12636,14 @@ export type IFrameworkModuleInfo = {
 /**
  * Information that is returned from resolving a message against a MessageFilter.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleResolveInfo {
     /**
      * The {@link IModulePackageInfo} object which is owner of the {@link screenInfo} or the {@link serviceInfo}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly packageInfo: IModulePackageInfo;
@@ -11095,7 +12651,7 @@ export interface IModuleResolveInfo {
     /**
      * The component info that corresponds to this resolution match.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly screenInfo: IModuleScreenInfo | null;
@@ -11103,7 +12659,7 @@ export interface IModuleResolveInfo {
     /**
      * The component info that corresponds to this resolution match.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly serviceInfo: IModuleServiceInfo | null;
@@ -11111,7 +12667,7 @@ export interface IModuleResolveInfo {
     /**
      * The component info that corresponds to this resolution match.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly databaseInfo: IModuleDatabaseInfo | null;
@@ -11120,7 +12676,7 @@ export interface IModuleResolveInfo {
 /**
  * An interface to callback states of bound with component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleComponentBinder {
@@ -11132,7 +12688,7 @@ export interface IModuleComponentBinder {
      * @param componentId A id of bound component.
      * @param channel An empty {@link IModuleChannel}. It should be defined events to communicate with the bound component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onBound(packageName: string, componentId: string, channel: IModuleChannel): void;
@@ -11143,7 +12699,7 @@ export interface IModuleComponentBinder {
      * @param packageName A package name of unbound component.
      * @param componentId A id of unbound component.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onUnbound(packageName: string, componentId: string): void;
@@ -11152,7 +12708,7 @@ export interface IModuleComponentBinder {
 /**
  * An interface to communicate with another component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleChannel {
@@ -11162,7 +12718,7 @@ export interface IModuleChannel {
      * @param eventName An event name.
      * @param args Any parameters which are sent.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     send(eventName: string, ...args: any): void;
@@ -11173,7 +12729,7 @@ export interface IModuleChannel {
      * @param eventName An event name.
      * @param listener A listener to receive the given event.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     receive(eventName: string, listener: (...args: any) => void): void;
@@ -11184,7 +12740,7 @@ export interface IModuleChannel {
      * @param eventNames Event names to search.
      * @return Return true if the given events are registered all on another-side channel, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     containsOnAnotherSide(eventNames: string[]): boolean;
@@ -11195,7 +12751,7 @@ export interface IModuleChannel {
      * @param eventName An event name to search.
      * @param listener A listener to remove.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     remove(eventName: string, listener: (...args: any) => void): void;
@@ -11205,7 +12761,7 @@ export interface IModuleChannel {
      *
      * @param eventName An event name to remove.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     removeAll(eventName: string): void;
@@ -11214,7 +12770,7 @@ export interface IModuleChannel {
 /**
  * An interface to communicate with another component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleMessenger {
@@ -11225,7 +12781,7 @@ export interface IModuleMessenger {
      * @param event An event.
      * @param data A data set of key and value pair.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     send(context: Context, event: string, data: Record<string, any>): void;
@@ -11237,7 +12793,7 @@ export interface IModuleMessenger {
      * @param event An event.
      * @param listener A listener to receive data of the given event.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     receive(context: Context, event: string, listener: (data: Record<string, any>) => void): void;
@@ -11249,7 +12805,7 @@ export interface IModuleMessenger {
      * @param event An event to search.
      * @param listener A listener to be removed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     remove(context: Context, event: string, listener: (data: Record<string, any>) => void): void;
@@ -11261,7 +12817,7 @@ export interface IModuleMessenger {
      * @param context A caller's context.
      * @param event An event to be removed. If it is not set, then all listeners which are registered by the context will be removed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     removeAll(context: Context, event?: string): void;
@@ -11270,7 +12826,7 @@ export interface IModuleMessenger {
 /**
  * A listener to know when a running component's state has been changed.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type ModuleComponentStopListener = (context: Context) => void;
@@ -11278,7 +12834,7 @@ export type ModuleComponentStopListener = (context: Context) => void;
 /**
  * Interface definition for a callback to be invoked when a framework module's state is changed.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface FrameworkModuleStateListener {
@@ -11288,7 +12844,7 @@ export interface FrameworkModuleStateListener {
      * @param packageName The unloaded framework module's package name.
      * @param uniqueId The unloaded framework module's unique id.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onUnloaded(packageName: string, uniqueId: number): void;
@@ -11299,24 +12855,152 @@ export interface FrameworkModuleStateListener {
      * @param packageName The unloaded framework module's package name.
      * @param uniqueId The unloaded framework module's unique id.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     onReloaded(packageName: string, uniqueId: number): void;
 }
 
 /**
+ * Options for installing module package.
+ *
+ * @apiVersion 1
+ * @system
+ */
+export type PackageInstallOptions = {
+    /**
+     * Set true to hide feedback UI (e.g. Toast, Dialog, etc.)
+     *
+     * @apiVersion 1
+     * @system
+     */
+    hideUi?: boolean;
+}
+
+/**
+ * Options for updating module package.
+ *
+ * @apiVersion 1
+ * @system
+ */
+export type PackageUpdateOptions = {
+    /**
+     * Set true to hide feedback UI (e.g. Toast, Dialog, etc.)
+     *
+     * @apiVersion 1
+     * @system
+     */
+    hideUi?: boolean;
+}
+
+/**
+ * Options for uninstalling module package.
+ *
+ * @apiVersion 1
+ * @system
+ */
+export type PackageInstallOrUpdateOptions = {
+    /**
+     * Set true to hide feedback UI (e.g. Toast, Dialog, etc.)
+     *
+     * @apiVersion 1
+     * @system
+     */
+    hideUi?: boolean;
+}
+
+/**
+ * Options for uninstalling module package.
+ *
+ * @apiVersion 1
+ * @system
+ */
+export type PackageUninstallOptions = {
+    /**
+     * Set true to hide feedback UI (e.g. Toast, Dialog, etc.)
+     *
+     * @apiVersion 1
+     * @system
+     */
+    hideUi?: boolean;
+}
+
+/**
+ * Information about a module's component to be started.
+ *
+ * @apiVersion 5
+ * @system
+ */
+export type StartingComponentInfo = {
+    /**
+     * The name of the package containing the component.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly packageName: string;
+
+    /**
+     * The name of the module.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly moduleName: string;
+
+    /**
+     * The name of the component.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly componentName: string;
+
+    /**
+     * The action to be performed by the component.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly action?: string;
+
+    /**
+     * The category of the component.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly category?: string;
+
+    /**
+     * The unique identifier of the component.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly componentId?: string;
+
+    /**
+     * Indicates whether the component should be visible in the Settings module.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly userVisible: boolean;
+}
+
+/**
  * System manager for managing module packages.
  * Through this you can retrieve various kinds of information related to the module packages that are currently installed on the DART-Platform.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModulePackageManager extends ISystemManager {
     /**
      * {@link Monitorable} an array of {@link IModulePackageInfo}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly packageInfos: Monitorable<IModulePackageInfo[]>;
@@ -11324,7 +13008,7 @@ export interface IModulePackageManager extends ISystemManager {
     /**
      * {@link Monitorable} an array of favorite component data.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly favoriteComponentInfos: Monitorable<{ packageName: string, componentId: string }[]>;
@@ -11332,10 +13016,18 @@ export interface IModulePackageManager extends ISystemManager {
     /**
      * {@link Monitorable} an array of target framework modules to loading automatically.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly autoLoadFrameworkModules: Monitorable<{ packageName: string, subTypes: string[] }[]>;
+
+    /**
+     * {@link Monitorable} an array of {@link StartingComponentInfo}.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    readonly startingComponents: Monitorable<StartingComponentInfo[]>;
 
     /**
      * Install the given module package file or data.
@@ -11346,13 +13038,13 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param packageFile A .dm file path or data of the module package to install.
      * @param name A name of a requested module package.
-     * @param options Additional options. The options should be used by system or system module.
+     * @param options Additional options ({@link PackageInstallOptions}).
      * @return {@link IModulePackageInfo} object after installation the module successfully, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    install(packageFile: string | Uint8Array, name: string, options?: { hideUi?: boolean, packageName?: string, buyerAccount?: string, paid?: boolean }): Promise<IModulePackageInfo>;
+    install(packageFile: string | Uint8Array, name: string, options?: PackageInstallOptions): Promise<IModulePackageInfo>;
 
     /**
      * Update the given module package file or data.
@@ -11364,13 +13056,13 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param packageFile A .dm file path or data of the module package to install.
      * @param name A name of a requested module package.
-     * @param options Additional options. The options should be used by system or system module.
+     * @param options Additional options ({@link PackageUpdateOptions}).
      * @return {@link IModulePackageInfo} object after installation the module successfully, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    update(packageFile: string | Uint8Array, name: string, options?: { hideUi?: boolean }): Promise<IModulePackageInfo>;
+    update(packageFile: string | Uint8Array, name: string, options?: PackageUpdateOptions): Promise<IModulePackageInfo>;
 
     /**
      * Install the given module package file or data.
@@ -11378,13 +13070,13 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param packageFile A .dm file path or data of the module package to install.
      * @param name A name of a requested module package.
-     * @param options Additional options. The options should be used by system or system module.
+     * @param options Additional options ({@link PackageInstallOrUpdateOptions}).
      * @return {@link IModulePackageInfo} object after installation the module successfully, otherwise null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    installOrUpdate(packageFile: string | Uint8Array, name: string, options?: { hideUi?: boolean }): Promise<IModulePackageInfo>;
+    installOrUpdate(packageFile: string | Uint8Array, name: string, options?: PackageInstallOrUpdateOptions): Promise<IModulePackageInfo>;
 
     /**
      * Uninstall the given module package name.
@@ -11392,20 +13084,20 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param packageName A package name of the module package to uninstall.
      * @param name A name of a requested module package.
-     * @param options Additional options. The options should be used by system or system module.
+     * @param options Additional options ({@link PackageUninstallOptions}).
      * @return Return true if the package has been uninstalled successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    uninstall(packageName: string, name: string, options?: { hideUi?: boolean }): Promise<boolean>;
+    uninstall(packageName: string, name: string, options?: PackageUninstallOptions): Promise<void>;
 
     /**
      * Call to retrieve all installed module packages.
      *
      * @return Return array of {@link IModulePackageInfo} objects containing information about the module package, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getModulePackageInfos(): IModulePackageInfo[];
@@ -11413,10 +13105,10 @@ export interface IModulePackageManager extends ISystemManager {
     /**
      * Call to retrieve installed module packages that matched with the module type.
      *
-     * @param type The module type of the desired module package. If it is null or not defined, all installed module packages are retrieved.
-     * @return Return array of {@link IModulePackageInfo} objects containing information about the module package, or null if there are none.
+     * @param type The module type of the desired module package. This corresponds to the {@link IModulePackageInfo.type} property.
+     * @return Return array of {@link IModulePackageInfo} objects containing information about the module package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getModulePackageInfosByType(type: string): IModulePackageInfo[];
@@ -11427,7 +13119,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param packageName The package name of the desired module package.
      * @return {@link IModulePackageInfo} object containing information about the module package, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getModulePackageInfo(packageName: string): IModulePackageInfo | null;
@@ -11438,7 +13130,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param message The message of the desired module package.
      * @return Return array of {@link IModuleResolveInfo} objects containing information about the module package, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     queryModuleScreenInfo(message: Message): IModuleResolveInfo[];
@@ -11449,7 +13141,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param message The message of the desired module package.
      * @return Return array of {@link IModuleResolveInfo} objects containing information about the module package, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     queryModuleServiceInfo(message: Message): IModuleResolveInfo[];
@@ -11460,7 +13152,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param message The message of the desired module package.
      * @return Return array of {@link IModuleResolveInfo} objects containing information about the module package, or null if there are none.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     queryModuleDatabaseInfo(message: Message): IModuleResolveInfo[];
@@ -11471,7 +13163,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param packageName The package name of the desired module package.
      * @return Whether the given module package is installed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     isInstalled(packageName: string): boolean;
@@ -11483,10 +13175,21 @@ export interface IModulePackageManager extends ISystemManager {
      * @param componentId The component id of the desired module package.
      * @param favorite True if the component is set as favorite.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setFavoriteComponent(packageName: string, componentId: string | null, favorite: boolean): void;
+
+    /**
+     * Set favorite state of components. The previous favorite components will be replaced with {@link components}.
+     *
+     * @param components package
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setFavoriteComponents(components: { packageName: string, componentId: string }[]): Promise<boolean>;
 
     /**
      * Set a staring module component.
@@ -11495,19 +13198,20 @@ export interface IModulePackageManager extends ISystemManager {
      * @param packageName The package name of the desired module package.
      * @param options optional information about the component of the starting module package.
      * @param enabled True if you want to set the module package as starting module.
+     * @param userVisible False if you want to hide from the Setting module. Default is True.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    setStartingComponent(packageName: string, options: { action?: string, category?: string, componentId?: string } | null, enabled: boolean): boolean;
+    setStartingComponent(packageName: string, options: { action?: string, category?: string, componentId?: string } | null, enabled: boolean, userVisible?: boolean): Promise<boolean>;
 
     /**
      * Return essential module package names
      *
      * @return module package names which are required essentially to run DART-Platform.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getEssentialModulePackageNames(): string[];
@@ -11517,7 +13221,7 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @return module package names which are essentially registered as shortcut.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getEssentialShortcutModulePackageNames(): string[];
@@ -11527,7 +13231,7 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @return An array of {@link FrameworkModulePackageInfo}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getInstalledFrameworkModulePackages(): Promise<FrameworkModulePackageInfo[]>;
@@ -11540,7 +13244,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @return status operation status {@link FrameworkModuleStatus}
      *         uniqueId module handle uniqueId.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     loadFrameworkModule(packageName: string, subType: string): Promise<{ status: FrameworkModuleStatus, uniqueId: number }>;
@@ -11551,7 +13255,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param uniqueId The unique id of module to be unloaded.
      * @return An operation status {@link FrameworkModuleStatus}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unloadFrameworkModule(uniqueId: number): Promise<FrameworkModuleStatus>;
@@ -11564,7 +13268,7 @@ export interface IModulePackageManager extends ISystemManager {
      * @param subType A desired framework module's subtype {@link Manifest.FRAMEWORK_SUB_TYPE}. If {@link subType} is null and {@link enabled} is false, all subTypes will be disabled.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setAutoLoadFrameworkModuleEnabled(enabled: boolean, packageName: string, subType?: string): Promise<boolean>;
@@ -11574,7 +13278,7 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param listener The {@link FrameworkModuleStateListener} to be registered.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerFrameworkModuleStateListener(listener: Partial<FrameworkModuleStateListener>): void;
@@ -11584,7 +13288,7 @@ export interface IModulePackageManager extends ISystemManager {
      *
      * @param listener The {@link FrameworkModuleStateListener} to be unregistered.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unregisterFrameworkModuleStateListener(listener: Partial<FrameworkModuleStateListener>): void;
@@ -11594,7 +13298,7 @@ export interface IModulePackageManager extends ISystemManager {
  * System manager for managing module's screen component.
  * Through this you can run module's screen component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleScreenManager extends ISystemManager {
@@ -11606,7 +13310,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param message The {@link Message} which is described about desired screen component.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     startModuleScreen(message: Message): Promise<boolean>;
@@ -11620,7 +13324,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param screenType A target screen's {@link ScreenType} (default={@link ScreenType.TAB}). Only a context which has a system permission could set this parameter.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopModuleScreen(packageInfo: IModulePackageInfo, componentInfo: IModuleComponentInfo, screenType?: ScreenType): Promise<boolean>;
@@ -11633,7 +13337,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param container A caller's HTMLElement that is destination to append a screen component.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     startPipModuleScreen(message: Message, container: HTMLElement): Promise<boolean>;
@@ -11646,7 +13350,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param container A caller's HTMLElement that is contains the desired screen component.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopPipModuleScreen(message: Message, container: HTMLElement): Promise<boolean>;
@@ -11658,7 +13362,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface to receive information as the screen component is bound and unbound.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     bindModuleScreen(message: Message, binder: IModuleComponentBinder): Promise<boolean>;
@@ -11670,7 +13374,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface previously supplied to {@link bindModuleScreen}.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unbindModuleScreen(message: Message, binder: IModuleComponentBinder): Promise<boolean>;
@@ -11683,7 +13387,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface to receive information as the screen component is bound and unbound.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     bindPipModuleScreen(message: Message, container: HTMLElement, binder: IModuleComponentBinder): Promise<boolean>;
@@ -11696,7 +13400,7 @@ export interface IModuleScreenManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface previously supplied to {@link bindPipModuleScreen}.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unbindPipModuleScreen(message: Message, container: HTMLElement, binder: IModuleComponentBinder): Promise<boolean>;
@@ -11706,7 +13410,7 @@ export interface IModuleScreenManager extends ISystemManager {
  * System manager for managing module's service component.
  * Through this you can run module's service component.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModuleServiceManager extends ISystemManager {
@@ -11717,7 +13421,7 @@ export interface IModuleServiceManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface to receive information as the service component is bound and unbound.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     bindModuleService(message: Message, binder: IModuleComponentBinder): Promise<boolean>;
@@ -11729,17 +13433,35 @@ export interface IModuleServiceManager extends ISystemManager {
      * @param binder A {@link IModuleComponentBinder} interface previously supplied to {@link IModuleServiceManager.bindModuleService}.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unbindModuleService(message: Message, binder: IModuleComponentBinder): Promise<boolean>;
 }
 
 /**
+ * An interface to send listener to be executed when a specific action is performed.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export interface DartStoreListener {
+    /**
+     * Invoked when the store login token has been changed.
+     *
+     * @param tokenId Token sent after successful login on platform
+     * 
+     * @apiVersion 4
+     * @system
+     */
+    onTokenChanged(tokenId: string | null): void;
+}
+
+/**
  * System manager to interact with DART-Store.
  * Through this you can retrieve various kinds of information related to the module packages that are currently updated on the DART-Store
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IDartStoreManager extends ISystemManager {
@@ -11748,7 +13470,7 @@ export interface IDartStoreManager extends ISystemManager {
      *
      * @param tokenId when login store, received the token id.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     registerStoreInformation(tokenId: string): void;
@@ -11759,7 +13481,7 @@ export interface IDartStoreManager extends ISystemManager {
      * @param data The data that authentication of Active for sending store.
      * @return Return result that response from store
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     requestModuleActivation(data: StoreAuthenticationData): Promise<boolean>
@@ -11770,7 +13492,7 @@ export interface IDartStoreManager extends ISystemManager {
      * @param data The data that authentication of Active for sending store.
      * @return Return result that response from store
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     requestModuleDeactivation(data: StoreAuthenticationData): Promise<boolean>
@@ -11780,7 +13502,7 @@ export interface IDartStoreManager extends ISystemManager {
      *
      * @return Return Login status results
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     checkLoginStatus(): Promise<boolean>;
@@ -11792,7 +13514,7 @@ export interface IDartStoreManager extends ISystemManager {
      * @param customMessage A custom message. If it is not set, then default message will be displayed.
      * @return Return <Promise> Fulfills with true if user successfully log in, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     showLoginStore(customTitle?: string, customMessage?: string): Promise<boolean>;
@@ -11803,27 +13525,162 @@ export interface IDartStoreManager extends ISystemManager {
      * @param targets Target {@link StoreAuthenticationData} to export.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     exportDeactivateCodeFiles(targets: StoreAuthenticationData[]): Promise<{ result: boolean, errorCode?: FilePickerErrorCode }>;
+
+    /**
+     * Get installed modules' latest versions from server.
+     *
+     * @param targets Array about all installed modules' name.
+     * @return Return <Promise> Fulfills with an array about modules' latest versions, otherwise null.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    getLatestVersionsOfInstalledModules(targets: ModuleNameData[]): Promise<LatestVersionData[] | null>;
+
+    /**
+     * get update url about installed module.
+     *
+     * @param target Information required for update.
+     * @return Return <Promise> Fulfills with an object about module's file url, otherwise null.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    requestModuleUpdate(target: InputAboutModuleUpdateData): Promise<boolean>;
+
+    /**
+     * Register a listener for DartStoreManager
+     *
+     * @param listener A listener that should be executed at a specific moment.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    registerDartStoreListener(listener: Partial<DartStoreListener>): void;
+
+    /**
+     * Unregister a listener which has been registered through {@link registerDartStoreListener}.
+     *
+     * @param listener a listener which has been registered through {@link registerDartStoreListener}
+     *
+     * @apiVersion 4
+     * @system
+     */
+    unregisterDartStoreListener(listener: Partial<DartStoreListener>): void;
+
+    /**
+     * For getting the login account`s token id.
+     *
+     * @return Return string that setting the token.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    getTokenId(): string;
 }
 // [END] Module Control System API /////////////////////////
 
 
 // [START] Robot Control System API
+/**
+ * This is an enumeration type constant that refers to the error of communication, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 3
+ * @user
+ */
+export const CommunicationError = {
+    /**
+     * Unknown Error.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    UNKNOWN: 1,
+    /**
+     * Not connected with Controller.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    NOT_CONNECTED: 2,
+    /**
+     * Controller would not process the request due to something the Controller considered to be a client error.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    BAD_REQUEST: 400,
+    /**
+     * Request was not successful because it lacks valid authentication credentials for the requested resource.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    UNAUTHORIZED: 401,
+    /**
+     * Controller understood the request but refused to process it.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    NO_PERMISSION: 403,
+    /**
+     * Controller cannot find the requested resource.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    NOT_FOUND: 404,
+    /**
+     * Controller knows the request method, but the target resource doesn't support this method.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    METHOD_NOT_ALLOWED: 405,
+    /**
+     * Controller would like to shut down this unused connection.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    REQUEST_TIMEOUT: 408,
+    /**
+     * Controller encountered an unexpected condition that prevented it from fulfilling the request.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    INTERNAL_SERVER_ERROR: 500,
+    /**
+     * Controller was acting as a gateway or proxy and that it received an invalid response from the upstream server.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    GATEWAY_TIMEOUT: 504
+} as const
+/**
+ * @ignore
+ */
+export type CommunicationError = typeof CommunicationError[keyof typeof CommunicationError];
 
 /**
  * system alarm log data
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type LogAlarm = {
     /**
      * Level of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     level: AlarmLogLevel;
@@ -11831,7 +13688,7 @@ export type LogAlarm = {
     /**
      * Category of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     group: AlarmLogCategory;
@@ -11839,7 +13696,7 @@ export type LogAlarm = {
     /**
      * Error Code of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     index: number;
@@ -11847,7 +13704,7 @@ export type LogAlarm = {
     /**
      * first Parameter of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     param1: string;
@@ -11855,7 +13712,7 @@ export type LogAlarm = {
     /**
      * second Parameter of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     param2: string;
@@ -11863,24 +13720,85 @@ export type LogAlarm = {
     /**
      * third Parameter of alarm log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     param3: string;
 };
 
 /**
+ * palletizing mode
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const PalletizingMode = {
+    /**
+     * palletizing Mode Off
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MODE_OFF: 0,
+    /**
+     * palletizing Mode On
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MODE_ON: 1,
+    /**
+     * palletizing Jog Mode On
+     *
+     * @apiVersion 4
+     * @user
+     */
+    JOG_MODE_ON: 2,
+} as const;
+/**
+ * @ignore
+ */
+export type PalletizingMode = typeof PalletizingMode[keyof typeof PalletizingMode];
+
+/**
+ * TCP speed clamping mode
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const TcpSpeedClampingMode = {
+    /**
+     * Clamping Mode Off
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MODE_OFF: 0,
+    /**
+     * Clamping Mode On
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MODE_ON: 1,
+} as const;
+/**
+ * @ignore
+ */
+export type TcpSpeedClampingMode = typeof TcpSpeedClampingMode[keyof typeof TcpSpeedClampingMode];
+
+/**
  * IMotionManager have motion api in Robot.
  * For example, servoOn(), systemShutDown(), reboot() etc...
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export interface IMotionManager extends ISystemManager {
+export interface IMotionManager extends ISystemManager {
     /**
      * {@link Monitorable} Speed mode (0: normal, 1: reduced)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly speedMode: Monitorable<SpeedMode>;
@@ -11894,8 +13812,23 @@ export type LogAlarm = {
      * @param velocity Jog  % of base speed (-100 ~ 100 )
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, JogAxis, IMotionManager, RobotSpace} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{motionManager.jogControl(RobotSpace.JOINT, JogAxis.J1, 0, 10)}}
+     *              onTouchEnd={()=>{motionManager.jogControlStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     jogControl(type: RobotSpace, axis: JogAxis, moveReference: number, velocity: number): Promise<boolean>;
 
@@ -11904,8 +13837,23 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, JogAxis, IMotionManager, RobotSpace} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{motionManager.jogControl(RobotSpace.JOINT, JogAxis.J1, 0, 10)}}
+     *              onTouchEnd={()=>{motionManager.jogControlStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     jogControlStop(): Promise<boolean>;
 
@@ -11914,8 +13862,29 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJoint([0,0,90,0,90,0], 30, 60, DR_NONE, 0, 0, 0);
+     *                  motionManager.moveWait()
+     *                  .then(r => {
+     *                      Toast.show(IToast.TYPE_INFO, null, `${The robot has stopped.}`);
+     *                  });
+     *              }}
+     *              onTouchEnd={()=>{motionManager.jogControlStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveWait(): Promise<boolean>;
 
@@ -11926,7 +13895,7 @@ export type LogAlarm = {
      * @param targetPose sets six positions(j1,j2,j3,j4,j5,j6)
      * @param targetVelocity sets velocity. This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode. Enumerated constants which means the definition reference about the position to be moved when performing motion control, based on the work zone at the robot controller.
      * - 0: Absolute
      * - 1: Relative
@@ -11937,6 +13906,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -11944,10 +13914,31 @@ export type LogAlarm = {
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      * - In case the following motion is blended with the condition of which blendingType is 0 and blendingRadius is bigger than 0, or in case the remaining motion time which is decided by the remaining distance speed and acceleration of preceding motion is longer than the motion time of following motion, the preceding motion will be terminated after the following motion is terminated.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJoint([0,0,90,0,90,0], 30, 60, DR_NONE, 0, 0, 0);
+     *                  motionManager.moveWait()
+     *                  .then(r => {
+     *                      Toast.show(IToast.TYPE_INFO, null, `${The robot has stopped.}`);
+     *                  });
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJoint(targetPose: SixNumArray, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJoint(targetPose: SixNumArray, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * (movel) linear moving function
@@ -11955,7 +13946,7 @@ export type LogAlarm = {
      * @param targetPose set six positions(x,y,z,rz,ry,rx)
      * @param targetVelocity set two velocity (Linear velocity, Rotational velocity)
      * @param targetAcceleration set two acceleration (Linear acceleration, Rotational acceleration)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -11976,8 +13967,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveLinear([600,0,1000,0,180,0], [30,30], [60,60], DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveLinear(targetPose: SixNumArray, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
 
@@ -11987,7 +13995,7 @@ export type LogAlarm = {
      * @param targetPose set {@link ManipulatorPose}
      * @param targetVelocity set two velocity (Linear velocity, Rotational velocity)
      * @param targetAcceleration set two acceleration (Linear acceleration, Rotational acceleration)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12008,8 +14016,26 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, SolutionSpace, OrientationType, DR_TURN_AUTO, ManipulatorPose} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveLinear(pos, [30,30], [60,60], DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveLinear(targetPose: ManipulatorPose, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
 
@@ -12021,7 +14047,7 @@ export type LogAlarm = {
      * @param solutionSpace sets solution space (0 ~ 7)
      * @param targetVelocity sets velocity. This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12039,6 +14065,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -12047,19 +14074,36 @@ export type LogAlarm = {
      * - About the path of blending status according to the option blendingType, targetVelocity, and targetAcceleration, refer to the movej () motion description.
      * - When inputting relative motion (moveMode= 1), it cannot be blended to the processing motion, so it is recommended to blend by using amovej () or amovel.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJointPosx([600,0,1000,0,180,0], 2, 30, 60, DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJointPosx(targetPose: SixNumArray, solutionSpace: number, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJointPosx(targetPose: SixNumArray, solutionSpace: number, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * (movejx) Joint moving function from Task Pose.
      * Moves the robot to the target position within the joint area with robot controller. The target position moves same as the movel as it is the location within the workspace. However, because the robot motion acts inside the joint area, the straight path to the target position cannot be guaranteed. Additionally, one of the 8 robot configurations that responds to one work space coordinate, must be assigned to the solutionSpace (solution space).
      *
-     * @param targetPose sets {@link Manipulator}
+     * @param targetPose sets {@link ManipulatorPose}
      * @param targetVelocity sets velocity. This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12077,6 +14121,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -12085,10 +14130,28 @@ export type LogAlarm = {
      * - About the path of blending status according to the option blendingType, targetVelocity, and targetAcceleration, refer to the movej () motion description.
      * - When inputting relative motion (moveMode= 1), it cannot be blended to the processing motion, so it is recommended to blend by using amovej () or amovel.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, SolutionSpace, DR_TURN_AUTO, OrientationType, ManipulatorPose} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveJointPosx(pos, 30, 60, DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJointPosx(targetPose: ManipulatorPose, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJointPosx(targetPose: ManipulatorPose, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * (servoj) Joint moving function.
@@ -12098,15 +14161,35 @@ export type LogAlarm = {
      * @param targetPose sets six positions(j1,j2,j3,j4,j5,j6)
      * @param targetVelocity sets six velocities(j1,j2,j3,j4,j5,j6)
      * @param targetAcceleration sets six accelerations(j1,j2,j3,j4,j5,j6)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveServoJoint([0,0,90,0,90,0], Array.from({length: 6}, () => 10), Array.from({length: 6}, () => 20), DR_NONE);
+     *                  setTimeout(() => {
+     *                    motionManager.moveServoJoint([10,0,90,0,90,10], Array.from({length: 6}, () => 10), Array.from({length: 6}, () => 20), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveServoJoint(targetPose: SixNumArray, targetVelocity: SixNumArray, targetAcceleration: SixNumArray, targetTime: number): Promise<boolean>;
 
@@ -12118,15 +14201,35 @@ export type LogAlarm = {
      * @param targetPose Six Task Space information (unit: mm or deg)
      * @param targetVelocity Two speed information: Maximum Translation speed (mm/sec), Maximum Rotation speed (unit: deg/sec2  )
      * @param targetAcceleration Acceleration information -Two acceleration information: Maximum Translation acceleration, and Maximum Rotation acceleration(unit: deg/sec2  )
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveServoLinear([600,0,1000,0,180,0], [10, 10], [20, 20]), DR_NONE);
+     *                  setTimeout(() => {
+     *                      motionManager.moveServoLinear([600,100,1000,0,180,0], [10, 10], [20, 20]), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveServoLinear(targetPose: SixNumArray, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number): Promise<boolean>;
 
@@ -12138,15 +14241,37 @@ export type LogAlarm = {
      * @param targetPose {@link ManipulatorPose}
      * @param targetVelocity Two speed information: Maximum Translation speed (mm/sec), Maximum Rotation speed (unit: deg/sec2  )
      * @param targetAcceleration Acceleration information -Two acceleration information: Maximum Translation acceleration, and Maximum Rotation acceleration(unit: deg/sec2  )
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, DR_NONE, StopType, SolutionSpace, DR_TURN_AUTO, OrientationType, ManipulatorPose} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  const pos2 = {pose:[600,100,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveServoLinear(pos1, [10, 10], [20, 20]), DR_NONE);
+     *                  setTimeout(() => {
+     *                      motionManager.moveServoLinear(pos2, [10, 10], [20, 20]), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveServoLinear(targetPose: ManipulatorPose, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number): Promise<boolean>;
 
@@ -12160,8 +14285,28 @@ export type LogAlarm = {
      * @param sourceReference Refer to the Definition of Constant and Enumeration Type
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, TaskAxis, CoordinateSystem} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = [0,0,0,0,0,0]
+     *                  const pos2 = [100,0,0,0,0,0]
+     *                  const pos3 = [100,100,0,0,0,0]
+     *                  motionManager.moveParallelToAxis(pos1, pos2, pos3, TaskAxis.Z, CoordinateSystem.BASE);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveParallelToAxis(targetPose1: SixNumArray, targetPose2: SixNumArray, targetPose3: SixNumArray, taskAxis: TaskAxis, sourceReference: CoordinateSystem): Promise<boolean>;
 
@@ -12173,11 +14318,32 @@ export type LogAlarm = {
      * @param targetPose3 set point(x,y,z,rz,ry,rx)
      * @param sourceVector set normal vector
      * @param taskAxis Refer to the Definition of Constant and Enumeration Type
-     * @param eTargetRef Refer to the Definition of Constant and Enumeration Type
+     * @param targetReference Refer to the Definition of Constant and Enumeration Type
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, TaskAxis, CoordinateSystem} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = [0,0,0,0,0,0]
+     *                  const pos2 = [100,0,0,0,0,0]
+     *                  const pos3 = [100,100,0,0,0,0]
+     *                  const origin = [600,0,1000]
+     *                  motionManager.moveToAxisWithAlign(pos1, pos2, pos3, origin, TaskAxis.Z, CoordinateSystem.BASE);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToAxisWithAlign(targetPose1: SixNumArray, targetPose2: SixNumArray, targetPose3: SixNumArray, sourceVector: ThreeNumArray, taskAxis: TaskAxis, targetReference: CoordinateSystem): Promise<boolean>;
 
@@ -12187,8 +14353,29 @@ export type LogAlarm = {
      * @param stopType Stop Type(QUICK_STO: 0, QUICK: 1, SLOW: 2, EMERGENCY: 3)
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJoint([0,0,90,0,90,0], 30, 60, DR_NONE, 0, 0, 0);
+     *                  motionManager.moveWait()
+     *                  .then(r => {
+     *                      Toast.show(IToast.TYPE_INFO, null, `${The robot has stopped.}`);
+     *                  });
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveStop(stopType: StopType): Promise<boolean>;
 
@@ -12198,20 +14385,54 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHome()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHomeStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToHome(): Promise<boolean>;
 
-     /**
-     * homing motion stop
-     * If getUserHome is false, use HWHome, otherwise use UserHome.
-     *
-     * @return Promise<boolean>
-     *
-     * @api-version 1
-     * @user
-     */
+    /**
+    * homing motion stop
+    * If getUserHome is false, use HWHome, otherwise use UserHome.
+    *
+    * @return Promise<boolean>
+    *
+    * @apiVersion 1
+    * @user
+    * @example
+    * ```typescript
+    *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+    *  import { Button } from "@mui/material";
+    *  export function MyComponent(props: {moduleContext:ModuleContext}){
+    *      const context = props.moduleContext;
+    *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+    *      return (
+    *          <Button
+    *              onTouchStart={()=>{
+    *                  motionManager.moveToHome()
+    *              }}
+    *              onTouchEnd={()=>{motionManager.moveToHomeStop()}
+    *          />
+    *      )
+    *  }
+    * ```
+    */
     moveToHomeStop(): Promise<boolean>;
 
     /**
@@ -12219,7 +14440,45 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
+     * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHWHome()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHWHomeStop()}
+     *          />
+     *      )
+     *  }
+     * ```
+     */
+    moveToHWHome(): Promise<boolean>;
+
+    /**
+    * homing motion stop
+    * If getUserHome is false, use HWHome, otherwise use UserHome.
+    *
+    * @return Promise<boolean>
+    *
+    * @apiVersion 1
+    * @user
+    */
+    moveToHomeStop(): Promise<boolean>;
+
+    /**
+     * homing motion
+     *
+     * @return Promise<boolean>
+     *
+     * @apiVersion 1
      * @user
      */
     moveToHWHome(): Promise<boolean>;
@@ -12229,8 +14488,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHWHome()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHWHomeStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToHWHomeStop(): Promise<boolean>;
 
@@ -12239,8 +14515,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToUserHome()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToUserHomeStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToUserHome(): Promise<boolean>;
 
@@ -12249,8 +14542,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToUserHome()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToUserHomeStop()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToUserHomeStop(): Promise<boolean>;
 
@@ -12260,8 +14570,21 @@ export type LogAlarm = {
      * @param targetPose user home pose (j1,j2,j3,j4,j5,j6)
      * @return Promise<boolean>
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      useEffect(() => {
+     *          motionManager.setUserHomePose([0,0,90,0,90,0]);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setUserHomePose(targetPose: SixNumArray): Promise<boolean>;
 
@@ -12270,8 +14593,24 @@ export type LogAlarm = {
      *
      * @return Promise<SixNumArray> current user home pose (j1,j2,j3,j4,j5,j6)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      useEffect(() => {
+     *          motionManager.getUserHomePose()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `SystemIpAddress: ${JSON.stringify(r)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getUserHomePose(): Promise<SixNumArray>;
 
@@ -12281,8 +14620,21 @@ export type LogAlarm = {
      * @param use use moveToUserHome(true), use moveToHWHome(false)
      * @return Promise<boolean>
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      useEffect(() => {
+     *          motionManager.setUseUserHome(true);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setUseUserHome(use: boolean): Promise<boolean>;
 
@@ -12291,8 +14643,22 @@ export type LogAlarm = {
      *
      * @return Promise<boolean> moveToUserHome(true), use moveToHWHome(false)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      useEffect(() => {
+     *          const result = motionManager.getUseUserHome();
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getUseUserHome(): boolean;
 
@@ -12301,7 +14667,7 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated This API no longer works and there is no need to use it.
      */
@@ -12317,10 +14683,38 @@ export type LogAlarm = {
      * @param velocity Jog  % of base speed (-100 ~ 100 )
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, RobotSpace, JogAxis} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{motionManager.jogControlH2R(RobotSpace.JOINT, JogAxis.J1, 0, 10)}}
+     *              onTouchEnd={()=>{motionManager.jogControlStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     jogControlH2R(type: RobotSpace, axis: JogAxis, moveReference: number, velocity: number): Promise<boolean>;
+
+    /**
+     * Hold to run
+     * This function operates only in the Task Jog Space of P3020.
+     * returns false if called under any other model
+     *
+     * @param params {@link JogOnXYPlaneParam}
+     * @return Promise<boolean>
+     *
+     * @apiVersion 4
+     * @user
+     */
+    jogOnXYPlane(params: JogOnXYPlaneParam): Promise<boolean>;
 
     /**
      * Hold to run
@@ -12328,8 +14722,23 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, RobotSpace, JogAxis} from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{motionManager.jogControlH2R(RobotSpace.JOINT, JogAxis.J1, 0, 10)}}
+     *              onTouchEnd={()=>{motionManager.jogControlStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     jogControlStopH2R(): Promise<boolean>;
 
@@ -12340,21 +14749,55 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHomeH2R()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHomeStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToHomeH2R(): Promise<boolean>;
 
-     /**
-     * Hold to run
-     * homing motion stop
-     *  If getUserHome is false, use HWHome, otherwise use UserHome.
-     *
-     * @return Promise<boolean>
-     *
-     * @api-version 1
-     * @user
-     */
+    /**
+    * Hold to run
+    * homing motion stop
+    *  If getUserHome is false, use HWHome, otherwise use UserHome.
+    *
+    * @return Promise<boolean>
+    *
+    * @apiVersion 1
+    * @user
+    * @example
+    * ```typescript
+    *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+    *  import { Button } from "@mui/material";
+    *  export function MyComponent(props: {moduleContext:ModuleContext}){
+    *      const context = props.moduleContext;
+    *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+    *      return (
+    *          <Button
+    *              onTouchStart={()=>{
+    *                  motionManager.moveToHomeH2R()
+    *              }}
+    *              onTouchEnd={()=>{motionManager.moveToHomeStopH2R()}
+    *          />
+    *      )
+    *  }
+    * ```
+    */
     moveToHomeStopH2R(): Promise<boolean>;
 
     /**
@@ -12363,7 +14806,47 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
+     * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHWHomeH2R()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHWHomeStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
+     */
+    moveToHWHomeH2R(): Promise<boolean>;
+
+    /**
+    * Hold to run
+    * homing motion stop
+    *  If getUserHome is false, use HWHome, otherwise use UserHome.
+    *
+    * @return Promise<boolean>
+    *
+    * @apiVersion 1
+    * @user
+    */
+    moveToHomeStopH2R(): Promise<boolean>;
+
+    /**
+     * Hold to run
+     * homing motion
+     *
+     * @return Promise<boolean>
+     *
+     * @apiVersion 1
      * @user
      */
     moveToHWHomeH2R(): Promise<boolean>;
@@ -12374,8 +14857,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToHWHomeH2R()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToHWHomeStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToHWHomeStopH2R(): Promise<boolean>;
 
@@ -12385,8 +14885,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToUserHomeH2R()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToUserHomeStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToUserHomeH2R(): Promise<boolean>;
 
@@ -12396,8 +14913,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveToUserHomeH2R()
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveToUserHomeStopH2R()}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToUserHomeStopH2R(): Promise<boolean>;
 
@@ -12409,7 +14943,7 @@ export type LogAlarm = {
      * @param targetPose sets six positions(j1,j2,j3,j4,j5,j6)
      * @param targetVelocity sets velocity. This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode. Enumerated constants which means the definition reference about the position to be moved when performing motion control, based on the work zone at the robot controller.
      * - 0: Absolute
      * - 1: Relative
@@ -12420,6 +14954,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -12428,10 +14963,27 @@ export type LogAlarm = {
      * - In case the following motion is blended with the condition of which blendingType is 0 and blendingRadius is bigger than 0, or in case the remaining motion time which is decided by the remaining distance speed and acceleration of preceding motion is longer than the motion time of following motion, the preceding motion will be terminated after the following motion is terminated.
      *
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJointH2R([0,0,90,0,90,0], 30, 60, DR_NONE, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJointH2R(targetPose: SixNumArray, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJointH2R(targetPose: SixNumArray, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * Hold to run
@@ -12440,7 +14992,7 @@ export type LogAlarm = {
      * @param targetPose sets six positions(x,y,z,rz,ry,rx)
      * @param targetVelocity set two velocity (Linear velocity, Rotational velocity)
      * @param targetAcceleration set two acceleration (Linear acceleration, Rotational acceleration)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12461,8 +15013,25 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveLinearH2R([600,0,1000,0,180,0], [30,30], [60,60], DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveLinearH2R(targetPose: SixNumArray, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
 
@@ -12473,7 +15042,7 @@ export type LogAlarm = {
      * @param targetPose {@link ManipulatorPose}
      * @param targetVelocity set two velocity (Linear velocity, Rotational velocity)
      * @param targetAcceleration set two acceleration (Linear acceleration, Rotational acceleration)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12494,8 +15063,26 @@ export type LogAlarm = {
      *
      * @return Promise<boolean>
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE, SolutionSpace, DR_TURN_AUTO, OrientationType, ManipulatorPose } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveLinearH2R(pos, [30,30], [60,60], DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveLinearH2R(targetPose: ManipulatorPose, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
 
@@ -12508,7 +15095,7 @@ export type LogAlarm = {
      * @param solutionSpace sets solution space (0 ~ 7)
      * @param targetVelocity sets velocity .This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12526,6 +15113,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -12534,20 +15122,37 @@ export type LogAlarm = {
      * - About the path of blending status according to the option blendingType, targetVelocity, and targetAcceleration, refer to the movej () motion description.
      * - When inputting relative motion (moveMode= 1), it cannot be blended to the processing motion, so it is recommended to blend by using amovej () or amovel.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveJointPosxH2R([600,0,1000,0,180,0], 2, 30, 60, DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJointPosxH2R(targetPose: SixNumArray, solutionSpace: number, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJointPosxH2R(targetPose: SixNumArray, solutionSpace: number, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * Hold to run
      * (movejx) Joint moving function from Task Pose.
      * Moves the robot to the target position within the joint area with robot controller. The target position moves same as the movel as it is the location within the workspace. However, because the robot motion acts inside the joint area, the straight path to the target position cannot be guaranteed. Additionally, one of the 8 robot configurations that responds to one work space coordinate, must be assigned to the solutionSpace (solution space).
      *
-     * @param targetPose sets {@link Manipulator}
+     * @param targetPose sets {@link ManipulatorPose}
      * @param targetVelocity sets velocity .This value can be set for each joint or collectively.
      * @param targetAcceleration sets acceleration. This value can be set for each joint or collectively.
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      * @param moveMode sets move mode.
      * Enumerated constant which means the definition reference about the position to be moved when performing motion control based on the work zone at the robot controller.
      * - 0: Absolute
@@ -12565,6 +15170,7 @@ export type LogAlarm = {
      * - 0: Overlays the speed of preceding motion and following motion
      * - 1: Overrides the speed of preceding motion into the speed of following motion
      * - `default` 0
+     * @param limitTCPSpeed set limit TCP speed
      *
      * @return Promise<boolean>
      *
@@ -12573,10 +15179,28 @@ export type LogAlarm = {
      * - About the path of blending status according to the option blendingType, targetVelocity, and targetAcceleration, refer to the movej () motion description.
      * - When inputting relative motion (moveMode= 1), it cannot be blended to the processing motion, so it is recommended to blend by using amovej () or amovel.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE, SolutionSpace, DR_TURN_AUTO, OrientationType, ManipulatorPose } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveJointPosxH2R(pos, 30, 60, DR_NONE, 0, 0, 0, 0);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
-    moveJointPosxH2R(targetPose: ManipulatorPose, targetVelocity: number|SixNumArray, targetAcceleration: number|SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number): Promise<boolean>;
+    moveJointPosxH2R(targetPose: ManipulatorPose, targetVelocity: number | SixNumArray, targetAcceleration: number | SixNumArray, targetTime: number, moveMode: number, moveReference: number, blendingRadius: number, blendingType: number, limitTCPSpeed?: number): Promise<boolean>;
 
     /**
      * Hold to run
@@ -12587,11 +15211,31 @@ export type LogAlarm = {
      * @param targetPose3 set point(x,y,z,rz,ry,rx)
      * @param sourceVector set normal vector
      * @param taskAxis Refer to the Definition of Constant and Enumeration Type
-     * @param eTargetRef Refer to the Definition of Constant and Enumeration Type
+     * @param targetReference Refer to the Definition of Constant and Enumeration Type
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, TaskAxis, CoordinateSystem } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = [0,0,0,0,0,0]
+     *                  const pos2 = [100,0,0,0,0,0]
+     *                  const pos3 = [100,100,0,0,0,0]
+     *                  motionManager.moveToAxisWithAlignH2R(pos1, pos2, pos3, TaskAxis.Z, CoordinateSystem.BASE);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveToAxisWithAlignH2R(targetPose1: SixNumArray, targetPose2: SixNumArray, targetPose3: SixNumArray, sourceVector: ThreeNumArray, taskAxis: TaskAxis, targetReference: CoordinateSystem): Promise<boolean>;
 
@@ -12606,8 +15250,28 @@ export type LogAlarm = {
      * @param sourceReference Refer to the Definition of Constant and Enumeration Type
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, TaskAxis, CoordinateSystem } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = [0,0,0,0,0,0]
+     *                  const pos2 = [100,0,0,0,0,0]
+     *                  const pos3 = [100,100,0,0,0,0]
+     *                  motionManager.moveParallelToAxisH2R(pos1, pos2, pos3, TaskAxis.Z, CoordinateSystem.BASE);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     moveParallelToAxisH2R(targetPose1: SixNumArray, targetPose2: SixNumArray, targetPose3: SixNumArray, taskAxis: TaskAxis, sourceReference: CoordinateSystem): Promise<boolean>;
 
@@ -12620,16 +15284,36 @@ export type LogAlarm = {
      * @param targetPose sets six positions(j1,j2,j3,j4,j5,j6)
      * @param targetVelocity sets six velocities(j1,j2,j3,j4,j5,j6)
      * @param targetAcceleration sets six accelerations(j1,j2,j3,j4,j5,j6)
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
-    */
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveServoJointH2R([0,0,90,0,90,0], Array.from({length: 6}, () => 10), Array.from({length: 6}, () => 20), DR_NONE);
+     *                  setTimeout(() => {
+     *                    motionManager.moveServoJointH2R([10,0,90,0,90,10], Array.from({length: 6}, () => 10), Array.from({length: 6}, () => 20), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
+     */
     moveServoJointH2R(targetPose: SixNumArray, targetVelocity: SixNumArray, targetAcceleration: SixNumArray, targetTime: number): Promise<boolean>;
 
     /**
@@ -12641,16 +15325,36 @@ export type LogAlarm = {
      * @param targetPose Six Task Space information (unit: mm/deg)
      * @param targetVelocity Two speed information: Maximum Translation speed (mm/sec), Maximum Rotation speed (unit: deg/sec2  )
      * @param targetAcceleration Acceleration information -Two acceleration information: Maximum Translation acceleration, and Maximum Rotation acceleration(unit: deg/sec2  )
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
-    */
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  motionManager.moveServoLinearH2R([600,0,1000,0,180,0], [10, 10], [20, 20]), DR_NONE);
+     *                  setTimeout(() => {
+     *                      motionManager.moveServoLinearH2R([600,100,1000,0,180,0], [10, 10], [20, 20]), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
+     */
     moveServoLinearH2R(targetPose: SixNumArray, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number): Promise<boolean>;
 
     /**
@@ -12662,90 +15366,186 @@ export type LogAlarm = {
      * @param targetPose {@link ManipulatorPose}
      * @param targetVelocity Two speed information: Maximum Translation speed (mm/sec), Maximum Rotation speed (unit: deg/sec2  )
      * @param targetAcceleration Acceleration information -Two acceleration information: Maximum Translation acceleration, and Maximum Rotation acceleration(unit: deg/sec2  )
-     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then zero.
+     * @param targetTime sets arrival time [sec]. if you want to ignore this parameter, input the number lower then or equal to zero.
      *
      * @return Promise<boolean>
      *
      * **Remarks**
      * - When assigning targetTime, targetVelocity and targetAcceleration are ignored and instead handled based on the targetTime.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
-    */
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IMotionManager, StopType, DR_NONE, SolutionSpace, DR_TURN_AUTO, OrientationType, ManipulatorPose } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const motionManager = context.getSystemManager(Context.MOTION_MANAGER) as IMotionManager;
+     *      return (
+     *          <Button
+     *              onTouchStart={()=>{
+     *                  const pos1 = {pose:[600,0,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  const pos2 = {pose:[600,100,1000,0,180,0],solutionSpace:SolutionSpace.TYPE_AUTO,turnNo:DR_TURN_AUTO,orientationType:OrientationType.ZYX} as ManipulatorPose
+     *                  motionManager.moveServoLinearH2R(pos1, [10, 10], [20, 20]), DR_NONE);
+     *                  setTimeout(() => {
+     *                      motionManager.moveServoLinearH2R(pos2, [10, 10], [20, 20]), DR_NONE);
+     *                  }, 100);
+     *              }}
+     *              onTouchEnd={()=>{motionManager.moveStop(StopType.SLOW)}
+     *          />
+     *      )
+     *  }
+     * ```
+     */
     moveServoLinearH2R(targetPose: ManipulatorPose, targetVelocity: TwoNumArray, targetAcceleration: TwoNumArray, targetTime: number): Promise<boolean>;
 
     /**
      * Set the latency mode of motion
      *
-     * @param mode 0:setting, 1:non-setting
+     * @param mode 0:non-setting, 1:setting
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @deprecated Do not use in Module.
      */
     setTrajectoryEndMode(mode: number): Promise<boolean>;
+
+    /**
+     * Set the singularity response direction in palletizing application motion.
+     *
+     * @param mode set palletizing mode {@link PalletizingMode}
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setPalletizingMode(mode: PalletizingMode): Promise<boolean>;
+
+    /**
+     * Set TCP Speed ​​Clamping value
+     *
+     * @param limitTCPSpeed set limit TCP speed
+     * @param mode TCP speed ​​clamping mode {@link TcpSpeedClampingMode}
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setTcpSpeedClampingMode(limitTCPSpeed: number, mode: TcpSpeedClampingMode): Promise<boolean>;
+
+    /**
+     * If a problem occurs while performing a task, solve the problem through Direct Teaching and then move to the point where the problem occurred or the point before the problem occurred.
+     *
+     * @param offset movement offset
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    moveAlongPath(offset: number): Promise<boolean>;
 }
+
+/**
+ * params for jogOnXYPlane
+ * @apiVersion 4
+ * @user
+ */
+export type JogOnXYPlaneParam = {
+    /**
+     * jog Axis (X:1, Y:2, Z:3, Rot.: 6)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    axis: 1 | 2 | 3 | 6,
+    /**
+     * Speed configuration
+     * For jog: Percentage of base speed (-100 to 100)
+     * For step move: [Maximum translation speed (mm/sec), Maximum rotation speed (deg/sec²)]
+     *
+     * @apiVersion 4
+     * @user
+     */
+    velocity: number | TwoNumArray,
+    /**
+     * reference coordinate (BASE: 0, TOOL: 1, WORLD: 2, USER_MIN: 101 ~ USER_MAX: 200)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    coordinate: CoordinateSystem,
+    /**
+     * optional value for step size moving
+     *
+     * @apiVersion 4
+     * @user
+     */
+    stepSize?: number,
+}
+
 /**
  * system variable type
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SystemVariableType = {
     /**
      * Boolean
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     BOOLEAN: 0,
     /**
      * Integer
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INTEGER: 1,
     /**
      * Float
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     FLOAT: 2,
     /**
      * String
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STRING: 3,
     /**
      * Posj
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     POSJ: 4,
     /**
      * Posx
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     POSX: 5,
     /**
      * List
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     LIST: 6,
     /**
      * Unknown
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     UNKNOWN: 7
@@ -12754,48 +15554,51 @@ export const SystemVariableType = {
  * @ignore
  */
 export type SystemVariableType = typeof SystemVariableType[keyof typeof SystemVariableType];
+
 /**
  * System Variable
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SystemVariable = {
     /**
      * name of system variable
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     name: string;
 
     /**
      * type of system variable
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     type: SystemVariableType;
 
     /**
      * value of system variable
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     value: string;
 };
 
-
 /**
  * IPositionManager have position setting api in Robot.
  * For example, setting coordinate, get current position etc...
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export interface IPositionManager extends ISystemManager {
+export interface IPositionManager extends ISystemManager {
     /**
      * {@link Monitorable} CurrentPoses.
+     * 
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly poses: Monitorable<{ jointPose: SixNumArray, flangePosition: SixNumArray, toolPosition: SixNumArray, solutionSpace: SolutionSpace }>;
@@ -12803,15 +15606,38 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} current joint pose.
      *
-     * @api-version 1
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly jointPose: Monitorable<SixNumArray>;
 
     /**
+     * {@link Monitorable} current joint pose from absolute encoder.
+     *
+     * This value is not updated when module is not visible
+     * 
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly jointPoseAbs: Monitorable<SixNumArray>;
+
+    /**
      * {@link Monitorable} current joint velocity.
      *
-     * @api-version 2
+     * This value is not updated when module is not visible
+     * 
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     *
+     * @apiVersion 2
      * @user
      */
     readonly jointVelocity: Monitorable<SixNumArray>;
@@ -12819,23 +15645,38 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} target joint pose
      *
-     * @api-version 2
+     * This value is not updated when module is not visible
+     * 
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     *
+     * @apiVersion 2
      * @user
      */
     readonly targetJointPose: Monitorable<SixNumArray>;
 
-     /**
-      * {@link Monitorable} target joint velocity.
-      *
-      * @api-version 2
-      * @user
-      */
+    /**
+     * {@link Monitorable} target joint velocity.
+     *
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
+     * @user
+     */
     readonly targetJointVelocity: Monitorable<SixNumArray>;
 
     /**
      * {@link Monitorable} flangePosition.
      *
-     * @api-version 1
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangePosition: Monitorable<SixNumArray>;
@@ -12843,7 +15684,12 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} current tool position.
      *
-     * @api-version 1
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly toolPosition: Monitorable<SixNumArray>;
@@ -12851,7 +15697,12 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} current tool velocity.
      *
-     * @api-version 2
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly toolVelocity: Monitorable<SixNumArray>;
@@ -12859,7 +15710,12 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} target tool position.
      *
-     * @api-version 2
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly targetToolPosition: Monitorable<SixNumArray>;
@@ -12867,15 +15723,25 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} target tool velocity.
      *
-     * @api-version 2
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
-    readonly targetToolPosittoolVelocityion: Monitorable<SixNumArray>;
+    readonly targetToolVelocity: Monitorable<SixNumArray>;
 
     /**
      * {@link Monitorable} Current tcp pose w.r.t Base, World, and Active User coordinate systems
      *
-     * @api-version 1
+     * This value is not updated when module is not visible
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly currentTCPPose: Monitorable<TCPPoseInfo>;
@@ -12883,7 +15749,10 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} robot configuration number. (0 ~ 7)
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly solutionSpace: Monitorable<SolutionSpace>;
@@ -12891,17 +15760,32 @@ export type SystemVariable = {
     /**
      * {@link Monitorable} The degree of singularity risk. Below 0.1 there is a risk of singularity.
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
-    readonly singularityRiskLevel : Monitorable<number>;
+    readonly singularityRiskLevel: Monitorable<number>;
+
+    /**
+     * {@link Monitorable} Manipulator's singularity control modes.
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 4
+     * @user
+     */
+    readonly singularHandlingMode: Monitorable<SingularHandlingMode>;
+
     /**
      * Get Current Pose
      *
      * @param eSpaceType RobotSpace(Joint: 0, Task: 1)
      * @return Promise<SixNumArray> get current joint/task pose (J1, J2, J3, J4, J5, J6)/(X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCurrentPos(eSpaceType: RobotSpace): Promise<SixNumArray>
@@ -12911,7 +15795,7 @@ export type SystemVariable = {
      *
      * @return Promise<SixNumArray> get current joint pose (J1, J2, J3, J4, J5, J6)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCurrentPosJ(): Promise<SixNumArray>
@@ -12921,7 +15805,7 @@ export type SystemVariable = {
      *
      * @return Promise<TaskPose> get current task pose (X, Y, Z, RZ, RY, RX), Solution Space
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCurrentPosX(reference: CoordinateSystem): Promise<TaskPose>
@@ -12934,17 +15818,17 @@ export type SystemVariable = {
      *
      * @return Promise<ManipulatorPose> get current manipulator pose
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    getCurrentManipulatorPosx(reference: CoordinateSystem, orientationType?:OrientationType): Promise<ManipulatorPose>
+    getCurrentManipulatorPosx(reference: CoordinateSystem, orientationType?: OrientationType): Promise<ManipulatorPose>
 
     /**
      * Get Current Tool Position
      *
      * @return SixNumArray get current Tool Position (X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getToolPos(): SixNumArray
@@ -12955,7 +15839,7 @@ export type SystemVariable = {
      *
      * @return Return <Promise> Fulfills with the {@link TCPPoseInfo}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getCurrentTCPPoseInformation(): TCPPoseInfo;
@@ -12969,7 +15853,7 @@ export type SystemVariable = {
      * **Remarks**
      * - Solution Space : There are 8 ways to place robot TCP to on a Cartesian position. This is called Solution Space of Robot.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSolutionSpace(): SolutionSpace
@@ -12983,7 +15867,7 @@ export type SystemVariable = {
     *
     * @return robot joint space pose values
     *
-    * @api-version 1
+    * @apiVersion 1
     * @user
     */
     inverseKinematics(sourcePose: SixNumArray, solutionSpace: SolutionSpace, targetReference: CoordinateSystem): Promise<SixNumArray>
@@ -12997,44 +15881,44 @@ export type SystemVariable = {
     *
     * @return robot joint space pose values
     *
-    * @api-version 2
+    * @apiVersion 2
     * @user
     */
-    inverseKinematicsEx(sourcePose: ManipulatorPose, targetReference: CoordinateSystem, initialPoseOption?:0|1): Promise<SixNumArray>
+    inverseKinematicsEx(sourcePose: ManipulatorPose, targetReference: CoordinateSystem, initialPoseOption?: 0 | 1): Promise<SixNumArray>
 
     /**
-     * Calculate robot joint space pose using task space pose.
+     * Calculate robot task space pose using joint space pose.
      *
      * @param sourcePose joint space pose values
-     * @param eTargetRef The reference coordinate of task space pose values(return values)
+     * @param targetReference The reference coordinate of task space pose values(return values)
      *
      * @return robot task space pose values
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    forwardKinematics(sourcePose: SixNumArray, targetReference:CoordinateSystem): Promise<SixNumArray>
+    forwardKinematics(sourcePose: SixNumArray, targetReference: CoordinateSystem): Promise<SixNumArray>
 
     /**
-     * Calculate robot joint space pose using task space pose.
+     * Calculate robot task space pose using joint space pose.
      *
      * @param sourcePose joint space pose values
-     * @param eTargetRef The reference coordinate of task space pose values(return values)
+     * @param targetReference The reference coordinate of task space pose values(return values)
      * @param orientationType The OrientatioType of result. If not set, it is {@link OrientationType.EULER_ZYX}
      *
      * @return robot task space pose values {@link ManipulatorPose}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    forwardKinematicsEx(sourcePose: SixNumArray, targetReference:CoordinateSystem, orientationType?:OrientationType): Promise<ManipulatorPose>
+    forwardKinematicsEx(sourcePose: SixNumArray, targetReference: CoordinateSystem, orientationType?: OrientationType): Promise<ManipulatorPose>
 
     /**
      * Get Current Flange Position
      *
      * @return SixNumArray get current Flange Position (X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getFlangePos(): SixNumArray
@@ -13046,7 +15930,7 @@ export type SystemVariable = {
      * @param position2 2nd position
      * @param position3 3rd position
      * @param position4 4th position
-     * @param pattern PatternType (Snake: 0, Zigzag: 1)
+     * @param pattern {@link PatternType}
      * @param index index of points
      * @param row Row
      * @param column Column
@@ -13060,7 +15944,7 @@ export type SystemVariable = {
      * **Remarks**
      * - Offset is the value to be applied when placing it.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getPatternPoint(position1: SixNumArray, position2: SixNumArray, position3: SixNumArray, position4: SixNumArray, pattern: PatternType, index: number, row: number, column: number, stack: number, thickness: number, offsetValue: ThreeNumArray): Promise<SixNumArray>
@@ -13074,10 +15958,10 @@ export type SystemVariable = {
      *
      * @return Promise<SixNumArray> The pose w.r.t outputReference (X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    coordTransform(targetPose: SixNumArray, inputReference:CoordinateSystem, outputReference: CoordinateSystem): Promise<SixNumArray>;
+    coordTransform(targetPose: SixNumArray, inputReference: CoordinateSystem, outputReference: CoordinateSystem): Promise<SixNumArray>;
 
     /**
      * Convert targetPose to the task coordinate with respect to outputReference.
@@ -13089,17 +15973,17 @@ export type SystemVariable = {
      *
      * @return Promise<ManipulatorPose> The calculated pose
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    coordTransform(targetPose: ManipulatorPose, inputReference:CoordinateSystem, outputReference: CoordinateSystem, orientationType?: OrientationType): Promise<ManipulatorPose>;
+    coordTransform(targetPose: ManipulatorPose, inputReference: CoordinateSystem, outputReference: CoordinateSystem, orientationType?: OrientationType): Promise<ManipulatorPose>;
 
     /**
      * Get CalculateCoordinate in Robot Parameters
      *
      * @return Promise<SixNumArray> or null
       *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     calculateCoordinate(data: CalculateCoordinate): Promise<SixNumArray | null>;
@@ -13113,48 +15997,90 @@ export type SystemVariable = {
      *
      * @return Promise<SixNumArray> The calculated pose w.r.t targetReference (X, Y, Z, RZ, RY, RX)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     trans(sourcePose: SixNumArray, offset: SixNumArray, sourceReference: CoordinateSystem, targetReference: CoordinateSystem): Promise<SixNumArray>;
 
     /**
-     * "description": "Offset sourcePose by offset. and Convert Offseted pose is with respect to targetReference.",
+     * "description": "Offset sourcePose by offset. and Convert Offset pose is with respect to targetReference.",
      * @param sourcePose The pose
      * @param offset The offset
+     * @param sourceReference The reference coordinate system for sourcePose.
      * @param targetReference The reference coordinate system for calculated pose.
-     * @param orientationType The OrientatioType of result. If not set, it is {@link OrientationType.EULER_ZYX}
+     * @param orientationType The OrientationType of result. If not set, it is {@link OrientationType.EULER_ZYX}
      *
      * @return Promise<ManipulatorPose> The calculated pose
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    trans(sourcePose: ManipulatorPose, offset: ManipulatorPose, sourceReference: CoordinateSystem, targetReference: CoordinateSystem, orientationType?:OrientationType): Promise<ManipulatorPose>;
+    trans(sourcePose: ManipulatorPose, offset: ManipulatorPose, sourceReference: CoordinateSystem, targetReference: CoordinateSystem, orientationType?: OrientationType): Promise<ManipulatorPose>;
 
-     /**
-     * get base to target coordinate relationship.
-     * @param target
+    /**
+    * get base to target coordinate relationship.
+    * @param target
+    *
+    * @return Promise<SixNumArray> The base to target (X, Y, Z, RZ, RY, RX)
+    *
+    * @apiVersion 1
+    * @user
+    */
+    getBaseToCoordinate(target: CoordinateSystem): SixNumArray | null;
+
+    /**
+     * (with P series) It converts the pos (pose) defined based on the ref coordinate system into a pos that can be expressed with P series robots using the same coordinate system and returns it.
+     * @param targetPos task space pose values {@link ManipulatorPose}
+     * @param targetMode robot move type {@link MoveType}
+     * @param targetReference reference coordinate
      *
-     * @return Promise<SixNumArray> The base to target (X, Y, Z, RZ, RY, RX)
+     * @return Promise<ManipulatorPose> robot task space pose values, or null on failure.
      *
-     * @api-version 1
+     * @apiVersion 4
      * @user
      */
-    getBaseToCoordinate(target: CoordinateSystem): SixNumArray | null;
+    transformPose6To5Axis(targetPos: ManipulatorPose, targetMode: MoveType, targetReference: CoordinateSystem): Promise<ManipulatorPose | null>;
 }
+
+/**
+ * Types of Robot Movement Basis
+ *
+ * @apiVersion 4
+ * @user
+ */
+export const MoveType = {
+    /**
+     * Absolute move
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ABSOLUTE: 0,
+    /**
+     * Relative move
+     *
+     * @apiVersion 4
+     * @user
+     */
+    RELATIVE: 1
+} as const;
+
+/**
+ * @ignore
+ */
+export type MoveType = typeof MoveType[keyof typeof MoveType];
 
 /**
  * General Range in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type GeneralRange = {
     /**
      * Robot parameter range in normal mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     normal: {
@@ -13166,7 +16092,7 @@ export type GeneralRange = {
     /**
      * Robot parameter range in reduced mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     reduced: {
@@ -13180,14 +16106,14 @@ export type GeneralRange = {
 /**
  * Joint Range in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type JointRange = {
     /**
      * Joint parameter range in normal mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     normal: {
@@ -13198,7 +16124,7 @@ export type JointRange = {
     /**
      * Joint parameter range in reduced mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     reduced: {
@@ -13211,14 +16137,14 @@ export type JointRange = {
 /**
  * Safety Stop Mode in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyStopMode = {
     /**
      * Safety stop modes.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopCode: [
@@ -13245,7 +16171,7 @@ export type SafetyStopMode = {
  * Safe Torque Off
  * The power is immediately removed from all joint module motors, on demand.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type STO = 0;
@@ -13253,7 +16179,7 @@ export type STO = 0;
  * Safe Stop 1
  * After monitoring the deceleration of all joint module motors throughout the <predefined deceleration time>, the power is removed from the motors, on demand.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SS1 = 2;
@@ -13261,7 +16187,7 @@ export type SS1 = 2;
  * Safe Stop 2
  * After monitoring the deceleration of all the joint module motors throughout the <predefined deceleration time>, SOS is performed, on demand, while keeping the motors supplied with power.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SS2 = 3;
@@ -13269,185 +16195,191 @@ export type SS2 = 3;
  * Reflex Stop 1
  * 충돌이 감지되면 플로팅 리액션(Floating Reaction: 충돌 감지이후 잠시 외력에 순응하는 기능)을 이용하여 외력에 반응한 후 로봇을 멈추고 SOS(Safe Operating Stop)로 전환됩니다.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type RS1 = 4;
 /**
  * Emergency Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type EmergencyStop = STO | SS1;
 /**
  * Protective Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ProtectiveStop = SS1 | SS2;
 /**
  * Joint Angle Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type JointAngleLimitViolation = STO | SS1 | SS2;
 /**
  * Joint Speed Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type JointSpeedLimitViolation = STO | SS1 | SS2;
 /**
  * Joint Torque Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type JointTorqueLimitViolation = STO;
 /**
  * Collision Detection Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type CollisionDetection = STO | SS1 | SS2 | RS1;
 /**
  * Tcp Position Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpRobotPositionLimitViolation = STO | SS1 | SS2;
 /**
  * Tcp Orientation Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpOrientationLimitViolation = STO | SS1 | SS2;
 /**
  * Tcp Speed Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpSpeedLimitViolation = STO | SS1 | SS2;
 /**
  * Tcp Force Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TcpForceLimitViolation = STO | SS1 | SS2 | RS1;
 /**
  * Momentum Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type MomentumLimitViolation = STO | SS1 | SS2;
 /**
  * Mechanical Power Limit Violation Stop Mode
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type MechanicalPowerLimitViolation = STO | SS1 | SS2;
 
 /**
  * cockpit button state
+ * 5 buttons : https://manual.doosanrobotics.com/ko/user/2.9/2.-A-Series/5-
+ * 6 buttons : https://manual.doosanrobotics.com/ko/user/2.9/3.-E-Series/6-
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type CockpitButtons = {
     /**
      * cockpit 'left' button state
+     * used both 5-button and 6-button cockpit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    left:{ pressed: boolean},
+    left: { pressed: boolean },
     /**
      * cockpit 'right' button state
+     * used both 5-button and 6-button cockpit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    right:{ pressed: boolean},
+    right: { pressed: boolean },
     /**
      * cockpit 'get-Pose' button state
+     * used both 5-button and 6-button cockpit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getPose:{ pressed: boolean},
+    getPose: { pressed: boolean },
     /**
      * cockpit 'direct-teach' button state
+     * used both 5-button and 6-button cockpit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    directTeach:{ pressed: boolean},
+    directTeach: { pressed: boolean },
     /**
      * 5-button cockpit 'back' button state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    back:{ pressed: boolean},
+    back: { pressed: boolean },
     /**
      * 6-button cockpit 'row-up' button state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    rowUp:{ pressed: boolean},
+    rowUp: { pressed: boolean },
     /**
      * 6-button cockpit 'row-down' button state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    rowDown:{ pressed: boolean},
+    rowDown: { pressed: boolean },
 };
 
 /**
  * Servo state.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const ServoState = {
     /**
      * Turned off.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     OFF: 0,
     /**
      * Turning on.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TURNING_ON: 1,
     /**
      * Turned on.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ON: 2,
     /**
      * Turning off.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TURNING_OFF: 3
@@ -13458,17 +16390,272 @@ export const ServoState = {
 export type ServoState = typeof ServoState[keyof typeof ServoState];
 
 /**
+ * data type of Distortion correction value (with E Series)
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type MultiturnOffset = {
+    /**
+     * target axis number
+     *
+     * @apiVersion 4
+     * @system
+     */
+    axisNum: number,
+    /**
+     * correction value
+     *
+     * @apiVersion 4
+     * @system
+     */
+    value: number,
+}
+
+/**
+ * Motor Parameter
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type MotorParameter = {
+    /**
+     * pulse per revolution in incremental encordef
+     *
+     * @apiVersion 4
+     * @system
+     */
+    pulPerRevInInc: SixNumArray,
+    /**
+     * pulse per revolution in absoulte encordef
+     *
+     * @apiVersion 4
+     * @system
+     */
+    pulPerRevInAbs: SixNumArray,
+    /**
+     * position direction In Joint
+     *
+     * @apiVersion 4
+     * @system
+     */
+    dirInJoint: SixNumArray,
+    /**
+     * position direction In Torque
+     *
+     * @apiVersion 4
+     * @system
+     */
+    dirInTorque: SixNumArray,
+    /**
+     * max torque in counts
+     *
+     * @apiVersion 4
+     * @system
+     */
+    maxTorqueInCnt: SixNumArray,
+    /**
+     * gear ratio
+     *
+     * @apiVersion 4
+     * @system
+     */
+    gearRatio: SixNumArray,
+    /**
+     * rated torque
+     *
+     * @apiVersion 4
+     * @system
+     */
+    ratedTorque: SixNumArray,
+    /**
+     * torque constant
+     *
+     * @apiVersion 4
+     * @system
+     */
+    torqueConstant: SixNumArray,
+    /**
+     * counts per force
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cntPerForce: SixNumArray,
+    /**
+     * counts to force
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cntToForce: SixNumArray,
+    /**
+     * counter per acceleration sensor
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cntPerAccel: ThreeNumArray,
+    /**
+     * current sensor scale
+     *
+     * @apiVersion 4
+     * @system
+     */
+    currentScale: SixNumArray,
+    /**
+     * current sensor offset
+     *
+     * @apiVersion 4
+     * @system
+     */
+    currentOffset: SixNumArray,
+}
+
+
+/**
+ * Operation Cumulated Infomation
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type OperationCumulatedInfo = {
+    /**
+     * Cumulated Power Time
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cumulatedPowerTime: number,
+    /**
+     * Cumulated Drl Play Time
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cumulatedDrlPlayTime: number,
+    /**
+     * Cumulated Drl Played Count
+     *
+     * @apiVersion 4
+     * @system
+     */
+    cumulatedDrlPlayedCnt: number,
+}
+
+/**
+ * system LogInfo data
+ *
+ * @apiVersion 5
+ * @system
+ */
+export type LogInfo = {
+    /**
+     * Unique id of log.
+     * 
+     * @apiVersion 5
+     * @system
+     */
+    seqNo: number;
+    /**
+     * Level of log.
+     * (0 = log due to tp_popup)
+     *
+     * @apiVersion 5
+     * @system
+     */
+    level: AlarmLogLevel | 0;
+    /**
+     * Error Code of log.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    index: number;
+    /**
+     * Error Occurrence Time.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    timestamp: number;
+    /**
+     * Message of log.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    message: string;
+    /**
+     * Category of alarm log.
+     * (3 = log due to tp_popup)
+     *
+     * @apiVersion 5
+     * @system
+     */
+    group: AlarmLogCategory | 3;
+    /**
+     * first Parameter of alarm log.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    param1: string;
+
+    /**
+     * second Parameter of alarm log.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    param2: string;
+
+    /**
+     * third Parameter of alarm log.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    param3: string;
+};
+
+/**
+ * Interface definition for the callback that is called when log information is updated.
+ *
+ * @apiVersion 5
+ * @system
+ */
+export interface LogInfoListener {
+    /**
+     * Called when registering a listener and passes the saved log.
+     *
+     * @param logs logInfo data {@link LogInfo}
+     * @apiVersion 5
+     * @system
+     */
+    onLogsLoaded(logs: LogInfo[]): void;
+    /**
+     * Called whenever a new log is created.
+     *
+     * @param log logInfo data {@link LogInfo}
+     * @apiVersion 5
+     * @system
+     */
+    onLogAdded(log: LogInfo): void;
+}
+
+/**
  * IRobotManager have APIs which are related with Robot.
  * For example, get connected robot model information, whether it is connected with real robot or not, etc...
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} a system version information.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly sysVersion: Monitorable<SystemVersionInfo>;
@@ -13476,7 +16663,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} flange hardware version
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly flangeHardwareVersion: Monitorable<FlangeHardwareVersion>;
@@ -13484,7 +16671,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Connection State. true:connect, false:disconnect
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly connectionState: Monitorable<boolean>;
@@ -13492,7 +16679,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Whether mastering is required.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly needMastering: Monitorable<boolean>;
@@ -13500,7 +16687,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Collision Sensitivity (percentage)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly sensitivityCollision: Monitorable<number>;
@@ -13509,7 +16696,10 @@ export interface IRobotManager extends ISystemManager {
      * {@link Monitorable}
      * cockpit button state
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly cockpitButtons: Monitorable<CockpitButtons>;
@@ -13517,7 +16707,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Power button state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly powerButton: Monitorable<boolean>;
@@ -13525,7 +16715,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Response to the sent command (packet).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly responseCommand: Monitorable<number>;
@@ -13534,7 +16724,7 @@ export interface IRobotManager extends ISystemManager {
      * {@link Monitorable}
      * External force information based on the user coordinate system
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly userCoordExtForce: Monitorable<{ userId: number, externalForce: SixNumArray }[]>;
@@ -13543,7 +16733,7 @@ export interface IRobotManager extends ISystemManager {
      * {@link Monitorable}
      * Whether TP initialization is complete
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly isTPInitializingCompleted: Monitorable<boolean>;
@@ -13553,10 +16743,26 @@ export interface IRobotManager extends ISystemManager {
      * {@link ExternalForceMonitoringData}
      * External force data of tcp based on the coordinate system set using the setExternalForceMonitoringTarget api.
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly targetExternalForceMonitoring: Monitorable<ExternalForceMonitoringData>;
+
+    /**
+     * {@link Monitorable}
+     * {@link SixNumArray}
+     * External Joint Torque data
+     *
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 3
+     * @user
+     */
+    readonly externalJointTorque: Monitorable<SixNumArray>;
 
     /**
      * {@link Monitorable}
@@ -13569,24 +16775,27 @@ export interface IRobotManager extends ISystemManager {
      * 1: state of unmatched normal data state
      * 2: state of unmatched safety data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    readonly robotChecksum: Monitorable<{checksum: string, state: ChecksumState}>;
+    readonly robotChecksum: Monitorable<{ checksum: string, state: ChecksumState }>;
 
     /**
      * {@link Monitorable}
      * robot motion speed. 0 to 100%
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
-    readonly operationSpeed:Monitorable<number>;
+    readonly operationSpeed: Monitorable<number>;
 
     /**
      * {@link Monitorable} {@link RobotState}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly robotState: Monitorable<RobotState>;
@@ -13594,7 +16803,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link SafetyMode}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly safetyMode: Monitorable<SafetyMode>;
@@ -13602,7 +16811,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link SafetyState}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly safetyState: Monitorable<SafetyState>;
@@ -13610,7 +16819,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Servo state. True if robot's servo on, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly servoState: Monitorable<boolean>;
@@ -13618,7 +16827,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} for representing servo state as {@link ServoState}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly servoDetailState: Monitorable<ServoState>;
@@ -13626,7 +16835,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link RobotSystem}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly robotSystem: Monitorable<RobotSystem>;
@@ -13634,7 +16843,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link RobotType}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly robotType: Monitorable<RobotType>;
@@ -13642,7 +16851,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} alarm data.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly logAlarm: Monitorable<LogAlarm>;
@@ -13650,7 +16859,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} safety stop type.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly safetyStopType: Monitorable<SafetyStopType>;
@@ -13659,7 +16868,7 @@ export interface IRobotManager extends ISystemManager {
      * {@link Monitorable} protective safe off.
      * protective Stop 일 때 Safe Off 되는 경우에 대한 Event 발생 ( SS1, STO 일 경우에 발생 한다 )
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly protectiveSafeOff: Monitorable<boolean>;
@@ -13670,7 +16879,7 @@ export interface IRobotManager extends ISystemManager {
      * 1. In case of an emergency, the combination of the Cockpit button converts the Safety Stop state to the Recovery Mode Direct Teaching state.
      * 2. Entering back drive mode in Safe-Off state and forcibly switching to brake automatic release state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly modeChanged: Monitorable<ModeChangeState>;
@@ -13679,7 +16888,7 @@ export interface IRobotManager extends ISystemManager {
      * Changed when the remote control mode is changed. If true, remote control mode.
      * It changes to true when receiving the start input signal from the remote control ready state.({@link remoteControlReadyModeChanged})
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     readonly remoteControlModeChanged: Monitorable<boolean>;
@@ -13687,7 +16896,7 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} Notify that signal information has changed to I/O mapped to Remote Control command
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
     */
     readonly remoteControlCommand: Monitorable<RemoteControlCommand>;
@@ -13698,7 +16907,7 @@ export interface IRobotManager extends ISystemManager {
      * It is the same value as the return value of the {@link setRemoteControl} method.
      * Used for state synchronization in Dart-Platform without control.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
     */
     readonly remoteControlReadyModeChanged: Monitorable<boolean>;
@@ -13706,18 +16915,50 @@ export interface IRobotManager extends ISystemManager {
     /**
      * {@link Monitorable} 3PE Switch availability and state.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly pos3EnableSwitch: Monitorable<Pos3EnableSwitch>;
+
+    /**
+     * {@link Monitorable}
+     * workpiece weight mode. {@link WorkpieceWeightMode}
+     *
+     * @apiVersion 3
+     * @user
+     */
+    readonly workpieceWeightMode: Monitorable<WorkpieceWeightMode>;
+
+    /**
+     * {@link Monitorable} Controller Network Information
+     *
+     * @apiVersion 3
+     * @system
+     */
+    readonly controllerNetworkInfo: Monitorable<SystemIpAddress>;
 
     /**
      * Robot servo on function
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const servoStateCallback = (state: boolean) => Toast.show(IToast.TYPE_INFO, null, `servoState: ${state}`);
+     *          robotManager.servoState.register(context, servoStateCallback);
+     *          robotManager.servoOn();
+     *          return () => { robotManager.servoState.unregister(context, servoStateCallback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     servoOn(): Promise<boolean>;
 
@@ -13727,8 +16968,23 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Promise<boolean>
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const servoStateCallback = (state: boolean) => Toast.show(IToast.TYPE_INFO, null, `servoState: ${state}`);
+     *          robotManager.servoState.register(context, servoStateCallback);
+     *          robotManager.servoOn();
+     *          return () => { robotManager.servoState.unregister(context, servoStateCallback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     servoOff(): Promise<boolean>;
 
@@ -13737,8 +16993,29 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return boolean (ServoOn: true, ServoOff: false)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      const [servoState, setServoState] = useState<boolean>(false);
+     *
+     *      useEffect(() => {
+     *          const servoStateCallback = (state: boolean) => setServoState(state);
+     *          robotManager.servoState.register(context, servoStateCallback, true);
+     *          robotManager.servoOn();
+     *          return () => { robotManager.servoState.unregister(context, servoStateCallback);};
+     *      }, []);
+     *
+     *      useEffect(() => {
+     *           Toast.show(IToast.TYPE_INFO, null, `servoState: ${robotManager.isServoOn()}`);
+     *      }, [servoState]);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     isServoOn(): boolean;
 
@@ -13748,8 +17025,23 @@ export interface IRobotManager extends ISystemManager {
      * @param robotSystem set Robot System Mode (Real: 0, Virtual: 1)
      * @return Promise<boolean>
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotSystem } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const callback = (value: RobotSystem) => Toast.show(IToast.TYPE_INFO, null, `robotSystem: ${value}`);
+     *          robotManager.robotSystem.register(context, callback, true);
+     *          robotManager.setRobotSystem(RobotSystem.VIRTUAL);
+     *          return () => { robotManager.robotSystem.unregister(context, callback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setRobotSystem(robotSystem: RobotSystem): Promise<boolean>;
 
@@ -13757,8 +17049,23 @@ export interface IRobotManager extends ISystemManager {
      * Gets the Robot System is in Real or Virtual.
      * @return Promise<RobotSystem> (Real: 0, Virtual: 1)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotSystem } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getRobotSystem()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `robotSystem: ${r}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotSystem(): Promise<RobotSystem>;
 
@@ -13767,8 +17074,23 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return RobotState
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotState } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getRobotState()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `robotState: ${r}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotState(): RobotState;
 
@@ -13778,8 +17100,23 @@ export interface IRobotManager extends ISystemManager {
      * @param mode set Robot System Mode (Real: 0, Virtual: 1)
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotMode } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const callback = (value: RobotMode) => Toast.show(IToast.TYPE_INFO, null, `robotMode: ${value}`);
+     *          robotManager.robotMode.register(context, callback, true);
+     *          robotManager.setRobotMode(RobotMode.AUTO);
+     *          return () => { robotManager.robotMode.unregister(context, callback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setRobotMode(mode: RobotMode): Promise<boolean>;
 
@@ -13789,8 +17126,23 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with the {@link RobotMode}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotMode } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getRobotMode()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `robotMode: ${r}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotMode(): Promise<RobotMode>;
 
@@ -13800,8 +17152,23 @@ export interface IRobotManager extends ISystemManager {
      * @param safetyEvent sets Safety Mode Event (ENTER: 0, MOVE: 1, STOP: 2)
      * @return RobotState
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SafetyMode, SafetyModeEvent } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const callback = (value: SafetyMode) => Toast.show(IToast.TYPE_INFO, null, `safetyMode: ${value}`);
+     *          robotManager.safetyMode.register(context, callback, true);
+     *          robotManager.setSafetyMode(SafetyMode.AUTO, SafetyModeEvent.ENTER);
+     *          return () => { robotManager.safetyMode.unregister(context, callback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setSafetyMode(safetyMode: SafetyMode, safetyEvent: SafetyModeEvent): Promise<boolean>
 
@@ -13810,8 +17177,23 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return SafetyMode
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SafetyMode } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getSafetyMode()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `safetyMode: ${r}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getSafetyMode(): SafetyMode;
 
@@ -13820,8 +17202,23 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return SafetyState
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SafetyState } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getSafetyState()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `safetyState: ${r}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+
+     *  }
      */
     getSafetyState(): SafetyState;
 
@@ -13831,8 +17228,22 @@ export interface IRobotManager extends ISystemManager {
      * @param log system alarm log data
      * @return alarm log message
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const callback = (value: LogAlarm) => Toast.show(IToast.TYPE_INFO, null, `logAlarm: ${robotManager.getLogAlarmMessage(value)}`);
+     *          robotManager.logAlarm.register(context, callback, true);
+     *          return () => { robotManager.logAlarm.unregister(context, callback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getLogAlarmMessage(log: LogAlarm): string;
 
@@ -13843,10 +17254,85 @@ export interface IRobotManager extends ISystemManager {
      * @param endDate end Date
      * @return LogAlarm list
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, LogAlarm } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const logs = robotManager.getLogAlarms(new Date(2024, 1, 1), Data.now());
+     *          logs.forEach(log => Toast.show(IToast.TYPE_INFO, null, log.message));
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getLogAlarms(startDate?: Date, endDate?: Date): { logDate: Date; log?: LogAlarm; message: string }[];
+
+    /**
+     * Clear LogAlarm List
+     *
+     * @apiVersion 1
+     * @system
+     */
+    clearLogAlarms(): void;
+
+    /**
+     * Get LogInfo list
+     *
+     * @param startDate start Date
+     * @param endDate end Date
+     * @param maxDataCount maximum number of log entries to return (latest entries first)
+     * @return LogInfo list {@link LogInfo}.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    getLogInfo(startDate?: Date, endDate?: Date, maxDataCount?: number): Promise<LogInfo[]>;
+
+    /**
+     * Get LogInfo list with pagination
+     *
+     * @param count maximum number of log entries to return
+     * @param offset number of log entries to skip from the latest
+     *
+     * @apiVersion 5
+     * @system
+     */
+    getPaginatedLogInfo(count: number, offset: number): Promise<LogInfo[]>;
+
+    /**
+     * Clear LogInfo
+     *
+     * @apiVersion 5
+     * @system
+     */
+    clearLogInfo(): Promise<boolean>;
+
+    /**
+     * Register a {@link LogInfoListener} to be notified of logs update.
+     *
+     * @param listener The {@link LogInfoListener} to be registered.
+     * @param startDate start Date for initial log loading (loads from this date to latest)
+     * @param maxDataCount maximum number of log entries to return for initial load (latest entries first)
+     *
+     * @apiVersion 5
+     * @system
+     */
+    registerLogInfoListener(listener: Partial<LogInfoListener>, startDate?: Date, maxDataCount?: number): void;
+
+    /**
+     * Unregisters a {@link LogInfoListener} you previously registered using {@link registerLogInfoListener}.
+     *
+     * @param listener The {@link LogInfoListener} to be unregistered.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    unregisterLogInfoListener(listener: Partial<LogInfoListener>): void;
 
     /**
      * Set the remote control function to the general digital I/O mounted on the control box.
@@ -13864,10 +17350,10 @@ export interface IRobotManager extends ISystemManager {
      *        - STO state: 0
      *        - SOS Status: 1
      *        - EMG Status: 2
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
      */
     setRemoteControl(enable: number, inputPortMappedFunction: ConfigIoFunctionList, outputPortMappedFunction: ConfigIoFunctionList): Promise<boolean>;
 
@@ -13876,8 +17362,21 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Controller Serial number (string)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const serialNo = robotManager.getControllerSerialNumber();
+     *          Toast.show(IToast.TYPE_INFO, null, `serialNo: ${serialNo}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getControllerSerialNumber(): string
 
@@ -13886,8 +17385,20 @@ export interface IRobotManager extends ISystemManager {
      * @param usage 0: internal 1: external
      * @return Promise<boolean> return true if ip query succeeds, false if unsuccessful.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SystemIpUsage, SystemIpAddress } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const ipAddress = robotManager.getIpAddress(SystemIpUsage.EXTERNAL);
+     *          Toast.show(IToast.TYPE_INFO, null, `ipAddress: ${ipAddress}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
      */
     getIpAddress(usage: SystemIpUsage): Promise<SystemIpAddress>;
 
@@ -13896,7 +17407,7 @@ export interface IRobotManager extends ISystemManager {
      * @param systemIp ip address to change
      * @return Promise<boolean> returns true if ip change succeeds, false if unsuccessful.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setIpAddress(systemIp: SystemIpAddress): Promise<boolean>;
@@ -13905,8 +17416,23 @@ export interface IRobotManager extends ISystemManager {
      * Get controller IP Address
      * @return Promise<boolean> return true if ip query succeeds, false if unsuccessful.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SystemIpAddress } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getControllerIpAddress()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `SystemIpAddress: ${JSON.stringify(r)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getControllerIpAddress(): Promise<SystemIpAddress>;
 
@@ -13915,8 +17441,22 @@ export interface IRobotManager extends ISystemManager {
      * @param data Joint Axis to be controlled and brake Enable.
      * @return Promise<boolean> returns true if ip change succeeds, false if unsuccessful.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, ControlBrake } from "dart-api";
+     *  import { Button } from "@mui/material";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      return (
+     *          <Button
+     *              onClick={()=>{robotManager.controlBrake({targetAxis:0, value:0} as ControlBrake)}}
+     *          />
+     *      )
+     *  }
+     * ```
      */
     controlBrake(data: ControlBrake): Promise<boolean>;
 
@@ -13925,8 +17465,20 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return string the robot model name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getRobotModel();
+     *          Toast.show(IToast.TYPE_INFO, null, `${result}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
      */
     getRobotModel(): string
 
@@ -13935,8 +17487,21 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Robot series
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotSeries } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getRobotSeries();
+     *          Toast.show(IToast.TYPE_INFO, null, `${result}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotSeries(): RobotSeries;
 
@@ -13945,8 +17510,20 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return boolean return true when connected with real robot.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.isRobotConnected();
+     *          Toast.show(IToast.TYPE_INFO, null, `${result}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
      */
     isRobotConnected(): boolean
 
@@ -13955,8 +17532,21 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return string the robot serial number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getRobotSerialNumber();
+     *          Toast.show(IToast.TYPE_INFO, null, `${result}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotSerialNumber(): string
 
@@ -13965,35 +17555,45 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return System Variable list {@link SystemVariable}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SystemVariable } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getSystemVariables();
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
-    getSystemVariables():Promise<SystemVariable[]>;
-
+    getSystemVariables(): Promise<SystemVariable[]>;
 
     /**
      * Get flange version
      *
      * @return Return <Promise> Fulfills with the {@link FlangeVersion}.
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, FlangeVersion } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getFlangeVersion();
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getFlangeVersion(): Promise<FlangeVersion>;
-
-    /**
-     * Updating the firmware of the currently operating sub-controller, inverter, and safety board through TFTP protocol.
-     *
-     * @param ipAddress TFTP Server Ip address
-     * @param fileName pdate file name
-     * @param fileType TP and Controler: 0, Inverter: 1, Safety Board: 2
-     * @param inverter 6 inverter information. No update: 0, Update: 1
-     *
-     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
-     *
-     * @api-version 1
-     * @user
-     */
-    updateSystem(ipAddress: string, fileName: string, fileType: number, inverter:SixNumArray ): Promise<boolean>;
 
     /**
      * Power Off Robot
@@ -14003,8 +17603,20 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, PowerManageTarget, PowerManageType } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.setSystemPower(PowerManageTarget.SAFETYBOARD, PowerManageType.POWER_OFF);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setSystemPower(target: PowerManageTarget, power: PowerManageType): Promise<boolean>;
 
@@ -14015,20 +17627,48 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const callback = (value: ExternalForceMonitoringData) => Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(value)}`);
+     *          robotManager.targetExternalForceMonitoring.register(context, callback, true);
+     *          robotManager.setExternalForceMonitoringTarget(101);
+     *          return () => { robotManager.targetExternalForceMonitoring.unregister(context, callback);};
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     setExternalForceMonitoringTarget(targetId: number): Promise<boolean>;
 
     /**
      * get path of urdf file needed by simulator.
      *
-     * @param robotModel? Enter robot model name or empty value
+     * @param robotModel Enter robot model name or empty value
      *
      * @return string | undefined return urdf file path.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotModel } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getModelFilePath(RobotModel.M0609);
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getModelFilePath(robotModel?: RobotModel): string | undefined;
 
@@ -14039,8 +17679,22 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return string
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, IRobotParameterManager, RobotParameter } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      const robotParameterManager = context.getSystemManager(Context.ROBOT_PARAMETER_MANAGER) as IRobotParameterManager;
+     *      useEffect(() => {
+    *          const result = robotManager.getRobotChecksum(robotParameterManager.recentFile.value.data);
+*              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotChecksum(data: RobotParameter): string;
 
@@ -14050,8 +17704,20 @@ export interface IRobotManager extends ISystemManager {
      * @param speed A desired operation speed (1~100).
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.changeOperationSpeed(30);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     changeOperationSpeed(speed: number): Promise<boolean>
 
@@ -14061,8 +17727,23 @@ export interface IRobotManager extends ISystemManager {
      * @summary Serial로 연결된 Device 장치 검색
      * @return Return {@link SerialPortList}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, SerialPortList } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          robotManager.getSerialPortList()
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getSerialPortList(): Promise<SerialPortList>;
 
@@ -14072,7 +17753,7 @@ export interface IRobotManager extends ISystemManager {
      * @param forceFactor force scale factor
      * @param targetTime Time taken to set up.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Do not use in Module.
      */
@@ -14084,7 +17765,7 @@ export interface IRobotManager extends ISystemManager {
      * @param dampingFactor damping scale factor
      * @param targetTime Time taken to set up.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Do not use in Module.
      */
@@ -14096,8 +17777,21 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Return {@link RobotFeatureList}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotFeatureList } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getSupportRobotFeatureList();
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getSupportRobotFeatureList(): RobotFeatureList;
 
@@ -14106,30 +17800,129 @@ export interface IRobotManager extends ISystemManager {
      *
      * @return Return {@link RobotHardwareSpecification}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IRobotManager, RobotHardwareSpecification } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const robotManager = context.getSystemManager(Context.ROBOT_MANAGER) as IRobotManager;
+     *      useEffect(() => {
+     *          const result = robotManager.getRobotHardwareSpecification();
+     *          Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(result)}`);
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getRobotHardwareSpecification(): RobotHardwareSpecification;
+
+    /**
+     * change safety workpiece weight usage mode
+     *
+     * @param mode {@link WorkpieceWeightMode}
+     * @return Promise<boolean>
+     *
+     * @apiVersion 3
+     * @system
+     *
+     * @experimental
+     * This function is experimental and may change in the future.
+     * Use with caution.
+     */
+    setWorkpieceWeightMode(mode: WorkpieceWeightMode): Promise<boolean>;
+
+    /**
+     * set inverter power.
+     *
+     * @param isOn 0 : power off / 1 : power on
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    setInverterPower(isOn: boolean): Promise<boolean>;
+
+    /**
+     * Send Multiturn Offset (with E Series)
+     *
+     * @param axisNum axis number
+     * @param value value to set
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    sendMultiturnOffset(axisNum: number, value: number): Promise<boolean>;
+
+    /**
+     * Set Multiturn Offset (with E Series)
+     *
+     * @param axisNum axis number
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    setMultiturnOffset(axisNum: number): Promise<boolean>;
+
+    /**
+     * Get Multiturn Offset (with E Series)
+     *
+     * @param axisNum axis number
+     * @return Promise<MultiturnOffset> {@link MultiturnOffset}
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    getMultiturnOffset(axisNum: number): Promise<MultiturnOffset | null>;
+
+    /**
+     * Query Motor Parameter
+     *
+     * @return Promise<MotorParameter> {@link MotorParameter}
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    queryMotorParam(): Promise<MotorParameter | null>;
+
+    /**
+     * Query Operation Cumulated Infomation
+     *
+     * @return Promise<OperationCumulatedInfo> {@link OperationCumulatedInfo}
+     *
+     * @apiVersion 4
+     * @system
+     *
+     */
+    queryOperationCumulatedInfo(): Promise<OperationCumulatedInfo | null>;
 }
 
 /**
  * Tool Shape in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ToolShape = {
     /**
      * The unique symbol of the tool shape.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     symbol: string;
     /**
      * data of tool shape item
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     toolShape: {
@@ -14137,14 +17930,14 @@ export type ToolShape = {
          * list of shapes to use
          * off: 0, on: 1
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         validity: [0 | 1, 0 | 1, 0 | 1, 0 | 1, 0 | 1];
         /**
          * list of shapes
          *
-         * @api-version 1
+         * @apiVersion 1
          * @user
          */
         shape: [SafetyObject, SafetyObject, SafetyObject, SafetyObject, SafetyObject];
@@ -14155,15 +17948,16 @@ export type ToolShape = {
  * Tool shape object
  * It has tool shape information and location information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyObject = {
     /**
      * Reference Coordinate
      * base: 0, world: 2
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @deprecated Tool Shape is based on a point where the coordinates of Tool Coordinate is X=0, Y=0, Z=0.
      */
     targetReference: 0 | 2;
 
@@ -14171,14 +17965,14 @@ export type SafetyObject = {
      * Type of tool shape object.
      * 0(Sphere), 1(Capsule), 2(Cube)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    objectType: 0 | 1 | 2;
+    objectType: ToolShapeType;
 
     /**
      * data of tool shape
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     object: SafetyObjectSphere | SafetyObjectCapsule | SafetyObjectCube;
@@ -14187,14 +17981,14 @@ export type SafetyObject = {
 /**
  * Sphere type
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyObjectSphere = {
     /**
      * data of sphere type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     sphere: {
@@ -14206,14 +18000,14 @@ export type SafetyObjectSphere = {
 /**
  * Capsule type
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyObjectCapsule = {
     /**
      * data of capsule type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     capsule: {
@@ -14225,14 +18019,14 @@ export type SafetyObjectCapsule = {
 /**
  * Information on the cube(AABB)
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyObjectCube = {
     /**
      * data of Cube type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cube: {
@@ -14243,20 +18037,20 @@ export type SafetyObjectCube = {
 /**
  * Tool weight in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ToolWeight = {
     /**
      * The unique symbol of the tool weight item
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     symbol: string;
     /**
      * data of tool weight item
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tool: {
@@ -14269,20 +18063,20 @@ export type ToolWeight = {
 /**
  * Tool Center Point in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ToolCenterPoint = {
     /**
      * The unique symbol of the TCP item.
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     symbol: string;
     /**
      * data of tcp item
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcp: {
@@ -14291,33 +18085,71 @@ export type ToolCenterPoint = {
 };
 
 /**
+ * Temporary Tool Center Point
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type TempTcp = {
+    /**
+     * data of temp tcp
+     *
+     * @apiVersion 5
+     * @user
+     */
+    targetPose: SixNumArray;
+};
+
+/**
+ * Temporary Tool Weight
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type TempToolWeight = {
+    /**
+     * tool mass
+     *
+     * @apiVersion 5
+     * @user
+     */
+    weight: number;
+    /**
+     * center of gravity (CX, CY, CZ)
+     *
+     * @apiVersion 5
+     * @user
+     */
+    cog: ThreeNumArray;
+};
+
+/**
  * Install Pose in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type InstallPose = {
     /**
      * Robot slope on ground [°]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     gradient: number;
     /**
      * Robot rotation angle [°]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     rotation: number;
 };
 
-
 /**
  * Safety I/O in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyIO = {
@@ -14325,23 +18157,64 @@ export type SafetyIO = {
      * Function information mapped to Safety input & output
      * Safety input {@link SafetyInputValues}
      * Safety output {@link SafetyOutputValues}
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     io: [TenNumArray, EightNumArray];
+    /**
+     * Option information mapped to TBSFT input
+     * TBSFT input option {@link SafetyIOOption}
+     * @apiVersion 4
+     * @user
+     */
+    tbiOption?: SafetyIOOption;
+    /**
+     * Option information mapped to Safety input & output
+     * Safety input option {@link SafetyIOOption}
+     * Safety output option {@link SafetyIOOption}
+     * @apiVersion 4
+     * @user
+     */
+    ioOption?: [TenGeneralArray<SafetyIOOption>, EightGeneralArray<SafetyIOOption>];
 };
+
+/**
+ * Safety I/O Option (Option to choose whether to ignore the behavior set in IO in certain modes)
+ * @apiVersion 4
+ * @user
+ */
+export type SafetyIOOption = {
+    /**
+     * Ignore In Manual mode
+     * @apiVersion 4
+     * @user
+     */
+    ignoreInManualMode: boolean,
+    /**
+     * Ignore In Recovery Mode
+     * @apiVersion 4
+     * @user
+     */
+    ignoreInRecoveryMode: boolean,
+    /**
+     * Ignore In HGC(HandGuiding Control) Mode
+     * @apiVersion 4
+     * @user
+     */
+    ignoreInHGCMode: boolean
+}
 
 /**
  * Features available in safety input
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyInputValues = {
     /**
      * Protective Stop (STO) (L) : Safe Torque Off
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROTECTIVE_STOP_STO_LOW: 1,
@@ -14349,98 +18222,98 @@ export const SafetyInputValues = {
     /**
      * Emergency Stop (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EMERGENCY_STOP_LOW: 2,
     /**
      * Protective Stop (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROTECTIVE_STOP_LOW: 3,
     /**
      * Reduced Speed (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REDUCED_SPEED_ACTIVATION_LOW: 4,
     /**
      * 3-pos Enable Switch (L to H & H)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     POS_3_ENABLE_SWITCH_HIGH: 5,
     /**
      * Hand-guiding Enable Switch (L to H & H)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HAND_GUIDING_ENABLE_SWITCH_HIGH: 6,
     /**
      * Hand Guide Control End & Task Resume (L to H) : Auto Reset & Resume (Rising Edge)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HAND_GUIDING_END_TASK_RESUME_RISING_EDGE: 7,
     /**
      * Protective Stop (Auto Reset & Resume) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROTECTIVE_STOP_LOW_AUTO_RESET_RESUME_RISING_EDGE: 8,
     /**
      * Safe Zone Dynamic Enable (H)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFETY_ZONE_DYNAMIC_ENABLE_HIGH: 9,
     /**
      * Remote Control Mode (H)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REMOTE_CONTROL_ENABLE_HIGH: 10,
     /**
      * Emergency Stop (No Loopback) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EMERGENCY_STOP_NO_LOOPBACK_LOW: 11,
     /**
      * Interlock Reset (L to H)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     INTERLOCK_RESET_RISING_EDGE: 13,
     /**
      * Protective Stop (SS1) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROTECTIVE_STOP_SS1_LOW: 14,
     /**
      * Protective Stop (SS2) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     PROTECTIVE_STOP_SS2_LOW: 15,
     /**
      * Safety Zone Dynamic Enabled (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFETY_ZONE_DYNAMIC_ENABLE_LOW: 16
@@ -14453,14 +18326,14 @@ export type SafetyInputValues = typeof SafetyInputValues[keyof typeof SafetyInpu
 /**
  * Features available in safety output
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const SafetyOutputValues = {
     /**
      * Safe Torque Off (STO) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_TORQUE_OFF_LOW: 1,
@@ -14468,98 +18341,98 @@ export const SafetyOutputValues = {
     /**
      * Safe Operating Stop (SOS)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SAFE_OPERATING_STOP_LOW: 2,
     /**
      * Normal Speed Status (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     NORMAL_SPEED_LOW: 4,
     /**
      * Reduced Speed Status (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REDUCED_SPEED_LOW: 5,
     /**
      * Auto Mode (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     AUTO_MODE_LOW: 6,
     /**
      * Manual Mode (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     MANUAL_MODE_LOW: 7,
     /**
      * Standalone Zone (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     STANDALONE_ZONE_LOW: 8,
     /**
      * Collaborative Zone (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLLABORATIVE_ZONE_LOW: 9,
     /**
      * High Priority Zone(L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     HIGH_PRIORITY_ZONE_LOW: 10,
     /**
      * Tool Orientation Limited Zone (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TOOL_ORIENTATION_LIMIT_ZONE_LOW: 11,
     /**
      * Emergency Stop (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EMERGENCY_STOP_LOW: 12,
     /**
      * Emergency Stop (excl. No Loopback Input) (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     EMERGENCY_STOP_NO_LOOPBACK_INPUT_LOW: 13,
     /**
      * Designated Zone (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     DESIGNATED_ZONE_LOW: 15,
     /**
      * Remote Mode (L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     REMOTE_CONTROL_MODE_LOW: 17,
     /**
      * Abnormal(L)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ABNORMAL_LOW: 18,
@@ -14572,7 +18445,7 @@ export type SafetyOutputValues = typeof SafetyOutputValues[keyof typeof SafetyOu
 /**
  * Normal I/O in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type NormalIO = {
@@ -14580,7 +18453,7 @@ export type NormalIO = {
      * Function information mapped to Normal io.
      * Normal Input(0): {@link NormalInputValues}
      * Normal Output(1): {@link NormalOutputValues}
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     io: [TwentyNumArray, SixteenNumArray];
@@ -14589,21 +18462,21 @@ export type NormalIO = {
 /**
  * Flange I/O in Robot Parameters
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type FlangeIOType = {
     /**
      * Supply Voltage
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     supplyVoltage: GpioDigitalVoltage;
     /**
      * Digital Output Type
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     digitalOutputType: {
@@ -14613,7 +18486,7 @@ export type FlangeIOType = {
     /**
      * Flange Analog X1
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     flangeAnalogX1: {
@@ -14626,7 +18499,7 @@ export type FlangeIOType = {
     /**
      * Flange Analog X2
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     flangeAnalogX2: {
@@ -14639,14 +18512,14 @@ export type FlangeIOType = {
     /**
      * Servo Off
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     servoOff: FlangeInterlockServoOff;
     /**
      * Interrupted
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     interrupted: FlangeInterlockInterrupted;
@@ -14655,31 +18528,38 @@ export type FlangeIOType = {
 /**
  * Features available in normal input
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const NormalInputValues = {
     /**
      * Not used.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_USED: 0,
     /**
      * Power on (H)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     POWER_ON_HIGH: 1,
     /**
      * Power off (H)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     POWER_OFF_HIGH: 2,
+    /**
+     * Request Intervention On (H)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    REQUEST_INTERVENTION_ON_HIGH: 3,
 } as const;
 /**
  * @ignore
@@ -14689,136 +18569,150 @@ export type NormalInputValues = typeof NormalInputValues[keyof typeof NormalInpu
 /**
  * Features available in normal output
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const NormalOutputValues = {
     /**
      * Not used.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_USED: 0,
     /**
      * Safe Torque Off (STO) (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SAFE_TORQUE_OFF_LOW: 1,
     /**
      * Safe Operating Stop (SOS)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SAFE_OPERATING_STOP_LOW: 2,
     /**
      * Deceleration (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     DECELERATION_LOW: 3,
     /**
      * Normal Speed Status (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NORMAL_SPEED_LOW: 4,
     /**
      * Reduced Speed Status (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     REDUCED_SPEED_LOW: 5,
     /**
      * Auto Mode (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     AUTO_MODE_LOW: 6,
     /**
      * Manual Mode (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     MANUAL_MODE_LOW: 7,
     /**
      * Standalone Zone (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     STANDALONE_ZONE_LOW: 8,
     /**
      * Collaborative Zone (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     COLLABORATIVE_ZONE_LOW: 9,
     /**
      * High Priority Zone(L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     HIGH_PRIORITY_ZONE_LOW: 10,
     /**
      * Tool Orientation Limited Zone (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TOOL_ORIENTATION_LIMIT_ZONE_LOW: 11,
     /**
      * Task operating (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TASK_OPERATING_LOW: 12,
     /**
      * Designated Zone (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     DESIGNATED_ZONE_LOW: 13,
     /**
      * Robot in motion (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ROBOT_IN_MOTION_LOW: 14,
     /**
      * Robot in (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     REMOTE_CONTROL_MODE_LOW: 15,
     /**
      * Robot in motion (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-     MATSTERING_ALARM_LOW: 16,
+    MATSTERING_ALARM_LOW: 16,
     /**
      * Robot in motion (L)
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     HOME_POSITION_LOW: 17,
+    /**
+     * Single Turn Error (H)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    SINGLE_TURN_ERROR_HIGH: 18,
+    /**
+     * Operator Intervention (L)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    OPERATOR_INTERVENTION_LOW: 19,
 } as const;
 /**
  * @ignore
@@ -14828,32 +18722,38 @@ export type NormalOutputValues = typeof NormalOutputValues[keyof typeof NormalOu
 /**
  * Safety Zone in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SafetyZone = {
     /**
+     * The unique id of the safety zone component (31 characters)
+     * @apiVersion 4
+     * @system
+     */
+    id: string;
+    /**
      * Name of safety zone item
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     alias: string;
     /**
      * Type of safety zone
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     zoneType: SafetyZoneType;
     /**
      * data of zone property
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     zoneProperty: SafetyZonePropertySpaceLimit | SafetyZonePropertyLocalZone;
     /**
      * data of safety zone shape
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     shape: SafetyZoneShape;
@@ -14861,25 +18761,25 @@ export type SafetyZone = {
 
 /**
  * Nudge function setting in robot parameters
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type Nudge = {
     /**
      * Whether to use the nudge function.  disalbe: 0, enable: 1
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     enable: 0 | 1;
     /**
      * The input force that will trigger the nudge. M, A, E-Series Range(10 ~ 50) , H-Series Range(15 ~ 50)
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     inputForce: number;
     /**
      * Delay time from receiving a signal to starting the operation. Range(0 ~ 30 sec)
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delayTime: number;
@@ -14887,27 +18787,32 @@ export type Nudge = {
 
 /**
  * Cockpit setting in robot parameters
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type CockPit = {
     /**
      * Whether to use. disalbe: 0, enable: 1
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     enable: 0 | 1;
     /**
-     * Functon  information mapped to the button
-     * (Direct Teach: 0, TCP-Z: 1, TCP-XY: 2, Orientation Only: 3, Positon Only: 4)
-     * @api-version 1
+     * Functon information mapped to the button
+     * Direct Teach: 0, The robot series that does not have JTS and FTS is the only one where it can be used.
+     * TCP-Z: 1
+     * TCP-XY: 2
+     * Orientation Only: 3
+     * Positon Only: 4
+     *
+     * @apiVersion 1
      * @user
      */
     button: [0 | 1 | 2 | 3 | 4, 0 | 1 | 2 | 3 | 4];
     /**
      * recovery teach mode activation
      * disalbe: 0, enable: 1
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     recoveryTeach: 0 | 1;
@@ -14916,21 +18821,21 @@ export type CockPit = {
 /**
  * auto servo off in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type IdleServoOff = {
     /**
      * disalbe: 0, enable: 1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     enable: 0 | 1;
     /**
      * elapse time (1 ~ 1440 minutes)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     elapseTime: number;
@@ -14939,14 +18844,14 @@ export type IdleServoOff = {
 /**
  * World Coordinate in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type World2BaseRelation = {
     /**
      * relation Pose
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     position: SixNumArray;
@@ -14955,7 +18860,7 @@ export type World2BaseRelation = {
 /**
  * User Coordinate in Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type UserCoordinate = {
@@ -14963,21 +18868,21 @@ export type UserCoordinate = {
      * Reference Coordinate
      * base: 0, world: 2
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetReference: 0 | 2;
     /**
      * Target Pose
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose: SixNumArray;
     /**
      * User ID (101 ~ 200)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     id: number;
@@ -14986,7 +18891,7 @@ export type UserCoordinate = {
 /**
  * Calculate Coordinate
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type CalculateCoordinate = {
@@ -14994,7 +18899,7 @@ export type CalculateCoordinate = {
      * Input Count
      * 1: Point, 2: Line, 3: Plane, 4: Plane + Origin Offset
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     inputCount: 1 | 2 | 3 | 4;
@@ -15003,7 +18908,7 @@ export type CalculateCoordinate = {
      * Used only when the number of {@link CalculateCoordinate.inputCount} is 2
      * 0: using TCP Z axis, 1: using Point 1 Z axis
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     inputMode: 0 | 1 | null;
@@ -15011,35 +18916,35 @@ export type CalculateCoordinate = {
      * Reference Coordinate
      * base: 0, world: 2
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetReference: 0 | 2;
     /**
      * Target Pose 1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose1: SixNumArray;
     /**
      * Target Pose 2
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose2: SixNumArray | null;
     /**
      * Target Pose 3
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose3: SixNumArray | null;
     /**
      * Target Pose 4
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     targetPose4: SixNumArray | null;
@@ -15047,217 +18952,216 @@ export type CalculateCoordinate = {
 /**
  * Robot Parameters
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type RobotParameter = {
     /**
      * Updated Date
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     updatedAt?: number;
     /**
      * Joint Range
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointRange?: JointRange;
     /**
      * General Range
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     generalRange?: GeneralRange;
     /**
      * Safety Stop Modes
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyFunction?: SafetyStopMode;
     /**
      * Safety I/O
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyIO?: SafetyIO;
     /**
      * Normal I/O
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     configurableIO?: NormalIO;
     /**
      * Safety Zone items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyZone?: SafetyZone[];
     /**
      * Collision Sensitivity (1 ~ 100%)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     collisionSensitivity?: number;
     /**
      * Io Speed Ratio (1 ~ 100%)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ioSpeedRatio?: number;
     /**
      * TCP items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     configTCP?: ToolCenterPoint[];
     /**
      * Tool Weight items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     configTool?: ToolWeight[];
     /**
      * Tool Shape items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     configToolShape?: ToolShape[];
     /**
      * Actived TCP
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     activeTcp?: string;
     /**
      * Actived Tool Weight
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     activeTool?: string;
     /**
      * Actived Tool Shape
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     activeToolShape?: string;
     /**
      * Install Pose
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     installPose?: InstallPose;
     /**
      * Nudge
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     configNudge?: Nudge;
     /**
      * CockPit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cockPit?: CockPit;
     /**
      * Auto Servo Off
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     idleOff?: IdleServoOff;
     /**
      * World Coordinate
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     world2BaseRelation?: World2BaseRelation;
     /**
      * User Coordinate items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     userCoordinates?: UserCoordinate[];
     /**
      * Delete Safety Zone items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delSafetyZone?: string[];
     /**
      * Delete TCP items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delTcp?: string[];
     /**
      * Delete Tool Weight items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delToolWeight?: string[];
     /**
      * Delete Tool Shape items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delToolShape?: string[];
     /**
      * Delete User Coordinate items
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delUserCoordinate?: number[];
     /**
      * Flange I/O
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     flangeIO?: FlangeIOType;
 };
 
-
 /**
  * Homing option setting in robot parameters
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
- export type HomingOption = {
+export type HomingOption = {
     /**
      * Whether to use custom home.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     useCustomHome: boolean;
     /**
      * Custom home target pose.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     customHomePose: SixNumArray;
@@ -15267,101 +19171,108 @@ export type RobotParameter = {
  * Robot Model ( M Series, A Series, H Series, E Series)
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const RobotModel = { // ROBOT_MODEL
     /**
      * M0609
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     M0609: "M0609",
     /**
      * M0617
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     M0617: "M0617",
     /**
      * M1013
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     M1013: "M1013",
     /**
      * M1509
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     M1509: "M1509",
     /**
      * A0509
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0509: "A0509",
     /**
      * A0509S
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0509S: "A0509S",
     /**
      * A0509F(NSF)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0509F: "A0509F",
     /**
      * A0912
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0912: "A0912",
     /**
      * A0912S
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0912S: "A0912S",
     /**
      * A0912F(NSF)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     A0912F: "A0912F",
     /**
      * H2017
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     H2017: "H2017",
     /**
      * H2515
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     H2515: "H2515",
     /**
      * E0509
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     E0509: "E0509",
+    /**
+     * P3020
+     *
+     * @apiVersion 4
+     * @user
+     */
+    P3020: "P3020",
 } as const;
 /**
  * @ignore
@@ -15371,49 +19282,49 @@ export type RobotModel = typeof RobotModel[keyof typeof RobotModel];
 /**
  * Robot Limits
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type RobotLimit = {
     /**
      * TCP/Robot Limit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     tcpRobot: {
         /**
          * max force
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxForce: number;
         /**
          * max power
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxPower: number;
         /**
          * max speed
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxSpeed: number;
         /**
          * max momentum
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxMomentum: number;
         /**
          * max collision
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxCollision: number;
@@ -15421,21 +19332,21 @@ export type RobotLimit = {
     /**
      * joint speed Limit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     jointSpeed: {
         /**
          * max velocity
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxVelocity: SixNumArray;
         /**
          * tolerance
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tolerance: SixNumArray;
@@ -15443,28 +19354,28 @@ export type RobotLimit = {
     /**
      * joint angle Limit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     jointAngle: {
         /**
          * max range
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         maxRange: SixNumArray;
         /**
          * min range
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         minRange: SixNumArray;
         /**
          * tolerance
          *
-         * @api-version 1
+         * @apiVersion 1
          * @system
          */
         tolerance: SixNumArray;
@@ -15474,21 +19385,21 @@ export type RobotLimit = {
 /**
  * Controller Digital I/O Alias
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type ControllerDigitalIoAlias = {
     /**
      * An array of strings of size 20.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     input: [string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string];
     /**
      * An array of strings of size 16.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     output: [string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string];
@@ -15497,19 +19408,19 @@ export type ControllerDigitalIoAlias = {
 /**
  * Flange Digital I/O Alias
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type FlangeDigitalIoAlias = {
     /**
      * An array of strings of size 4.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     input: [string, string, string, string];
     /**
      * An array of strings of size 4.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     output: [string, string, string, string];
@@ -15518,21 +19429,21 @@ export type FlangeDigitalIoAlias = {
 /**
  * Controller Analog I/O Alias
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type ControllerAnalogIoAlias = {
     /**
      * An array of strings of size 2.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     input: [string, string];
     /**
      * An array of strings of size 2.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     output: [string, string];
@@ -15541,29 +19452,112 @@ export type ControllerAnalogIoAlias = {
 /**
  * Flange Analog I/O Alias
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type FlangeAnalogIoAlias = {
     /**
      * An array of strings of size 4.
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     input: [string, string, string, string];
 }
 
 /**
+ * Results of request to manage tool settings.
+ *
+ * @apiVersion 3
+ * @system
+ */
+export const ToolManageResult = {
+    /**
+     * Cancelled by user.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    CANCELED_BY_USER: 0x0000_0001,
+    /**
+     * Requested item has been added successfully.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    ADDED: 0x0000_0002,
+    /**
+     * Requested item has been updated successfully.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    UPDATED: 0x0000_0003,
+    /**
+     * Requested item has been deleted successfully.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    DELETED: 0x0000_0004,
+    /**
+     * Tool with the same name and value requested has already been added.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    ALREADY_ADDED: 0x0000_0005,
+    /**
+     * Tool with the same name and value requested has already been added.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    ALREADY_UPDATED: 0x0000_0006,
+    /**
+     * Failed to manage tool setting caused by unknown error.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    UNKNOWN_ERROR: 0x0001_0001,
+    /**
+     * Failed to add a new tool because there is a tool with the same name but different values.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    NAME_DUPLICATED: 0x0001_0002,
+    /**
+     * Failed to update/delete a tool because there is no tools with the same name.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    NOT_EXISTS: 0x0001_0003,
+    /**
+     * Failed to manage tool setting caused by invalid input parameters.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    INVALID_INPUT: 0x0001_0004,
+} as const;
+/**
+ * @ignore
+ */
+export type ToolManageResult = typeof ToolManageResult[keyof typeof ToolManageResult];
+
+/**
  * Robot Parameter settings API interface that can only get and set
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IParameterItem<T> {
     /**
      * {@link Monitorable} an item
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly item: Monitorable<T>;
@@ -15573,7 +19567,7 @@ export interface IParameterItem<T> {
      * @param data The data of item to be set
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     set(data: T): Promise<boolean>
@@ -15583,7 +19577,7 @@ export interface IParameterItem<T> {
      *
      * @return Return data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     get(): T | null
@@ -15592,14 +19586,14 @@ export interface IParameterItem<T> {
 /**
  * List-type robot parameter setting API interface.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IParameterMultiItem<T> {
     /**
      * {@link Monitorable} an item list
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly items: Monitorable<T[]>;
@@ -15609,7 +19603,7 @@ export interface IParameterMultiItem<T> {
      * @param data The data of item to be set
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     set(data: T): Promise<boolean>
@@ -15618,7 +19612,7 @@ export interface IParameterMultiItem<T> {
      *
      * @return Return data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     get(): T[]
@@ -15628,17 +19622,17 @@ export interface IParameterMultiItem<T> {
      * @param data The data of item to be added
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     add(data: T): Promise<boolean>
     /**
      * Delete Item
      *
-     * @param data The id or name of item to be deleted
+     * @param id The id or name of item to be deleted
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     delete(id: string | number): Promise<boolean>
@@ -15647,14 +19641,14 @@ export interface IParameterMultiItem<T> {
 /**
  * List-type robot parameter setting API interface. The currently selected item can be set.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
     /**
      * {@link Monitorable} The current selected item.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly selection: Monitorable<string>;
@@ -15665,7 +19659,7 @@ export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
      * @param name The name to be selected
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     select(name: string): Promise<boolean>
@@ -15675,7 +19669,7 @@ export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     deselect(): Promise<boolean>
@@ -15685,7 +19679,7 @@ export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
      *
      * @return Return selected item name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSelection(): string
@@ -15695,7 +19689,7 @@ export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
      *
      * @return Return selected item
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSelectedItem(): T | undefined
@@ -15704,7 +19698,7 @@ export interface IParameterSelectableItem<T> extends IParameterMultiItem<T> {
 /**
  * IRobotParameterManager have APIs for robot parameters setting.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IRobotParameterManager extends ISystemManager {
@@ -15712,15 +19706,31 @@ export interface IRobotParameterManager extends ISystemManager {
      * {@link Monitorable} {@link RobotParameter}.
      * Recent robot parameter file information.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    recentFile: Monitorable<{name:string, data:RobotParameter}>;
+    recentFile: Monitorable<{ name: string, data: RobotParameter }>;
+
+    /**
+     * currently temporary tool center point {@link TempTcp}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    tempTcp: Monitorable<TempTcp>;
+
+    /**
+     * currently temporary tool weight {@link TempToolWeight}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    tempToolWeight: Monitorable<TempToolWeight>;
 
     /**
      * Tool weight setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     toolWeight: IParameterSelectableItem<ToolWeight>;
@@ -15728,7 +19738,7 @@ export interface IRobotParameterManager extends ISystemManager {
     /**
      * Tool shape setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     toolShape: IParameterSelectableItem<ToolShape>;
@@ -15736,7 +19746,7 @@ export interface IRobotParameterManager extends ISystemManager {
     /**
      * Tool center point setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcp: IParameterSelectableItem<ToolCenterPoint>;
@@ -15744,98 +19754,98 @@ export interface IRobotParameterManager extends ISystemManager {
     /**
      * Safety Zone setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyZone: IParameterMultiItem<SafetyZone>;
     /**
      * User Coordinate setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     userCoordinate: IParameterMultiItem<UserCoordinate>;
     /**
      * Install pose setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     installPose: IParameterItem<InstallPose>;
     /**
      * World to base relation pose setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     worldToBaseRelation: IParameterItem<World2BaseRelation>;
     /**
      * Cockpit setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cockpit: IParameterItem<CockPit>;
     /**
      * Nudge setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     nudge: IParameterItem<Nudge>;
     /**
      * Safety IO setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyIo: IParameterItem<SafetyIO>;
     /**
      * Normal IO setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     normalIo: IParameterItem<NormalIO>;
     /**
      * Joint range setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     jointRange: IParameterItem<JointRange>;
     /**
      * General Range setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     generalRange: IParameterItem<GeneralRange>;
     /**
      * Idle servo off setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     idleServoOff: IParameterItem<IdleServoOff>;
     /**
      * Safety stop mode setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     safetyStopMode: IParameterItem<SafetyStopMode>;
     /**
      * Collision sensitivity setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     collisionSensitivity: IParameterItem<number>;
     /**
      * IO speed ratio setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ioSpeedRatio: IParameterItem<number>;
@@ -15843,7 +19853,7 @@ export interface IRobotParameterManager extends ISystemManager {
     /**
      * Homing option setting api
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     homingOption: IParameterItem<HomingOption>;
@@ -15853,7 +19863,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Promise<string[]> return all robot parameter names added.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getAllName(): Promise<string[]>;
@@ -15865,10 +19875,23 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link RobotParameter}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     add(name: string, data: RobotParameter): Promise<boolean>;
+
+    /**
+     * Add robot parameter to db
+     *
+     * @param name robot parameter name
+     * @param data {@link RobotParameter}
+     * @param options Additional options.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    add(name: string, data: RobotParameter, options?: { withoutRecentFile?: boolean }): Promise<boolean>;
 
     /**
      * Set robot parameter in db
@@ -15877,7 +19900,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link RobotParameter}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     set(name: string, data: RobotParameter): Promise<boolean>;
@@ -15888,7 +19911,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param name robot parameter name
      * @return Return Robot Parameter {@link RobotParameter}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     get(name: string): Promise<RobotParameter | null>;
@@ -15898,7 +19921,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return robot parameter array {@link RobotParameter}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getAll(): Promise<{ name: string; data: RobotParameter }[]>;
@@ -15909,7 +19932,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param name robot parameter name
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     remove(name: string): Promise<boolean>;
@@ -15920,7 +19943,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param robotModel robot model {@link RobotModel}
      * @return Return Initial Robot Parameter {@link RobotParameter}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getInitialValue(robotModel: RobotModel): RobotParameter;
@@ -15931,7 +19954,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param robotModel robot model {@link RobotModel}
      * @return Return Robot Limits {@link RobotLimit}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getRobotLimit(robotModel: RobotModel): RobotLimit;
@@ -15942,7 +19965,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param robotModel robot model {@link RobotModel}
      * @return Return Max Payload [kg]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getMaxPayload(robotModel: RobotModel): number;
@@ -15952,7 +19975,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return Robot Parameter {@link RobotParameter}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSystem(): RobotParameter;
@@ -15963,7 +19986,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link RobotParameter}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setSystem(data: RobotParameter): Promise<boolean>;
@@ -15973,7 +19996,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return Controller Digital I/O Alias {@link ControllerDigitalIoAlias}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getControllerDigitalIoAlias(): Promise<ControllerDigitalIoAlias | null>;
@@ -15984,7 +20007,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link ControllerDigitalIoAlias}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setControllerDigitalIoAlias(data: ControllerDigitalIoAlias): Promise<boolean>;
@@ -15994,7 +20017,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return Flange Digital I/O Alias {@link FlangeDigitalIoAlias}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getFlangeDigitalIoAlias(): Promise<FlangeDigitalIoAlias | null>;
@@ -16005,7 +20028,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link FlangeDigitalIoAlias}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setFlangeDigitalIoAlias(data: FlangeDigitalIoAlias): Promise<boolean>;
@@ -16015,7 +20038,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return Controller Analog I/O Alias {@link ControllerAnalogIoAlias}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getControllerAnalogIoAlias(): Promise<ControllerAnalogIoAlias | null>;
@@ -16026,7 +20049,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link ControllerAnalogIoAlias}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setControllerAnalogIoAlias(data: ControllerAnalogIoAlias): Promise<boolean>;
@@ -16036,7 +20059,7 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return Return Flange Analog I/O Alias {@link FlangeAnalogIoAlias}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getFlangeAnalogIoAlias(): Promise<FlangeAnalogIoAlias | null>;
@@ -16047,7 +20070,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link FlangeAnalogIoAlias}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setFlangeAnalogIoAlias(data: FlangeAnalogIoAlias): Promise<boolean>;
@@ -16057,10 +20080,10 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return System Variable list {@link SystemVariable}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getSystemVariables():Promise<SystemVariable[]>;
+    getSystemVariables(): Promise<SystemVariable[]>;
 
     /**
      * Add system variable
@@ -16068,10 +20091,10 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link SystemVariable}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    addSystemVariable(data: SystemVariable):  Promise<boolean>;
+    addSystemVariable(data: SystemVariable): Promise<boolean>;
 
     /**
      * Set system variable
@@ -16079,10 +20102,10 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param data {@link SystemVariable}
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    setSystemVariable(data: SystemVariable):  Promise<boolean>;
+    setSystemVariable(data: SystemVariable): Promise<boolean>;
 
     /**
      * Delete system variable
@@ -16090,19 +20113,18 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param name name of system variable
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    delSystemVariable(name: string):  Promise<boolean>;
+    delSystemVariable(name: string): Promise<boolean>;
 
     /**
      * set option of move home
      *
-     * @param use use moveToUserHome(true), use moveToHWHome(false)
-     * @param pose if use userhome. go to this pose.
+     * @param data {@link HomingOption}
      * @return Promise<boolean>
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setHomingOption(data: HomingOption): Promise<boolean>;
@@ -16113,7 +20135,7 @@ export interface IRobotParameterManager extends ISystemManager {
      * @param use use moveToUserHome(true), use moveToHWHome(false)
      * @return Promise<boolean>
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setUseUserHome(use: boolean): Promise<boolean>;
@@ -16123,27 +20145,126 @@ export interface IRobotParameterManager extends ISystemManager {
      *
      * @return move home option.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getHomingOption(): Promise<HomingOption>;
+
+    /**
+     * Request to manage tool settings.
+     * Shows a review dialog to the user before applying changes.
+     *
+     * @param settings Tool settings to manage:
+     * - `add`: Add new tools (tcp, toolWeight, toolShape)
+     * - `set`: Update existing tools by deleting and re-adding them with new values
+     * - `del`: Delete existing tools by name
+     * @return Return <Promise> Fulfills with an object containing arrays of {@link ToolManageResult} for each tool type (tcp, toolWeight, toolShape) if the request has been operated successfully or if there are no changes. Returns {@link ToolManageResult} enum value (e.g., CANCELED_BY_USER, UNKNOWN_ERROR) if the operation fails or is cancelled.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    manageTools(settings: {
+        add?: { tcp?: ToolCenterPoint[], toolWeight?: ToolWeight[], toolShape?: ToolShape[] },
+        set?: { tcp?: ToolCenterPoint[], toolWeight?: ToolWeight[], toolShape?: ToolShape[] },
+        del?: { tcp?: string[], toolWeight?: string[], toolShape?: string[] }
+    }): Promise<{ tcp: { name: string, result: ToolManageResult }[], toolWeight: { name: string, result: ToolManageResult }[], toolShape: { name: string, result: ToolManageResult }[] } | ToolManageResult>;
+
+    /**
+     * set temporary tool center point
+     *
+     * @param data temporary tool center point data {@link TempTcp}
+     * @return Promise<boolean>
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setTempTcp(data: TempTcp): Promise<boolean>
+
+    /**
+     * reset temporary tool center point value to active tool center point value currently applied
+     *
+     * @return Promise<boolean>
+     *
+     * @apiVersion 5
+     * @system
+     */
+    resetTempTcp(): Promise<boolean>
+
+    /**
+     * get temporary tool center point
+     *
+     * @return currently temporary tool center point data {@link TempTcp}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    getTempTcp(): Promise<TempTcp | null>
+
+    /**
+     * set temporary tool weight
+     *
+     * @param data temporary tool weight data {@link TempToolWeight}
+     * @return Promise<boolean>
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setTempToolWeight(data: TempToolWeight): Promise<boolean>
+
+    /**
+     * reset temporary tool weight value to active tool weight value currently applied
+     *
+     * @return Promise<boolean>
+     *
+     * @apiVersion 5
+     * @system
+     */
+    resetTempToolWeight(): Promise<boolean>
+
+    /**
+     * get temporary tool weight
+     *
+     * @return currently temporary tool weight data {@link TempToolWeight}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    getTempToolWeight(): Promise<TempToolWeight | null>
 }
 
 /**
- * IPeripheralManager have APIs for peripheral equipment setting.
+ * select allowed zone for setWorkpiceWeight {@link WorkpieceWeightMode}
+ * @apiVersion 3
+ * @system
  *
- * @api-version 1
- * @user
+ * @experimental
+ * This function is experimental and may change in the future.
+ * Use with caution.
  */
-export interface IPeripheralManager extends ISystemManager {
-    // TODO
-}
+export const WorkpieceWeightMode = {
+    /**
+     * allow set workpiece weight mode on only collision sensitivity reduction zone
+     * @apiVersion 3
+     * @system
+     */
+    COLLISION_SENSITIVITY_REDUCTION_ZONE: 0,
+    /**
+     * allow set workpiece weight mode on all zone
+     * @apiVersion 3
+     * @system
+    */
+    ALL_ZONE: 1
+} as const;
+/**
+ * @ignore
+ */
+export type WorkpieceWeightMode = typeof WorkpieceWeightMode[keyof typeof WorkpieceWeightMode];
 
 /**
  * ICommunicationManager have device connection protocol setting api
  * For example, digital I/O, Modbus, tcp/ip, ethernet ip, serial, Focas etc...
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ICommunicationManager extends ISystemManager {
@@ -16151,7 +20272,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Aio have device connection using Analog I/O communication
      * For example, Control Board AIO and Flange Board DIO
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     aio: IAnalogIO
@@ -16160,7 +20281,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Dio have device connection using Digital I/O communication
      * For example, Control Board DIO and Flange Board DIO
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dio: IDigitalIO
@@ -16169,7 +20290,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Modbus have device connection using Modbus communication
      * For example, setting that Write Coil, Write Register, Write Multiple Coil etc...
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     modbus: IModbus
@@ -16178,7 +20299,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Tcp have device connection using TCP/IP communication
      * For example, setting that TCP/IP client and TCP/IP Server
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpIp: ITcpIp
@@ -16187,7 +20308,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Serial have device connection using Serial communication
      * For example, setting that Serial data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     serial: ISerial
@@ -16196,7 +20317,7 @@ export interface ICommunicationManager extends ISystemManager {
      * Focas have device connection using Focas communication
      * For example, setting that Focas data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     focas: IFocas
@@ -16205,7 +20326,7 @@ export interface ICommunicationManager extends ISystemManager {
      * EthernetIp have device connection using EthernetIp communication
      * For example, setting that EthernetIp data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated
      */
@@ -16215,7 +20336,7 @@ export interface ICommunicationManager extends ISystemManager {
      * industrialEthernet have device connection using industrialEthernet communication
      * For example, setting that EthernetIp data
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     industrialEthernet: IIndustrialEthernet
@@ -16224,7 +20345,7 @@ export interface ICommunicationManager extends ISystemManager {
 /**
  * ITcp have api and monitoring data variable. These elements are related to TCP/IP communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ITcpIp {
@@ -16232,7 +20353,7 @@ export interface ITcpIp {
      * {@link Monitorable}
      * Server socket message received
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpServerMessageReceived: Monitorable<TcpCommunicationMonitoringData>;
@@ -16241,7 +20362,7 @@ export interface ITcpIp {
      * {@link Monitorable}
      * A new client is connected to the server socket.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpServerNotifyNewConnect: Monitorable<TcpCommunicationMonitoringData>;
@@ -16249,7 +20370,7 @@ export interface ITcpIp {
      * {@link Monitorable}
      * The connected client is disconnected.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpServerNotifyDisconnect: Monitorable<TcpCommunicationMonitoringData>;
@@ -16258,7 +20379,7 @@ export interface ITcpIp {
      * {@link Monitorable}
      * Client socket message received
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpClientMessageReceived: Monitorable<TcpCommunicationMonitoringData>;
@@ -16267,7 +20388,7 @@ export interface ITcpIp {
      * Client socket is disconnected.
      * The unique ID of the server to which the client is disconnected.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpClientNotifyDisconnect: Monitorable<TcpCommunicationMonitoringData>;
@@ -16276,7 +20397,7 @@ export interface ITcpIp {
      * Client socket is recoonected.
      * Unique id of the server to which the client is connected.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcpClientNotifyReconnect: Monitorable<TcpCommunicationMonitoringData>;
@@ -16286,16 +20407,16 @@ export interface ITcpIp {
     /**
      * Open TCP Server or Connect to TCP Server(Client)
      * @param  uniqueId Unique id.
-     * @param  enType TCP communication type
+     * @param  mode TCP communication type {@link TcpCommunicationMode}
      * @param  ipAddress Ip address for client mode
      * @param  portIndex Port number
      *
      * @return errorType: ErrorType, result: Unique ID of created comm.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    open(uniqueId: number, mode: TcpCommunicationMode, ipAddress:string, portIndex: number) : Promise<TcpCommunicationResult>;
+    open(uniqueId: number, mode: TcpCommunicationMode, ipAddress: string, portIndex: number): Promise<TcpCommunicationResult>;
 
     /**
      * Close TCP comm
@@ -16303,10 +20424,10 @@ export interface ITcpIp {
      *
      * @return errorType: ErrorType, result: Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    close(uniqueId: number) : Promise<TcpCommunicationResult>;
+    close(uniqueId: number): Promise<TcpCommunicationResult>;
 
     /**
      * Query server information
@@ -16314,10 +20435,10 @@ export interface ITcpIp {
      *
      * @return errorType: ErrorType, result: {@link TcpCommunicationServerInfo}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    queryServerInfo(uniqueId: number) : Promise<TcpCommunicationServerInfo>;
+    queryServerInfo(uniqueId: number): Promise<TcpCommunicationServerInfo>;
 
     /**
      * Query server information
@@ -16326,10 +20447,10 @@ export interface ITcpIp {
      *
      * @return errorType: ErrorType, result: {@link TcpCommunicationClientInfo}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    queryClientInfo(uniqueId: number, clientId: number) : Promise<TcpCommunicationClientInfo>;
+    queryClientInfo(uniqueId: number, clientId: number): Promise<TcpCommunicationClientInfo>;
 
     /**
      * Write data using client socket
@@ -16338,29 +20459,29 @@ export interface ITcpIp {
      *
      * @return errorType: ErrorType, result: Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    sendToServer(uniqueId: number, data:Uint8Array|string): Promise<boolean>;
+    sendToServer(uniqueId: number, data: Uint8Array | string): Promise<boolean>;
 
     /**
      * Write data using server socket
      * @param uniqueID Unique id.
-     * @param clientID client id.
+     * @param clientId client id.
      * @param data The data to be sent
      *
      * @return errorType: ErrorType, result: Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    sendToClient(uniqueID: number, clientId: number, data:Uint8Array|string): Promise<boolean>;
+    sendToClient(uniqueID: number, clientId: number, data: Uint8Array | string): Promise<boolean>;
 }
 
 /**
  * ISerial have api and monitoring data variable. These elements are related to Serial communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface ISerial {
@@ -16368,24 +20489,27 @@ export interface ISerial {
      * {@link Monitorable}
      * Serial data Updated
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    readonly serialDataUpdated: Monitorable<{uniqueId:number, data:Uint8Array}>;
+    readonly serialDataUpdated: Monitorable<{ uniqueId: number, data: Uint8Array }>;
 
     /**
      * {@link Monitorable}
      * Serial Connection Status Updated
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    readonly serialConnectionStatusUpdated: Monitorable<{serialPort:string, status:number}>;
+    readonly serialConnectionStatusUpdated: Monitorable<{ serialPort: string, status: number }>;
 
     /**
      * Flange's Serial X1 Type
      *
-     * @api-version 2
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly flangeSerialX1Type: Monitorable<FlangeSerialCommunicationConfig>;
@@ -16393,7 +20517,10 @@ export interface ISerial {
     /**
      * Flange's Serial X2 Type
      *
-     * @api-version 2
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly flangeSerialX2Type: Monitorable<FlangeSerialCommunicationConfig>;
@@ -16411,11 +20538,11 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Use {@link flangeSerialOpenOn} instead.
      */
-    flangeSerialOpen(baudrate: number, byteSize: ByteSize, parityBit: ParityCheck, stopBit: StopBit) : Promise<boolean>;
+    flangeSerialOpen(baudrate: number, byteSize: ByteSize, parityBit: ParityCheck, stopBit: StopBit): Promise<boolean>;
 
     /**
      * Flange Version 2
@@ -16430,10 +20557,10 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    flangeSerialOpenOn(portIndex: GpioFlangePortIndex, baudrate: number, byteSize: FlangeByteSize, parityBit: ParityCheck, stopBit: StopBit) : Promise<boolean>;
+    flangeSerialOpenOn(portIndex: GpioFlangePortIndex, baudrate: number, byteSize: FlangeByteSize, parityBit: ParityCheck, stopBit: StopBit): Promise<boolean>;
 
     /**
      * Flange Version 1
@@ -16441,11 +20568,11 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Use {@link flangeSerialCloseOn} instead.
      */
-    flangeSerialClose() : Promise<boolean>;
+    flangeSerialClose(): Promise<boolean>;
 
     /**
      * Flange Version 2
@@ -16455,10 +20582,10 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    flangeSerialCloseOn(portIndex: GpioFlangePortIndex) : Promise<boolean>;
+    flangeSerialCloseOn(portIndex: GpioFlangePortIndex): Promise<boolean>;
 
     /**
      * Flange Version 2
@@ -16470,24 +20597,24 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    flangeSerialWriteOn(portIndex: GpioFlangePortIndex, data: string) : Promise<boolean>;
+    flangeSerialWriteOn(portIndex: GpioFlangePortIndex, data: Uint8Array | string): Promise<boolean>;
 
     /**
      * Flange Version 2
      * Receive data via flange serial communication port. Waits for a response for the timeout time.
      *
      * @param  portIndex Flange Analog Port {@link GpioFlangePortIndex}
-     * @param  timeout Time out time(millisecond). If -1, wait indefinitely. `default` -1
+     * @param  timeout Timeout duration(milliseconds). Must be greater than 0.
      *
-     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     * @return Promise<Uint8Array> The flange serial read data.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    flangeSerialReadOn(portIndex: GpioFlangePortIndex, timeout: number) : Promise<string>;
+    flangeSerialReadOn(portIndex: GpioFlangePortIndex, timeout: number): Promise<Uint8Array>;
 
     /**
      * Open the Serial communication port.
@@ -16499,12 +20626,12 @@ export interface ISerial {
      * @param stopBit Stop bit
      * @param timeout timeout
      *
-     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     * @return Return <Promise> Fulfills with {@link SerialCommunicationResult}. On success, returns the result data from the server. On failure, returns { uniqueId: 0, result: 0 }.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    open(uniqueId: number, serialPort: string, baudrate: number, byteSize: ByteSize, parityBit: ParityCheck, stopBit: StopBit, timeout:number) : Promise<SerialCommunicationResult>;
+    open(uniqueId: number, serialPort: string, baudrate: number, byteSize: ByteSize, parityBit: ParityCheck, stopBit: StopBit, timeout: number): Promise<SerialCommunicationResult>;
 
     /**
      * Close the Serial communication port.
@@ -16512,31 +20639,36 @@ export interface ISerial {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    close(uniqueId: number) : Promise<SerialCommunicationResult>;
+    close(uniqueId: number): Promise<SerialCommunicationResult>;
 
     /**
-     * Query serial Comm information
-     * @param  uniqueId Unique id.
+     * Retrieve the serial communication configuration for a given device.
      *
-     * @return errorType: ErrorType, result: {@link SerialCommunicationConfig}
+     * @param uniqueId The unique identifier of the serial device.
      *
-     * @api-version 1
+     * @returns A promise that resolves to a {@link SerialCommunicationConfig}
+     *          describing the communication parameters for the device.
+     *
+     * @apiVersion 1
      * @user
      */
-    queryCommInfo(uniqueId: number) : Promise<SerialCommunicationConfig>;
+    queryCommInfo(uniqueId: number): Promise<SerialCommunicationConfig>;
 
     /**
-     * Query all serial Comm information
+     * Retrieve all serial communication configurations.
      *
-     * @return errorType: ErrorType, result: {@link SerialCommunicationConfig}
+     * @returns A promise that resolves to an object containing:
+     *          - result: Operation result code
+     *          - count: Number of configurations
+     *          - serialConfig: {@link SerialCommunicationConfig} data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    queryAllCommInfo(): Promise<{result:number, count:number, serialConfig:SerialCommunicationConfig}>;
+    queryAllCommInfo(): Promise<{ result: number, count: number, serialConfig: SerialCommunicationConfig[] }>;
 
     /**
      * Send data
@@ -16544,10 +20676,10 @@ export interface ISerial {
      * @param serialData data.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    write(uniqueId: number, serialData: Uint8Array|string) : Promise<SerialCommunicationResult>;
+    write(uniqueId: number, serialData: Uint8Array | string): Promise<SerialCommunicationResult>;
 }
 
 /**
@@ -16556,14 +20688,14 @@ export interface ISerial {
  *  **Remarks**
  * - The connection request does not use the Control handle value (NULL processing)
  * - In case of Timeout Value, 10 is recommended in normal 100Mb/s environment. (Relevant Grounds: FOCAS Manual)
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasConnect = {
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
@@ -16571,7 +20703,7 @@ export type FocasConnect = {
      * IP Address
      * 16 byte of fixed string
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     ipAddress: string;
@@ -16579,7 +20711,7 @@ export type FocasConnect = {
      * Port
      * Port Number - Default port is 8193
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     portIndex: number;
@@ -16587,7 +20719,7 @@ export type FocasConnect = {
      * Handle number
      * Control handle value-handle of FOCAS Library
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
@@ -16595,7 +20727,7 @@ export type FocasConnect = {
      * TimeOut
      * Timeout Value-infinite waiting in case of 0. [unit:sec]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     timeout: number;
@@ -16606,21 +20738,21 @@ export type FocasConnect = {
  *
  *  **Remarks**
  * - Error code is not used when releasing the connection (NULL processing)
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasDisconnect = {
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
@@ -16629,49 +20761,49 @@ export type FocasDisconnect = {
 /**
  * focas pmc data
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasPmcData = {
     /**
      * PMC data (bool type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataBool: boolean;
     /**
      * PMC data (char type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataChar: FiveNumArray;
     /**
      * PMC data (shout type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataShort: FiveNumArray;
     /**
      * PMC data (long type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataLong: FiveNumArray;
     /**
      * PMC data (float type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataFloat: FiveNumArray;
     /**
      * PMC data (double type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pmcDataDouble: FiveNumArray;
@@ -16697,21 +20829,21 @@ export type FocasPmcData = {
  *      - E: Extra relay
  *      - Z: System relay
  * - Error code is not used when releasing the connection (NULL processing)
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasPmc = {
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
     /**
      * Handle number of FOCAS Library
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
@@ -16719,7 +20851,7 @@ export type FocasPmc = {
      * data Type
      * 0:char, 1:short, 2:int, 4:float, 5:double, 6:bit
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dataType: number;
@@ -16727,14 +20859,14 @@ export type FocasPmc = {
      * Address Type
      * one string(Case insensitive), exam : "g", "d"...
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addressType: string;
     /**
      * data starting address- Range: 0 ~ 9999
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     startAddressNumber: number;
@@ -16742,21 +20874,21 @@ export type FocasPmc = {
      * Count
      * Number of data to be read- Maximum: 5
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     count: number; // read&write datacnt
     /**
      * Bit Offset
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     bitOffset: number;
     /**
      * PMC data
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: FocasPmcData;
@@ -16765,35 +20897,35 @@ export type FocasPmc = {
 /**
  * focas cnc Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasCncParameter = {
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
     /**
      * Parameter Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     paramNumber: number;
     /**
      * Axis Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     axisNumber: number;
     /**
      * data Length
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dataLength: number;
@@ -16802,42 +20934,42 @@ export type FocasCncParameter = {
 /**
  * focas cnc Response Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type ResponseFocasCncParameter = {
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
     /**
      * data Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dataNumber: number;
     /**
      * data Type
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     dataType: number;
     /**
      * data (number array type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: number[];
@@ -16846,35 +20978,35 @@ export type ResponseFocasCncParameter = {
 /**
  * focas program number Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasProgramNumber = {
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
     /**
      * Running Program Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     runningProgramNumber: number;
     /**
      * Main Program Number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     mainProgramNumber: number;
@@ -16883,28 +21015,28 @@ export type FocasProgramNumber = {
 /**
  * focas error string information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasErrorString = {
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
     /**
      * Error Code
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorCode: number;
     /**
      * Error Message (256 byte fixed string)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     errorMessage: string;
@@ -16913,14 +21045,14 @@ export type FocasErrorString = {
 /**
  * focas connection state information
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type FocasIsAlive = {
     /**
      * Handle number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     handle: number;
@@ -16928,7 +21060,7 @@ export type FocasIsAlive = {
      * response number
      * 0: disconnect, 1: connect
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     response: number;
@@ -16937,21 +21069,21 @@ export type FocasIsAlive = {
 /**
  * result of focas query information
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type FocasQueryInfo = {
     /**
      * The number of data in the list.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     connectionCount: number;
     /**
      * list of focas informations
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     connectionInfo: FocasConnection[];
@@ -16960,28 +21092,28 @@ export type FocasQueryInfo = {
 /**
  * focas information
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type FocasConnection = {
     /**
      * ip adress
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ipAddress: string;
     /**
      * port number
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     port: number;
     /**
      * Handle number
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     handle: number;
@@ -16990,7 +21122,7 @@ export type FocasConnection = {
 /**
  * IFocas have api and monitoring data variable. These elements are related to Focas communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IFocas {
@@ -17000,7 +21132,7 @@ export interface IFocas {
      * @param params {@link FocasConnect}
      * @return Return <Promise> Fulfills with the {@link FocasConnect}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     connect(params: FocasConnect): Promise<FocasConnect>;
@@ -17011,7 +21143,7 @@ export interface IFocas {
      * @param params {@link FocasDisconnect}
      * @return Return <Promise> Fulfills with the {@link FocasDisconnect}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     disconnect(params: FocasDisconnect): Promise<FocasDisconnect>;
@@ -17022,7 +21154,7 @@ export interface IFocas {
      * @param params {@link FocasPmc}
      * @return Return <Promise> Fulfills with the {@link FocasPmc}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readPmcData(params: FocasPmc): Promise<FocasPmc>;
@@ -17033,7 +21165,7 @@ export interface IFocas {
      * @param params {@link FocasCncParameter}
      * @return Return <Promise> Fulfills with the {@link ResponseFocasCncParameter}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readCncParameter(params: FocasCncParameter): Promise<ResponseFocasCncParameter>;
@@ -17044,7 +21176,7 @@ export interface IFocas {
      * @param handle Communication specific control constant value required for use of FOCAS
      * @return Return <Promise> Fulfills with the {@link FocasProgramNumber}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getProgramNumber(handle: number): Promise<FocasProgramNumber>;
@@ -17055,7 +21187,7 @@ export interface IFocas {
      * @param params {@link FocasErrorString}
      * @return Return <Promise> Fulfills with the {@link FocasErrorString}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getErrorString(params: FocasErrorString): Promise<FocasErrorString>;
@@ -17066,7 +21198,7 @@ export interface IFocas {
      * @param handle Communication specific control constant value required for use of FOCAS
      * @return Return <Promise> Fulfills with the {@link FocasIsAlive}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     isAlive(handle: number): Promise<FocasIsAlive>;
@@ -17076,16 +21208,55 @@ export interface IFocas {
      *
      * @return Return <Promise> Fulfills with the {@link FocasQueryInfo}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     queryInfo(): Promise<FocasQueryInfo>;
 }
 
+
+
+/**
+ * EtherNetIP Mode
+ *
+ * @enum
+ * @apiVersion 4
+ * @user
+ */
+export const EtherNetIPMode = {
+    /**
+     * Monitoring&GPR (500bytes)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MONITORING_GPR: 0,
+    /**
+     * GPR (32bytes)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    GPR: 1,
+    /**
+     * GPR Expand (500bytes)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    GPR_EXPAND: 2
+} as const;
+/**
+ * @ignore
+ */
+export type EtherNetIPMode = typeof EtherNetIPMode[keyof typeof EtherNetIPMode];
+
+
+
 /**
  * IEthernetIP have api and monitoring data variable. These elements are related to Ethernet IP communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  * @deprecated
  */
@@ -17094,7 +21265,7 @@ export interface IEthernetIP {
      * {@link Monitorable}
      * {@link EthernetIpMonitoring}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated
      */
@@ -17105,7 +21276,7 @@ export interface IEthernetIP {
      * @param start monitoring 0: stop 1: start
      * @return Promise<boolean> returns true if successful, false if unsuccessful.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      * @deprecated
      */
@@ -17119,11 +21290,11 @@ export interface IEthernetIP {
      * @param portType 0:in, 1:out
      * @return Return <Promise> Fulfills with the {@link EthernetIpData}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated
      */
-    getInputRegisterBit(gprType: EthernetIpGprDataType, gprAddress: number, portType: number) : Promise<EthernetIpData>;
+    getInputRegisterBit(gprType: EthernetIpGprDataType, gprAddress: number, portType: number): Promise<EthernetIpData>;
 
     /**
      * Set an industrial ethernet protocol general purpose register value.
@@ -17134,17 +21305,170 @@ export interface IEthernetIP {
      * @param data Variable output data- 128 byte string
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated
      */
-    setOutputRegisterBit(gprType: EthernetIpGprDataType, gprAddress: number, data: string) : Promise<boolean>;
+    setOutputRegisterBit(gprType: EthernetIpGprDataType, gprAddress: number, data: string): Promise<boolean>;
 }
+
+/**
+ * etherNetIP information
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type EthernetIPInfo = {
+    /**
+     * etherNetIP Mode
+     *
+     * @apiVersion 4
+     * @user
+     */
+    mode: EtherNetIPMode;
+    /**
+     * etherNetIp IpAddress
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ipAddress: string;
+};
+
+/**
+ * profinet slot config
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type ProfinetSlot = {
+    /**
+     * Robot I/O, State Data (36 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotIOandState: boolean;
+    /**
+     * Robot Error Code (36 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotErrorCode: boolean;
+    /**
+     * Robot Joint (144 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotJoint: boolean;
+    /**
+     * Robot Task (96 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotTask: boolean;
+    /**
+     * Robot GPR Bit Register (8 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotGPRBitRegister: boolean;
+    /**
+     * Robot GPR Int Register (96 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotGPRIntRegister: boolean;
+    /**
+     * Robot GPR Float Register (96 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    robotGPRFloatRegister: boolean;
+    /**
+     * External I/O Data (12 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    externalIO: boolean;
+    /**
+     * External GPR Bit Register (8 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    externalGPRBitRegister: boolean;
+    /**
+     * External GPR Int Register (96 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    externalGPRIntRegister: boolean;
+    /**
+     * External GPR Float Register (96 byte)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    externalGPRFloatRegister: boolean;
+}
+
+/**
+ * profinet information
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type ProfinetInfo = {
+    /**
+     * profinet IpAddress
+     *
+     * @apiVersion 4
+     * @user
+     */
+    ipAddress: string;
+    /**
+     * profinet SubnetMask
+     *
+     * @apiVersion 4
+     * @user
+     */
+    subnetMask: string;
+    /**
+     * profinet Gateway
+     *
+     * @apiVersion 4
+     * @user
+     */
+    gateway: string;
+    /**
+     * profinet DeviceName
+     *
+     * @apiVersion 4
+     * @user
+     */
+    deviceName: string;
+    /**
+     * profinet slots {@link ProfinetSlot}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    slots: ProfinetSlot;
+};
 
 /**
  * IIndustrialEthernet have api and monitoring data variable. These elements are related to Industrial Ethernet communication function.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IIndustrialEthernet {
@@ -17152,17 +21476,35 @@ export interface IIndustrialEthernet {
      * {@link Monitorable}
      * {@link IEMonitoring}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly ieSlave: Monitorable<IEMonitoring>;
+
+    /**
+     * {@link Monitorable}
+     * {@link EthernetIPInfo}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly ethernetIPInfo: Monitorable<EthernetIPInfo>;
+
+    /**
+     * {@link Monitorable}
+     * {@link ProfinetInfo}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly profinetInfo: Monitorable<ProfinetInfo>;
 
     /**
      * Setting whether to monitor industrial Ethernet status
      * @param start monitoring 0: stop 1: start
      * @return Promise<boolean> returns true if successful, false if unsuccessful.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setMonitoring(start: boolean): Promise<boolean>;
@@ -17175,10 +21517,10 @@ export interface IIndustrialEthernet {
      * @param portType 0:in, 1:out
      * @return Return <Promise> Fulfills with the {@link EthernetIpData}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    getInputRegister(gprType: IEGprDataType, gprAddress: number, portType: number) : Promise<IEData>;
+    getInputRegister(gprType: IEGprDataType, gprAddress: number, portType: number): Promise<IEData>;
 
     /**
      * Set an industrial ethernet protocol general purpose register value.
@@ -17189,32 +21531,120 @@ export interface IIndustrialEthernet {
      * @param data Variable output data- 128 byte string
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    setOutputRegister(gprType: IEGprDataType, gprAddress: number, data: string) : Promise<boolean>;
+    setOutputRegister(gprType: IEGprDataType, gprAddress: number, data: string): Promise<boolean>;
+
+    /**
+     * Set EthernetIP configuration.
+     * This setting takes effect only when the controller reboots.
+     *
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setEthernetIPConfig(config: EthernetIPInfo): Promise<boolean>;
+
+    /**
+     * Set Profinet configuration.
+     * This setting takes effect only when the controller reboots.
+     *
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setProfinetConfig(config: ProfinetInfo): Promise<boolean>;
 }
+
+/**
+ * modbus signal status
+ *
+ * @enum
+ * @apiVersion 5
+ * @user
+ */
+export const ModbusSignalStatus = {
+    /**
+     * normal
+     *
+     * @apiVersion 5
+     * @user
+     */
+    NORMAL: 1,
+    /**
+     * common error
+     *
+     * @apiVersion 5
+     * @user
+     */
+    COMMON_ERROR: 0
+} as const;
+/**
+ * @ignore
+ */
+export type ModbusSignalStatus = typeof ModbusSignalStatus[keyof typeof ModbusSignalStatus];
+
+/**
+ * modbus monitoring data
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type ModbusMonitorData = {
+    /**
+     * modbus signal name
+     *
+     * @apiVersion 1
+     * @user
+     */
+    symbol: string;
+    /**
+     * modbus signal value
+     *
+     * @apiVersion 1
+     * @user
+     */
+    value: number;
+    /**
+     * modbus signal address
+     *
+     * @apiVersion 5
+     * @user
+     */
+    address: number;
+    /**
+     * {@link ModbusSignalStatus}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    status: ModbusSignalStatus;
+};
 
 /**
  * IModbus have api and monitoring data variable. These elements are related to Modbus ommunication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModbus {
     /**
-     * {@link Monitorable} Modbus data
+     * {@link Monitorable}
+     * {@link ModbusMonitorData} 
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    readonly modbusData: Monitorable<{ symbol: string, value: number }[]>;
+    readonly modbusData: Monitorable<ModbusMonitorData[]>;
 
     /**
      * ModbusTCP have device connection using ModbusTCP communication
      * For example, setting that Write Coil, Write Register, Write Multiple Coil etc...
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     tcp: IModbusTCP
@@ -17223,7 +21653,7 @@ export interface IModbus {
      * ModbusRTU have device connection using ModbusRTU communication
      * For example, setting that Write Coil, Write Register, Write Multiple Coil etc...
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     rtu: IModbusRTU
@@ -17232,7 +21662,7 @@ export interface IModbus {
 /**
  * IModbus have api and monitoring data variable. These elements are related to Modbus communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModbusGeneral {
@@ -17243,7 +21673,7 @@ export interface IModbusGeneral {
      * @param value Modbus digital I/O: 0 or 1, <br>Modbus analog I/O: data
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setModbusOutput(symbol: string, value: number): Promise<boolean>
@@ -17257,7 +21687,7 @@ export interface IModbusGeneral {
      * @param registerValue Array of I/O output values
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setModbusMultiOutput(symbol: string, registerCount: number, registerValue: number[]): Promise<boolean>
@@ -17269,7 +21699,7 @@ export interface IModbusGeneral {
      * @param registerList array of setting data pair(Name, Value)
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setModbusOutputs(count: number, registerList: ModbusInfo[]): Promise<boolean>
@@ -17283,7 +21713,7 @@ export interface IModbusGeneral {
      * **Remarks**
      * - I/O name item is the signal name of user-defined 31 byte Modbus I/O. In order to define Modbus I/O signal, minimum three information is needed including IP address of Modbus equipment, Register type, and register number etc., but because for programming and monitoring, it is impossible to use and identify the signal by using all of these, user-defined name is made and used.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getModbusInput(symbol: string): Promise<number>
@@ -17293,7 +21723,7 @@ export interface IModbusGeneral {
      *
      * @return Return <Promise> Fulfills with {@link ModbusDataList}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     queryModbusDataList(): Promise<ModbusDataList>
@@ -17305,7 +21735,7 @@ export interface IModbusGeneral {
      * @param symbol Name of registered modbus signal
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delModbusSignal(symbol: string): Promise<boolean>
@@ -17320,7 +21750,7 @@ export interface IModbusGeneral {
      * **Remarks**
      * - Multiple I/O which are set as identifiers are deleted at once.
      * - FC15: multiple coils/ FC16: multiple holding registers
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     delModbusMultiSignal(symbol: string): Promise<boolean>
@@ -17329,7 +21759,7 @@ export interface IModbusGeneral {
 /**
  * IModbusRTU have api and monitoring data variable. These elements are related to Modbus RTU communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModbusRTU extends IModbusGeneral {
@@ -17337,7 +21767,7 @@ export interface IModbusRTU extends IModbusGeneral {
      * Adds and defines Modbus RTU Signal
      *
      * @summary 모드버스 RTU I/O 정의(추가)
-     * @param  symbol I/O id name of 26 byte
+     * @param  symbol I/O id name of 31 byte
      * @param  serialPort Serialport of 16 byte
      * @param  slaveId Slave ID
      * @param  baudrate Communication speed (Baudrate)
@@ -17349,17 +21779,37 @@ export interface IModbusRTU extends IModbusGeneral {
      * @param  registerValue I/O output
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addModbusSignal(symbol: string, serialPort: string, slaveId: number, baudrate: number, byteSize: number, parityBit: string, stopBit: number, registerType: ModbusRegisterType, registerIndex: number, registerValue: number): Promise<boolean>
+
+    /**
+     * Adds and defines Modbus RTU Signal without registerValue
+     *
+     * @summary 모드버스 RTU I/O 정의(추가)
+     * @param  symbol I/O id name of 31 byte
+     * @param  serialPort Serialport of 16 byte
+     * @param  slaveId Slave ID
+     * @param  baudrate Communication speed (Baudrate)
+     * @param  byteSize Size of byte
+     * @param  parityBit Parity bit
+     * @param  stopBit Stop bit
+     * @param  registerType I/O property information (0~3)
+     * @param  registerIndex I/O Identification number (0~ 65535)
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    addModbusSignal(symbol: string, serialPort: string, slaveId: number, baudrate: number, byteSize: number, parityBit: string, stopBit: number, registerType: ModbusRegisterType, registerIndex: number): Promise<boolean>
 
     /**
      * Adds Modbus RTU Mutli Signal.
      * Distinguishes and monitors the Input/Output signal of targeted equipment in case Modbus(FC15/16) communication should be used.
      *
      * @summary ModbusRTU (FC15/16)통신을 사용하여야 하는 경우, 대상 장비의 I/O 신호를 식별 및 모니터링
-     * @param symbol I/O id name of 26 byte
+     * @param symbol I/O id name of 25 byte
      * @param serialPort Serialport of 16 byte
      * @param slaveId Slave ID
      * @param baudrate Communication speed (Baudrate)
@@ -17371,7 +21821,7 @@ export interface IModbusRTU extends IModbusGeneral {
      * @param registerCount I/O output
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addModbusMultiSignal(symbol: string, serialPort: string, slaveId: number, baudrate: number, byteSize: number, parityBit: string, stopBit: number, registerType: ModbusRegisterType, registerIndex: number, registerCount: number): Promise<boolean>
@@ -17382,7 +21832,7 @@ export interface IModbusRTU extends IModbusGeneral {
      * @summary Serial로 연결된 Device 장치 검색
      * @return Return {@link SerialPortList}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSerialPortList(): Promise<SerialPortList>;
@@ -17391,7 +21841,7 @@ export interface IModbusRTU extends IModbusGeneral {
 /**
  * IModbusTCP have api and monitoring data variable. These elements are related to Modbus TCP communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IModbusTCP extends IModbusGeneral {
@@ -17399,7 +21849,7 @@ export interface IModbusTCP extends IModbusGeneral {
      * add modbus signal function.
      * Enrolls the Input/Output signal of Modbus in advance. The Modbus Input/Output signal information must be reset after rebooting because it is saved in memory.  However, in the case the information is registered at the T/P application, it can be reused because it is added in the reset process.
      *
-     * @param symbol signal name
+     * @param symbol signal name of 31 byte
      * @param ipAddress master`s ip address
      * @param portIndex master`s port number
      * @param registerType registry type
@@ -17408,15 +21858,32 @@ export interface IModbusTCP extends IModbusGeneral {
      * @param slaveId slave Id
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addModbusSignal(symbol: string, ipAddress: string, portIndex: number, registerType: ModbusRegisterType, registerIndex: number, registerValue: number, slaveId: number): Promise<boolean>
 
     /**
+     * add modbus signal function without registerValue.
+     * Enrolls the Input/Output signal of Modbus in advance. The Modbus Input/Output signal information must be reset after rebooting because it is saved in memory.  However, in the case the information is registered at the T/P application, it can be reused because it is added in the reset process.
+     *
+     * @param symbol signal name of 31 byte
+     * @param ipAddress master`s ip address
+     * @param portIndex master`s port number
+     * @param registerType registry type
+     * @param registerIndex registry index
+     * @param slaveId slave Id
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    addModbusSignal(symbol: string, ipAddress: string, portIndex: number, registerType: ModbusRegisterType, registerIndex: number, slaveId: number): Promise<boolean>
+
+    /**
      * Add Modbus Multi Signal
      *
-     * @param symbol I/O Name-26 byte of I/O identification name
+     * @param symbol I/O Name-25 byte of I/O identification name
      * @param ipAddress Equipment address-IP address of target equipment
      * @param portIndex Port number-Port number of target equipment
      * @param slaveId Slave ID-Slave ID (0~255)
@@ -17438,7 +21905,7 @@ export interface IModbusTCP extends IModbusGeneral {
      * - Coils: Digital Output
      * - Input Registers: 2 bytes Input
      * - Holding Registers: 2 bytes Input/ Output
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addModbusMultiSignal(symbol: string, ipAddress: string, portIndex: number, slaveId: number, registerType: ModbusRegisterType, registerIndex: number, registerCount: number): Promise<boolean>
@@ -17447,14 +21914,14 @@ export interface IModbusTCP extends IModbusGeneral {
 /**
  * IDio have api and monitoring data variable. These elements are related to Modbus Digital I/O communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDigitalIO {
     /**
      * Digital Input data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly input: Monitorable<TwentyNumArray>;
@@ -17462,7 +21929,7 @@ export interface IDigitalIO {
     /**
      * switch input data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly switchInput: Monitorable<ThreeNumArray>;
@@ -17470,7 +21937,7 @@ export interface IDigitalIO {
     /**
      * Safety Input data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly safetyInput: Monitorable<ThreeNumArray>;
@@ -17478,7 +21945,10 @@ export interface IDigitalIO {
     /**
      * Flange's Input data
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeInput: Monitorable<SixNumArray>;
@@ -17486,7 +21956,7 @@ export interface IDigitalIO {
     /**
      * Digital Output data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly output: Monitorable<SixteenNumArray>;
@@ -17494,7 +21964,10 @@ export interface IDigitalIO {
     /**
      * Flange's Output data
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeOutput: Monitorable<SixNumArray>;
@@ -17502,7 +21975,10 @@ export interface IDigitalIO {
     /**
      * Flange's Output Voltage level
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeOutputVoltage: Monitorable<GpioDigitalVoltage>;
@@ -17510,7 +21986,10 @@ export interface IDigitalIO {
     /**
      * Flange's Output X1 BJT Type
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeOutputX1Type: Monitorable<GpioDigitalType>;
@@ -17518,7 +21997,10 @@ export interface IDigitalIO {
     /**
      * Flange's Output X2 BJT Type
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeOutputX2Type: Monitorable<GpioDigitalType>;
@@ -17526,7 +22008,10 @@ export interface IDigitalIO {
     /**
      * Flange's Safety data(servo off)
      *
-     * @api-version 2
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly flangeServoSafetyMode: Monitorable<FlangeInterlockServoOff>;
@@ -17534,7 +22019,10 @@ export interface IDigitalIO {
     /**
      * Flange's Safety data(Interrupt)
      *
-     * @api-version 2
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 2
      * @user
      */
     readonly flangeInterruptSafetyMode: Monitorable<FlangeInterlockInterrupted>;
@@ -17545,20 +22033,20 @@ export interface IDigitalIO {
      * @param type
      * @return SixNumArray
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getDigitalInput(type: GpioTypeIndex): TwentyNumArray | SixNumArray
 
     /**
-     * set digital input signal value.
+     * set digital input signal value. (You can use this api in virtual mode only)
      *
      * @param type
      * @param gpioIndex
-     * @param on
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @param signalOn
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setDigitalInput(type: GpioTypeIndex, gpioIndex: GpioControlBoxDigitalIndex | GpioFlangeDigitalIndex, signalOn: boolean): Promise<boolean>;
@@ -17569,7 +22057,7 @@ export interface IDigitalIO {
      * @param type
      * @return SixNumArray
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getDigitalOutput(type: GpioTypeIndex): SixteenNumArray | SixNumArray
@@ -17579,10 +22067,10 @@ export interface IDigitalIO {
      *
      * @param type
      * @param gpioIndex
-     * @param on
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @param signalOn
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setDigitalOutput(type: GpioTypeIndex, gpioIndex: GpioControlBoxDigitalIndex | GpioFlangeDigitalIndex, signalOn: boolean): Promise<boolean>
@@ -17592,9 +22080,9 @@ export interface IDigitalIO {
      *
      * @param type
      * @param voltage voltage level 0: 0v, 1: 12v, 2: 24v
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Use {@link setFlangeOutputVoltage} instead. this function is not working.
      */
@@ -17604,9 +22092,9 @@ export interface IDigitalIO {
      * set digital flange output voltage
      *
      * @param voltage voltage level 0: 0v, 1: 12v, 2: 24v
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setFlangeOutputVoltage(voltage: GpioDigitalVoltage): Promise<boolean>;
@@ -17617,9 +22105,9 @@ export interface IDigitalIO {
      * @param type
      * @param portIndex 1: X1, 2: X2
      * @param digitalType 0: PNP, 1: NPN
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      * @deprecated Use {@link setFlangeDigitalOutputType}. this function is not working.
      */
@@ -17630,9 +22118,9 @@ export interface IDigitalIO {
      *
      * @param portIndex {@link GpioFlangePortIndex}
      * @param digitalType {@link GpioDigitalType}
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setFlangeDigitalOutputType(portIndex: GpioFlangePortIndex, digitalType: GpioDigitalType): Promise<boolean>;
@@ -17643,9 +22131,9 @@ export interface IDigitalIO {
      * @param type {@link GpioTypeIndex}
      * @param count ioInfo count
      * @param ioInfo digital output setting value.
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setDigitalOutputs(type: GpioTypeIndex, count: number, ioInfo: GpioPort[]): Promise<boolean>;
@@ -17655,9 +22143,9 @@ export interface IDigitalIO {
      *
      * @param servo {@link FlangeInterlockServoOff}
      * @param interrupt {@link FlangeInterlockInterrupted}
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     setFlangeDigitalOutputPowerOptionBySafety(servo: FlangeInterlockServoOff, interrupt: FlangeInterlockInterrupted): Promise<boolean>;
@@ -17666,14 +22154,14 @@ export interface IDigitalIO {
 /**
  * IAio have api and monitoring data variable. These elements are related to Modbus Analog I/O communication function.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IAnalogIO {
     /**
      * Analog Input data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly input: Monitorable<TwoNumArray>;
@@ -17681,7 +22169,7 @@ export interface IAnalogIO {
     /**
      * Analog Input type (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly inputType: Monitorable<[GpioAnalogType, GpioAnalogType]>;
@@ -17689,7 +22177,7 @@ export interface IAnalogIO {
     /**
      * Analog Output data (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly output: Monitorable<TwoNumArray>;
@@ -17697,7 +22185,7 @@ export interface IAnalogIO {
     /**
      * Analog Output type (Controller).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly outputType: Monitorable<[GpioAnalogType, GpioAnalogType]>;
@@ -17705,15 +22193,21 @@ export interface IAnalogIO {
     /**
      * Analog Output data (Flange).
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeInput: Monitorable<FourNumArray>;
 
     /**
      * Analog Output type (Flange).
+     * 
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly flangeInputType: Monitorable<[GpioAnalogType, GpioAnalogType, GpioAnalogType, GpioAnalogType]>;
@@ -17721,7 +22215,10 @@ export interface IAnalogIO {
     /**
      * X1 Analog Input Pin Mode(Flange).
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeInputX1PinMode: Monitorable<FlangeAnalogPinMode>;
@@ -17729,7 +22226,10 @@ export interface IAnalogIO {
     /**
      * X2 Analog Input Pin Mode(Flange).
      *
-     * @api-version 1
+     * Default: debounced to 100ms.
+     * If you want 20ms updates, use {enableDebounce: false} when register. {@link Monitorable.register}
+     * 
+     * @apiVersion 1
      * @user
      */
     readonly flangeInputX2PinMode: Monitorable<FlangeAnalogPinMode>;
@@ -17740,21 +22240,21 @@ export interface IAnalogIO {
      * @param type
      * @return Return <Promise> Fulfills with an analog value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getAnalogInput(type: GpioTypeIndex, ): TwoNumArray | FourNumArray;
+    getAnalogInput(type: GpioTypeIndex,): TwoNumArray | FourNumArray;
 
 
     /**
-     * set analog input signal value.
+     * set analog input signal value. (You can use this api in virtual mode only)
      *
      * @param type
      * @param gpioIndex
      * @param value
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     setAnalogInput(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, value: number): Promise<boolean>;
@@ -17766,12 +22266,12 @@ export interface IAnalogIO {
      * @param type
      * @param gpioIndex
      * @param analogType 0: Current, 1: Voltage
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    setAnalogInputType(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, analogType: GpioAnalogType): Promise<boolean> ;
+    setAnalogInputType(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, analogType: GpioAnalogType): Promise<boolean>;
 
     /**
      * set analog output signal value.
@@ -17779,12 +22279,12 @@ export interface IAnalogIO {
      * @param type
      * @param gpioIndex
      * @param value
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    setAnalogOutput(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, value: number): Promise<boolean> ;
+    setAnalogOutput(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, value: number): Promise<boolean>;
 
 
     /**
@@ -17793,12 +22293,12 @@ export interface IAnalogIO {
      * @param type
      * @param gpioIndex
      * @param analogType 0: Current, 1: Voltage
-     * @return Promise<boolean> return true if create a table successfully, otherwise return false.
+     * @return Return true if set successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    setAnalogOutputType(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, analogType: GpioAnalogType): Promise<boolean> ;
+    setAnalogOutputType(type: GpioTypeIndex, gpioIndex: GpioControlBoxAnalogIndex | GpioFlangeAnalogIndex, analogType: GpioAnalogType): Promise<boolean>;
 
     /**
      * get analog input type.
@@ -17806,10 +22306,10 @@ export interface IAnalogIO {
      * @param type
      * @return Return <Promise> Fulfills with an analog value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getAnalogInputType(type: GpioTypeIndex): [GpioAnalogType,GpioAnalogType,GpioAnalogType,GpioAnalogType] | [GpioAnalogType,GpioAnalogType];
+    getAnalogInputType(type: GpioTypeIndex): [GpioAnalogType, GpioAnalogType, GpioAnalogType, GpioAnalogType] | [GpioAnalogType, GpioAnalogType];
 
     /**
      * get analog output value.
@@ -17817,10 +22317,10 @@ export interface IAnalogIO {
      * @param type
      * @return Return <Promise> Fulfills with an analog value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getAnalogOutput(type: GpioTypeIndex): TwoNumArray ;
+    getAnalogOutput(type: GpioTypeIndex): TwoNumArray;
 
     /**
      * get analog output type.
@@ -17828,10 +22328,10 @@ export interface IAnalogIO {
      * @param type
      * @return Return <Promise> Fulfills with an analog value
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getAnalogOutputType(type: GpioTypeIndex): [GpioAnalogType,GpioAnalogType]
+    getAnalogOutputType(type: GpioTypeIndex): [GpioAnalogType, GpioAnalogType]
 
     /**
      * Get flange analog pin mode.
@@ -17839,10 +22339,10 @@ export interface IAnalogIO {
      * @param pinIndex flange pin index. it can't be X1, X2.
      * @return Return <Promise> Fulfills with an {@link FlangeAnalogPinMode}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    getFlangeAnalogInputPinMode(pinIndex: GpioFlangePortIndex) : FlangeAnalogPinMode
+    getFlangeAnalogInputPinMode(pinIndex: GpioFlangePortIndex): FlangeAnalogPinMode
 
     /**
      * Set flange analog pin mode.
@@ -17851,7 +22351,7 @@ export interface IAnalogIO {
      * @param pinMode Mode type to set {@link FlangeAnalogPinMode}
      * @return Return <Promise> Fulfills with an {@link FlangeAnalogPinMode}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setFlangeAnalogInputPinMode(pinIndex: GpioFlangePortIndex, pinMode: FlangeAnalogPinMode): Promise<boolean>
@@ -17860,14 +22360,14 @@ export interface IAnalogIO {
 /**
  * Variable type for monitoring
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type MonitoringVariable = {
     /**
      * system:0,  global: 1
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     division: 0 | 1;
@@ -17875,7 +22375,7 @@ export type MonitoringVariable = {
     /**
      * bool: 0, int: 1, flaot: 2, string: 3, posj: 4, posx: 5, list: 6, unknonwn: 7
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     type: SystemVariableType;
@@ -17883,7 +22383,7 @@ export type MonitoringVariable = {
     /**
      * Variable name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     name: string;
@@ -17892,7 +22392,7 @@ export type MonitoringVariable = {
      * Default value
      * "True" / "1" / "1.2" / "text" / posj(1,2,3,4,5,6) / posx(1,2,3,4,5,6) / [1,2,3]
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: string | undefined;
@@ -17901,14 +22401,14 @@ export type MonitoringVariable = {
 /**
  * Sub DRL program data
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type SubProgram = {
     /**
      * File Name
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     fileName: string;
@@ -17916,7 +22416,7 @@ export type SubProgram = {
     /**
      * DRL program as string.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     script: string;
@@ -17925,35 +22425,35 @@ export type SubProgram = {
 /**
  * Program timer to retrieve total and cycle time.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IProgramTimer {
     /**
      * Register a listener to receive a total time when it changed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerTotalTimeListener(context: Context, listener: (time: number) => void): void;
     /**
      * Register a listener to receive a cycle time when it changed.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     registerCycleTimeListener(context: Context, listener: (time: number) => void): void;
     /**
      * Unregister a listener which has been registered through {@link registerTotalTimeListener}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unregisterTotalTimeListener(context: Context, listener: (time: number) => void): void;
     /**
      * Unregister a listener which has been registered through {@link registerCycleTimeListener}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     unregisterCycleTimeListener(context: Context, listener: (time: number) => void): void;
@@ -17962,42 +22462,42 @@ export interface IProgramTimer {
 /**
  * This is a type that refers to the running program information.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type RunningProgramInfo = {
     /**
      * A package name of module who is requester of the running program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     packageName: string,
     /**
      * A screen's id who is requester of the running program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     screenId: string,
     /**
      * A timer to retrieve total and cycle time.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     timer: IProgramTimer,
     /**
      * A number of program cycles.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     cycleCount: number,
     /**
      * Whether to run in debug mode.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     debug: boolean
@@ -18007,14 +22507,14 @@ export type RunningProgramInfo = {
  * IProgramManager have executing DRL APIs.
  * For example,  etc...
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link ProgramState}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly programState: Monitorable<ProgramState>;
@@ -18022,23 +22522,46 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link ProgramStopCause}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly programStopCause: Monitorable<ProgramStopCause>;
 
     /**
      * {@link Monitorable} {@link ProgramExecuteLine}
+     * Provides the filename and line number information of the currently running program.
+     * In other words, you can monitor the current execution location (such as filename and line number) in real time.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    readonly programExecuteLine: Monitorable<{ lineNumber: number, elapseTime: number, fileName: string }>;
+    readonly programExecuteLine: Monitorable<ProgramExecuteLine>;
+
+    /**
+     * {@link Monitorable} {@link ProgramExecuteLine} array.
+     * Provides the execution stack information of the currently running program as an array.
+     * You can trace the execution path so far, including the function call stack.
+     *
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly programExecuteLines: Monitorable<ProgramExecuteLine[]>;
+
+    /**
+     * {@link Monitorable} {@link ProgramExecuteLine} array.
+     * Provides the execution stack information as an array at the point where an error occurs.
+     * By tracing the call stack at the moment an exception occurs, you can use it for debugging purposes.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly programErrorLines: Monitorable<ProgramExecuteLine[]>;
 
     /**
      * {@link Monitorable} {@link RunningProgramInfo}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly runningProgramInfo: Monitorable<RunningProgramInfo>;
@@ -18046,7 +22569,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'tp_log' DRL.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly userLog: Monitorable<string>;
@@ -18054,7 +22577,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'tp_get_user_input' DRL.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly userInputPopup: Monitorable<{ type: UserInputType, text: string }>;
@@ -18062,7 +22585,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'tp_popup' DRL.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly userPopup: Monitorable<{ text: string, level: UserPopupLevel, buttonType: UserPopupButtonType }>;
@@ -18070,7 +22593,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'message_to_dp' DRL.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly userEvent: Monitorable<{ eventName: string, data: string }>;
@@ -18078,7 +22601,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'wait_nudge' DRL.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly waitNudge: Monitorable<boolean>;
@@ -18086,7 +22609,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for 'wait_manual_guide' DRL.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly waitHandGuide: Monitorable<boolean>;
@@ -18094,25 +22617,41 @@ export interface IProgramManager extends ISystemManager {
     /**
      * {@link Monitorable} for monitoring Variable
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly monitoringVariables: Monitorable<MonitoringVariable[]>;
 
-     /**
-      * {@link Monitorable} for error hanlding state monitoring information
+    /**
+      * {@link Monitorable} for operator intervention state information
       *
-      * @api-version 2
+      * @apiVersion 4
       * @user
       */
-    readonly errorHandlingStatus: Monitorable<{state:ErrorHandlingState, mode:ErrorHandlingMode}>;
+    readonly operatorInterventionPopup: Monitorable<{ appState: OperatorInterventionAppState, motionState: OperatorInterventionMotionState, pauseState: OperatorInterventionPauseState, error: OperatorInterventionError }>;
+
+    /**
+      * {@link Monitorable} for operator intervention state monitoring information
+      *
+      * @apiVersion 4
+      * @user
+      */
+    readonly operatorInterventionState: Monitorable<OperatorInterventionState>;
+
+    /**
+     * {@link Monitorable} for error hanlding state monitoring information
+     *
+     * @apiVersion 2
+     * @user
+     */
+    readonly errorHandlingStatus: Monitorable<{ state: ErrorHandlingState, mode: ErrorHandlingMode }>;
 
     /**
      * Get current program state.
      *
      * @return Current program state {@link ProgramState}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getProgramState(): Promise<ProgramState>
@@ -18123,19 +22662,32 @@ export interface IProgramManager extends ISystemManager {
      * @param mainProgram Main DRL program data as string.
      * @param subPrograms Sub DRL program data as array.
      * @param monitoringVariables An array of variables which are needed to monitoring.
+     * @param useDebug Set true to run program in debug mode.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     runProgram(mainProgram: string, subPrograms: SubProgram[] | null, monitoringVariables: MonitoringVariable[] | null, useDebug: boolean): Promise<boolean>
+
+    /**
+     * Request to run program with properties.
+     *
+     * @param program DRL program data as string.
+     * @param props Additional options.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    runProgramWithProps(program: string, props?: { subPrograms?: SubProgram[], monitoringVariables?: MonitoringVariable[], useDebug?: boolean, manualMode?: boolean }): Promise<boolean>;
 
     /**
      * Request to pause program.
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     pauseProgram(): Promise<boolean>
@@ -18145,7 +22697,7 @@ export interface IProgramManager extends ISystemManager {
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     resumeProgram(): Promise<boolean>
@@ -18156,7 +22708,7 @@ export interface IProgramManager extends ISystemManager {
      * @param stopType program stop type {@link ProgramStopType}
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stopProgram(stopType: ProgramStopType): Promise<boolean>
@@ -18167,7 +22719,7 @@ export interface IProgramManager extends ISystemManager {
      * @param lines number of step lines
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     stepRunProgram(lines: number): Promise<boolean>
@@ -18177,52 +22729,81 @@ export interface IProgramManager extends ISystemManager {
      *
      * @param script DRL script as string.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     checkSyntax(script: string): Promise<boolean>
 
     /**
-     * Add Break Point.
+     * Add a break point.
      *
      * @param line line number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     addBreakPoint(line: number): Promise<boolean>
 
     /**
-     * delete Break Point.
+     * Add a brake point to the sub program.
+     *
+     * @param line line number
+     * @param fileName sub program file name
+     *
+     * @apiVersion 3
+     * @user
+     */
+    addBreakPointSubProgram(line: number, fileName: string): Promise<boolean>
+
+    /**
+     * Delete a break point.
      *
      * @param line line number
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     deleteBreakPoint(line: number): Promise<boolean>
 
     /**
-     * reset Break Points.
+     * Delete a brake point to the sub program.
      *
+     * @param line line number
+     * @param fileName sub program file name
      *
-     * @api-version 1
+     * @apiVersion 3
+     * @user
+     */
+    deleteBreakPointSubProgram(line: number, fileName: string): Promise<boolean>
+
+    /**
+     * Reset the brake points.
+     *
+     * @apiVersion 1
      * @user
      */
     resetBreakPoint(): Promise<boolean>
 
     /**
+     * Reset the brake points to the sub program.
+     *
+     * @param fileName sub program file name
+     *
+     * @apiVersion 3
+     * @user
+     */
+    resetBreakPointSubProgram(fileName: string): Promise<boolean>
+
+    /**
      * Save subprogram data which will be loaded and used in the main program to the Controller.
      * The data will be deleted automatically after running DRL program.
-     * To prevent duplication of program names between modules, the {@link programName} must start with the requester's package name which has been replaced from dot (".") to underscore ("_").
-     * For example, when a module whose package name is 'dart.module.xxx' tries to save a subprogram, the program name must start with 'dart_module_xxx' (ex. dart_module_xxx_mycommand).
      *
      * @param mode {@link ProgramSaveMode} for the program data
      * @param programName Program name. The name will be used to load the program in main program. The name must start with the requester's package name which has been replaced from dot (".") to underscore ("_").
      * @param program Program data which is written by DRL.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     saveSubProgram(mode: ProgramSaveMode, programName: string, program?: string): Promise<boolean>
@@ -18231,7 +22812,7 @@ export interface IProgramManager extends ISystemManager {
      * Register a callback to intercept sub programs.
      * This function should be used for only system features (i.e. Task Editor's export).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     registerSubProgramInterceptor(interceptor: (program: string) => void, targetProgramNames: string[]): void;
@@ -18239,7 +22820,7 @@ export interface IProgramManager extends ISystemManager {
     /**
      * Unregister the interceptor callback.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     unregisterSubProgramInterceptor(interceptor: (program: string) => void): void;
@@ -18251,7 +22832,7 @@ export interface IProgramManager extends ISystemManager {
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     sendUserPopupResponse(resume: boolean): Promise<boolean>
@@ -18263,7 +22844,7 @@ export interface IProgramManager extends ISystemManager {
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     sendUserInputPopupResponse(userInput: string): Promise<boolean>
@@ -18276,27 +22857,30 @@ export interface IProgramManager extends ISystemManager {
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     sendUserEventResponse(eventName: string, data: string): Promise<boolean>
 
     /**
      * After entering the direct teaching mode by the 'wait_manual_guide' drl-command during DRL program operation, it ends and resumes the next paused program.
+     * The enable parameter is effective only during an Operator Intervention handguiding popup. In normal wait_manual_guide execution, the value of enable is ignored, and the call always performs Exit Handguiding & Resume Program.
+     *
+     * @param enable true: Enter Handguiding Mode, false: Exit Handguiding Mode and Resume Program. (This parameter has been added since version v4.)
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    sendWaitHandGuideResponse(): Promise<boolean>
+    sendWaitHandGuideResponse(enable?: boolean): Promise<boolean>
 
     /**
      * After entering the nudge mode by the 'wait_nudge' drl-command during DRL program operation, it ends and resumes the next paused program.
      *
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     sendWaitNudgeResponse(): Promise<boolean>
@@ -18305,14 +22889,14 @@ export interface IProgramManager extends ISystemManager {
 /**
  * IAuthorityManager have APIs for managing authority.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IAuthorityManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link AuthorityState}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly authorityState: Monitorable<AuthorityState>;
@@ -18321,7 +22905,7 @@ export interface IAuthorityManager extends ISystemManager {
 /**
  * IMeasureManager have APIs for calculation and measurement.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IMeasureManager extends ISystemManager {
@@ -18332,7 +22916,7 @@ export interface IMeasureManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with the {@link ConfigInstallPose}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     measureInstallPose(): Promise<ConfigInstallPose>
@@ -18344,7 +22928,7 @@ export interface IMeasureManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with the {@link JtsParameterData}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     measureJTSValue(): Promise<JtsParameterData>
@@ -18355,7 +22939,7 @@ export interface IMeasureManager extends ISystemManager {
      *
      * @return Return FTS Calibration Result. This value is an offset value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     measureFTSValue(): Promise<SixNumArray>
@@ -18370,10 +22954,10 @@ export interface IMeasureManager extends ISystemManager {
      * @param range Measuring joint range of each axis. (degree)
      * @return Return FTS Calibration Result. This value is an offset value.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    measureFrictionValue(type: number, select:SixNumArray, start:SixNumArray, range:SixNumArray): Promise<FrictionValueResult>
+    measureFrictionValue(type: number, select: SixNumArray, start: SixNumArray, range: SixNumArray): Promise<FrictionValueResult>
 
     /**
      * Save the friction coefficient of each axis of the robot and return the result value. (Safe Command)
@@ -18384,10 +22968,10 @@ export interface IMeasureManager extends ISystemManager {
      * @param temperature Measured temperature of each joint.
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
-     * @user
+     * @apiVersion 1
+     * @system
      */
-    setFrictionCompensation(targetFriction : SixNumArray, positiveSpeedFactor : FourSixNumArray, negativeSpeedFactor : FourSixNumArray, temperature : SixNumArray): Promise<boolean>
+    setFrictionCompensation(targetFriction: SixNumArray, positiveSpeedFactor: FourSixNumArray, negativeSpeedFactor: FourSixNumArray, temperature: SixNumArray): Promise<boolean>
 
     /**
      * Measure the tcp coordinate
@@ -18400,7 +22984,7 @@ export interface IMeasureManager extends ISystemManager {
      * @param targetPose4 Reference Position
      * @return Return Calibration Result. {@link TcpCoordinateCalculationResult}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     measureTCP(targetReference: 0 | 1, targetPose1: SixNumArray, targetPose2: SixNumArray, targetPose3: SixNumArray, targetPose4: SixNumArray): Promise<TcpCoordinateCalculationResult>
@@ -18417,10 +23001,10 @@ export interface IMeasureManager extends ISystemManager {
      * @param orientationType The OrientatioType of result. If not set, it is {@link OrientationType.EULER_ZYX}
      * @return Return Calibration Result. {@link TcpCoordinateCalculationResult}
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    measureTCP(targetReference: 0 | 1, targetPose1: ManipulatorPose, targetPose2: ManipulatorPose, targetPose3: ManipulatorPose, targetPose4: ManipulatorPose, orientationType?:OrientationType): Promise<TcpCoordinateCalculationResult>
+    measureTCP(targetReference: 0 | 1, targetPose1: ManipulatorPose, targetPose2: ManipulatorPose, targetPose3: ManipulatorPose, targetPose4: ManipulatorPose, orientationType?: OrientationType): Promise<TcpCoordinateCalculationResult>
 
     /**
      * Measure the tool weight
@@ -18433,7 +23017,7 @@ export interface IMeasureManager extends ISystemManager {
      * @param exactCogZ The z-value of the exact center of gravity. If you don't know, enter -999.
      * @return Return Calibration Result. {@link MeasureToolResponse}
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     measureToolWeight(mode: number, weight: number, exactCogX: number, exactCogY: number, exactCogZ: number,): Promise<MeasureToolResponse>
@@ -18442,10 +23026,10 @@ export interface IMeasureManager extends ISystemManager {
 /**
  * IArcweldingManager have APIs for arc welding application
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
- export interface IArcweldingManager extends ISystemManager {
+export interface IArcweldingManager extends ISystemManager {
     /**
      * Set the A contact (NO: Normally Open), B contact (NC: Normally Close) and input channel of the welder output signal.
      *
@@ -18457,26 +23041,825 @@ export interface IMeasureManager extends ISystemManager {
      * @param wireOnContact switch relay contact
      * @return Return true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    setWeldSignalContactStatus(arcOnChannel:-1|GpioControlBoxDigitalIndex, arcOnContact:SwitchRelayContact, gasOnChannel:-1|GpioControlBoxDigitalIndex, gasOnContact:SwitchRelayContact, wireOnChnnel:-1|GpioControlBoxDigitalIndex, wireOnContact:SwitchRelayContact): Promise<boolean>;
+    setWeldSignalContactStatus(arcOnChannel: -1 | GpioControlBoxDigitalIndex, arcOnContact: SwitchRelayContact, gasOnChannel: -1 | GpioControlBoxDigitalIndex, gasOnContact: SwitchRelayContact, wireOnChnnel: -1 | GpioControlBoxDigitalIndex, wireOnContact: SwitchRelayContact): Promise<boolean>;
+}
+
+/**
+ * This is an enumeration type constant that refers to channels of external encoder, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @user
+ */
+export const ExternalEncoderChannel = {
+    /**
+     * External Encoder Channel 1.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    CHANNEL_1: 0,
+    /**
+     * External Encoder Channel 2.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    CHANNEL_2: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderChannel = typeof ExternalEncoderChannel[keyof typeof ExternalEncoderChannel];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder trigger method, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderTriggerMethod = {
+    /**
+     * Falling edge.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FALLING_EDGE: 0,
+    /**
+     * Rising edge.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    RISING_EDGE: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderTriggerMethod = typeof ExternalEncoderTriggerMethod[keyof typeof ExternalEncoderTriggerMethod];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder polarity, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderPolarity = {
+    /**
+     * External encoder's normal polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    NORMAL: 0,
+    /**
+     * External encoder's reverse polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    REVERSE: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderPolarity = typeof ExternalEncoderPolarity[keyof typeof ExternalEncoderPolarity];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder A-B phase's mode, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderABPhaseMode = {
+    /**
+     * Not used.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    NOT_USED: 0,
+    /**
+     * Quadrature encoder pulse mode.
+     * This combines the counts of channels A and B to expand the resolution by four times.
+     * For example, if A and B phases have 500 counts each, the overall resolution will be 2000 = 500 4 counts.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    QUADRATURE: 1,
+    /**
+     * A phase is an option for counts, and B phase is an option determining the direction.
+     * Depending on the high/low status of the B phase, the count of the A phase is adjusted up or down.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    COUNT_A_DIRECTION_B: 2,
+    /**
+     * This uses the A phase signal as an up count.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    UP_COUNT_A: 3,
+    /**
+     * This uses the A phase signal as a down count.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    DOWN_COUNT_A: 4
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderABPhaseMode = typeof ExternalEncoderABPhaseMode[keyof typeof ExternalEncoderABPhaseMode];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder Z phase's mode, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderZPhaseMode = {
+    /**
+     * Not used.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    NOT_USED: 0,
+    /**
+     * A/B count error compensation.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    AB_COUNT: 1,
+    /**
+     * Encoder count clear.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    ENCODER_COUNT_CLEAR: 2
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderZPhaseMode = typeof ExternalEncoderZPhaseMode[keyof typeof ExternalEncoderZPhaseMode];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder S phase's mode, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderSPhaseMode = {
+    /**
+     * Not used.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    NOT_USED: 0,
+    /**
+     * Encoder count clear.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    ENCODER_COUNT_CLEAR: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderSPhaseMode = typeof ExternalEncoderSPhaseMode[keyof typeof ExternalEncoderSPhaseMode];
+
+/**
+ * This is an enumeration type constant that refers to types of external encoder count direction, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ExternalEncoderCountDirection = {
+    /**
+     * Forward direction.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FORWARD: 0,
+    /**
+     * Backward direction.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    BACKWARD: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ExternalEncoderCountDirection = typeof ExternalEncoderCountDirection[keyof typeof ExternalEncoderCountDirection];
+
+/**
+ * External encoder's signals.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type ExternalEncoderSignal = {
+    /**
+     * Strobe signal.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    strobeSignal: number;
+    /**
+     * Raw data.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    rawData: number;
+    /**
+     * Reset signal.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    resetSignal: number;
+}
+
+/**
+ * External encoder's polarity data.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ExternalEncoderPolarityData = {
+    /**
+     * A phase's polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    aPhasePolarity: ExternalEncoderPolarity;
+    /**
+     * B phase's polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    bPhasePolarity: ExternalEncoderPolarity;
+    /**
+     * Z phase's polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    zPhasePolarity: ExternalEncoderPolarity;
+    /**
+     * S phase's polarity.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    sPhasePolarity: ExternalEncoderPolarity;
+}
+
+/**
+ * External encoder's mode data.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ExternalEncoderModeData = {
+    /**
+     * A-B phase's mode.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    abPhaseMode: ExternalEncoderABPhaseMode;
+    /**
+     * Z phase's mode.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    zPhaseMode: ExternalEncoderZPhaseMode;
+    /**
+     * S phase's mode.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    sPhaseMode: ExternalEncoderSPhaseMode;
+    /**
+     * Encoder count direction.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    countDirection: ExternalEncoderCountDirection;
+    /**
+     * Pulse A count per Pulse Z.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    aPulseCountPerZ: number;
+}
+
+/**
+ * This is an enumeration type constant that refers to types of conveyor, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ConveyorType = {
+    /**
+     * Linear type conveyor.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    LINEAR: 0,
+    /**
+     * Circular type conveyor.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    CIRCULAR: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ConveyorType = typeof ConveyorType[keyof typeof ConveyorType];
+
+/**
+ * This is an enumeration type constant that refers to types of conveyor's workpiece container, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const ConveyorWorkpieceContainerType = {
+    /**
+     * First-in / First-out.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FIFO: 0,
+    /**
+     * Last-in / First-out.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    LIFO: 1
+} as const;
+/**
+ * @ignore
+ */
+export type ConveyorWorkpieceContainerType = typeof ConveyorWorkpieceContainerType[keyof typeof ConveyorWorkpieceContainerType];
+
+/**
+ * Information on the trigger signal of the conveyor
+ * It belongs to the basic environmental information for inter-working the conveyor and the robot.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorTriggerSignal = {
+    /**
+     * External encoder channel.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    channel: ExternalEncoderChannel;
+    /**
+     * Triggering method.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    triggerMethod: ExternalEncoderTriggerMethod;
+    /**
+     * It is the time (s) triggering (encoder reset, start workpiece tracking) is not performed when a triggering signal is received immediately after triggering.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    triggeringMuteTime: number;
+}
+
+/**
+ * When the conveyor and the robot are inter-worked through digital output, it is used to set information about it.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorDigitalOutput = {
+    /**
+     * Control Box's GPIO output port.
+     * If you don't want to use it, set it to -1.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    port: -1 | (typeof GpioControlBoxDigitalIndex.INDEX_1 | typeof GpioControlBoxDigitalIndex.INDEX_2 | typeof GpioControlBoxDigitalIndex.INDEX_3 | typeof GpioControlBoxDigitalIndex.INDEX_4 | typeof GpioControlBoxDigitalIndex.INDEX_5
+        | typeof GpioControlBoxDigitalIndex.INDEX_6 | typeof GpioControlBoxDigitalIndex.INDEX_7 | typeof GpioControlBoxDigitalIndex.INDEX_8 | typeof GpioControlBoxDigitalIndex.INDEX_9 | typeof GpioControlBoxDigitalIndex.INDEX_10
+        | typeof GpioControlBoxDigitalIndex.INDEX_11 | typeof GpioControlBoxDigitalIndex.INDEX_12 | typeof GpioControlBoxDigitalIndex.INDEX_13 | typeof GpioControlBoxDigitalIndex.INDEX_14 | typeof GpioControlBoxDigitalIndex.INDEX_15);
+    /**
+     * Signal to set. (0 or 1)
+     *
+     * @apiVersion 4
+     * @system
+     */
+    signal: number;
+}
+
+/**
+ * Data for conveyor environment settings.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorEnv = {
+    /**
+     * Conveyor type.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    type: ConveyorType;
+    /**
+     * External encoder's channel.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    encoder: ExternalEncoderChannel;
+    /**
+     * External encoder's trigger signal.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    triggerSignal: ConveyorTriggerSignal;
+    /**
+     * Controller Digital output information for inter-working the conveyor.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    digitalOutput1: ConveyorDigitalOutput;
+    /**
+     * Controller Digital output information for inter-working the conveyor.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    digitalOutput2: ConveyorDigitalOutput;
+}
+
+/**
+ * Data for conveyor coordinates settings.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorCoordinates = {
+    /**
+     * Encoder resolution per conveyor moving distance
+     * (Linear: count/m, Circular: count/deg)
+     *
+     * @apiVersion 4
+     * @system
+     */
+    resolution: number;
+    /**
+     * Fixed conveyor coordinates based on Base/World coordinates.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    coordinates: ManipulatorPose;
+    /**
+     * Reference coordinates of conveyor coordinates.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    targetReference: (typeof CoordinateSystem.BASE | typeof CoordinateSystem.WORLD);
+}
+
+/**
+ * Data for conveyor distance settings.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorDistance = {
+    /**
+     * Moving average filter size during conveyor velocity filtering.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    filterSize: number;
+    /**
+     * Conveyor nominal velocity.
+     * Linear: mm/s, Circular: ˚/s
+     *
+     * @apiVersion 4
+     * @system
+     */
+    nominalSpeed: number;
+    /**
+     * Minimum conveyor work length based on Triggering Switch.
+     * Linear: mm, Circular: ˚
+     *
+     * @apiVersion 4
+     * @system
+     */
+    minDistance: number;
+    /**
+     * Conveyor work standby monitoring length based on minimum work length.
+     * Linear: mm, Circular: ˚
+     *
+     * @apiVersion 4
+     * @system
+     */
+    watchWindowDistance: number;
+    /**
+     * Maximum conveyor work length based on Triggering Switch.
+     * Linear: mm, Circular: ˚
+     *
+     * @apiVersion 4
+     * @system
+     */
+    maxDistance: number;
+    /**
+     * Conveyor tracking release buffer section length based on maximum work length.
+     * Linear: mm, Circular: ˚
+     *
+     * @apiVersion 4
+     * @system
+     */
+    outTrackingDistance: number;
+}
+
+/**
+ * Data for conveyor workpiece.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type ConveyorWorkpieceData = {
+    /**
+     * Workpiece's index.
+     *
+     * @apiVersion 1
+     * @system
+     */
+    index: number,
+    /**
+     * Coordinates for the workpiece.
+     *
+     * @apiVersion 1
+     * @system
+     */
+    coordinates: number,
+}
+
+/**
+ * IConveyorManager have APIs for conveyor application
+ *
+ * @apiVersion 4
+ * @user
+ */
+export interface IConveyorManager extends ISystemManager {
+    /**
+     * {@link Monitorable} {@link ExternalEncoderSignal} of each {@link ExternalEncoderChannel}.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly encoderSignals: Monitorable<ExternalEncoderSignal>[];
+
+    /**
+     * Set external encoder polarity.
+     *
+     * @param channel Target {@link ExternalEncoderChannel}.
+     * @param data Polarity data to set on the {@link channel}.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setExternalEncoderPolarity(channel: ExternalEncoderChannel, data: ExternalEncoderPolarityData): Promise<boolean>;
+
+    /**
+     * Set external encoder mode.
+     *
+     * @param channel Target {@link ExternalEncoderChannel}.
+     * @param data Mode data to set on the {@link channel}.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setExternalEncoderMode(channel: ExternalEncoderChannel, data: ExternalEncoderModeData): Promise<boolean>;
+
+    /**
+     * Reset external encoder signal.
+     *
+     * @param channel Target {@link ExternalEncoderChannel}.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    resetExternalEncoder(channel: ExternalEncoderChannel): Promise<boolean>;
+
+    /**
+     * Set basic environment information for inter-working between conveyor and robot.
+     *
+     * @param env Target {@link ConveyorEnv}.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setConveyorEnvironment(env: ConveyorEnv): Promise<boolean>;
+
+    /**
+     * Measure conveyor's coordinates with teaching points and encoder count values.
+     *
+     * @param yAxisPoint Conveyor coordinates y-axis teaching point.
+     * @param xAxisPoints Conveyor coordinates x-axis teaching points. It can be set up to 5 for improved accuracy.
+     * @param encoderCounts Encoder counts. It can be set up to 5.
+     * @return Return <Promise> Fulfills with {@link ConveyorCoordinates} omitted 'targetReference' if the request has been operated successfully, otherwise null.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    measureConveyorCoordinatesByPoints(yAxisPoint: ThreeNumArray, xAxisPoints: ThreeNumArray[], encoderCounts: number[]): Promise<Omit<ConveyorCoordinates, "targetReference"> | null>;
+
+    /**
+     * Set conveyor coordinates data.
+     *
+     * @param coordinates Data {@link ConveyorCoordinates} to set.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setConveyorCoordinates(coordinates: ConveyorCoordinates): Promise<boolean>;
+
+    /**
+     * Measure conveyor's distance data with filterSize.
+     *
+     * @param filterSize Moving average filter size during conveyor velocity filtering.
+     * @return Return <Promise> Fulfills with {@link ConveyorDistance} omitted 'speedFilterSize' if the request has been operated successfully, otherwise null.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    measureConveyorDistanceByFilterSize(filterSize: number): Promise<Omit<ConveyorDistance, "filterSize"> | null>;
+
+    /**
+     * Add conveyor data.
+     *
+     * @param name Conveyor's name to add.
+     * @param env {@link ConveyorEnv} to add.
+     * @param coordinates {@link ConveyorCoordinates} to add.
+     * @param distance {@link ConveyorDistance} to add.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    addConveyor(name: string, env: ConveyorEnv, coordinates: ConveyorCoordinates, distance: ConveyorDistance): Promise<boolean>;
+
+    /**
+     * Set a conveyor to use now.
+     *
+     * @param name Target conveyor's name.
+     * @return Return <Promise> Fulfills with conveyor id (0 ~ 255) if the request has been operated successfully, otherwise -1.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setConveyor(name: string): Promise<number>;
+
+    /**
+     * Delete conveyor.
+     *
+     * @param name Conveyor's name to delete.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    deleteConveyor(name: string): Promise<boolean>;
+
+    /**
+     * Set whether to monitor the conveyor workpiece.
+     *
+     * @param name Target conveyor's name.
+     * @param enabled Whether to monitor or not.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setConveyorMonitoring(name: string, enabled: boolean): Promise<boolean>;
+
+    /**
+     * Get workpiece coordinate available for the job from the corresponding conveyor.
+     *
+     * @param conveyorId Conveyor's ID.
+     * @param containerType Workpiece container type.
+     * @param offsetCoordinates Workpiece coordinates (mm, ˚) based on conveyor coordinates.
+     * @param timeout If there is no workpiece to return during this timeout, it ends standby and return the function.
+     * @return Return <Promise> Fulfills with {@link ConveyorWorkpieceData} and if the request has been operated successfully, otherwise null.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    getConveyorWorkpieceCoordinates(conveyorId: number, containerType: ConveyorWorkpieceContainerType, offsetCoordinates: ManipulatorPose, timeout: number): Promise<ConveyorWorkpieceData | null>;
+
+    /**
+     * Synchronize the conveyor and robot motion.
+     *
+     * @param conveyorId Conveyor's ID.
+     * @param enabled Whether to start tracking or not.
+     * @param motion Set true if you want to operate as 'mate', otherwise false.
+     * @param duration Durations in seconds.
+     * @return Return <Promise> Fulfills with true and if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setConveyorTracking(conveyorId: number, enabled: boolean, motion: boolean, duration: number): Promise<boolean>;
 }
 // [END] Robot Control System API
 
 
-// [START] Hardware Control System API /////////////////////////
+// [START] Network Control System API /////////////////////////
+/**
+ * Network request option
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type NetworkRequestOption = {
+    /**
+     * Network request timeout.
+     * Set the timeout to an appropriate value. 
+     * If the timeout is too short, the request may fail before receiving a response
+     * and if it is too long, the response time may increase.
+     *
+     * @default 3000
+     * 
+     * @apiVersion 5
+     * @user
+     */
+    timeout?: number;
+}
+
 /**
  * INetworkManager checks the state of being able to connect to an external network.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface INetworkManager extends ISystemManager {
     /**
      * {@link Monitorable} Whether network is online or not.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly online: Monitorable<boolean>;
@@ -18484,59 +23867,62 @@ export interface INetworkManager extends ISystemManager {
     /**
      * Check Network Connection
      *
+     * @param option Apply the {@link NetworkRequestOption} to the network connection status.   
      * @return  Result: If the network is available, return true, or false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    isNetworkAvailable(): Promise<boolean>;
+    isNetworkAvailable(option?: NetworkRequestOption): Promise<boolean>;
 
     /**
      * Check URL Reachable
      *
+     * @param url URL to reach.
+     * @param option Apply the {@link NetworkRequestOption} to the request.
      * @return  Result: If the URL is reachable, return true, or false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    isReachableURL(url:string): Promise<boolean>;
+    isReachableURL(url: string, option?: NetworkRequestOption): Promise<boolean>;
 }
-// [END] Hardware Control System API /////////////////////////
+// [END] Network Control System API /////////////////////////
 
 
-// [START] data Control System API /////////////////////////
+// [START] Data Control System API /////////////////////////
 /**
  * Contracts for {@link DeviceSettingsTableContracts.TABLE_NAME}.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
- export const DeviceSettingsTableContracts = {
+export const DeviceSettingsTableContracts = {
     /**
      * Table name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     TABLE_NAME: "deviceSettings",
     /**
      * Column name for uniqueId. uniqueId is generated automatically by system when you call {@link IDartDatabase.insertDeviceSetting}.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLUMN_UUID: "uniqueId",
     /**
      * Column name for device name (i.e. gripper's name).
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLUMN_DEVICE_NAME: "deviceName",
     /**
      * Column name for alias name about the setting (i.e. Grasp, Release, etc)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLUMN_ALIAS_NAME: "aliasName",
@@ -18544,7 +23930,7 @@ export interface INetworkManager extends ISystemManager {
      * Column name for setting type.
      * Please refer to {@link DeviceSettingDataType} for available types.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLUMN_TYPE: "type",
@@ -18554,7 +23940,7 @@ export interface INetworkManager extends ISystemManager {
      * The object structure is different for each {@link COLUMN_TYPE}.
      * Please refer to {@link DeviceSettingData} for available data structure.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     COLUMN_DATA: "data",
@@ -18567,7 +23953,7 @@ export type DeviceSettingsTableContracts = typeof DeviceSettingsTableContracts[k
 /**
  * Types that can be used in {@link DeviceSettingsTableContracts.COLUMN_TYPE}
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const DeviceSettingDataType = {
@@ -18575,232 +23961,243 @@ export const DeviceSettingDataType = {
      * Digital input.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.dio.input} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    DIGITAL_INPUT:1001,
+    DIGITAL_INPUT: 1001,
     /**
      * Digital output.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.dio.output} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    DIGITAL_OUTPUT:1002,
+    DIGITAL_OUTPUT: 1002,
     /**
      * Analog input.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.aio.input} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    ANOALOG_INPUT:1003,
+    ANOALOG_INPUT: 1003,
     /**
      * Analog output
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.aio.output} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    ANOALOG_OUTPUT:1004,
+    ANOALOG_OUTPUT: 1004,
     /**
      * Modbus TCP Set.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.modbusTCP.set} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    MODBUS_TCP_SET:2001,
+    MODBUS_TCP_SET: 2001,
     /**
      * Modbus TCP Get.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.modbusTCP.get} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    MODBUS_TCP_GET:2002,
+    MODBUS_TCP_GET: 2002,
     /**
      * Modbus RTU Set.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.modbusRTU.set} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    MODBUS_RTU_SET:2003,
+    MODBUS_RTU_SET: 2003,
     /**
      * Modbus RTU Get.
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.modbusRTU.get} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    MODBUS_RTU_GET:2004,
+    MODBUS_RTU_GET: 2004,
     /**
-     * TCP Client Wrtie
+     * TCP Client Write
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.tcpClient.write} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    TCP_CLIENT_WRITE:3001,
+    TCP_CLIENT_WRITE: 3001,
     /**
      * TCP Client Read
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.tcpClient.read} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    TCP_CLIENT_READ:3002,
+    TCP_CLIENT_READ: 3002,
     /**
-     * TCP Server Wrtie
+     * TCP Server Write
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.tcpServer.write} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    TCP_SERVER_WRITE:3003,
+    TCP_SERVER_WRITE: 3003,
     /**
      * TCP Server Read
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.tcpServer.read} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    TCP_SERVER_READ:3004,
+    TCP_SERVER_READ: 3004,
     /**
      * Serial Write
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.serial.write} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    SERIAL_WRITE:4001,
+    SERIAL_WRITE: 4001,
     /**
      * Serial Read
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.serial.read} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    SERIAL_READ:4002,
+    SERIAL_READ: 4002,
     /**
      * Industrial Ethernet Set
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.industrialEthernet.set} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    IE_SET:5001,
+    IE_SET: 5001,
     /**
      * Industrial Ethernet Get
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.industrialEthernet.get} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    IE_GET:5002,
+    IE_GET: 5002,
     /**
      * Focas write
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.focas.write} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    FOCAS_WRITE:6001,
+    FOCAS_WRITE: 6001,
     /**
      * Focas read
      * {@link DeviceSettingsTableContracts.COLUMN_DATA} must use {@link DeviceSettingData.focas.read} data structures.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    FOCAS_READ:6002,
+    FOCAS_READ: 6002,
 } as const;
-
 /**
  * @ignore
  */
- export type DeviceSettingDataType = typeof DeviceSettingDataType[keyof typeof DeviceSettingDataType];
+export type DeviceSettingDataType = typeof DeviceSettingDataType[keyof typeof DeviceSettingDataType];
 
 /**
  * The type of data to put in {@link DeviceSettingsTableContracts.COLUMN_DATA}
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export namespace DeviceSettingData {
     /**
      * Digital IO
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace dio {
+        /**
+         * Digital IO Input
+         * 
+         * @apiVersion 2
+         * @user
+         */
         export type input = {
             /**
              * The number of signals
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            count:number,
+            count: number,
             /**
-             * Signal Informations
+             * Signal Information
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             signals: {
                 /**
                  * {@link GpioTypeIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 type: number,
                 /**
                  * {@link GpioControlBoxDigitalIndex} or {@link GpioFlangeDigitalIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 gpioIndex: number,
             }[],
         }
+        /**
+         * Digital IO Output
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type output = {
             /**
              * The number of signals
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-             count:number,
+            count: number,
 
             /**
-             * Signal Informations
+             * Signal Information
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             signals: {
                 /**
                  * {@link GpioTypeIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 type: number,
                 /**
                  * {@link GpioControlBoxDigitalIndex} or {@link GpioFlangeDigitalIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 gpioIndex: number,
                 /**
                  * signal on/off
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 signalOn: boolean
@@ -18810,89 +24207,101 @@ export namespace DeviceSettingData {
     /**
      * Analog IO
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    export namespace aio  {
+    export namespace aio {
+        /**
+         * Analog IO Input
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type input = {
             /**
              * The number of signals
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-             count:number,
-             /**
-              * Signal Informations
-              *
-              * @api-version 2
-              * @user
-              */
-             signals: {
-                 /**
-                  * {@link GpioTypeIndex}
-                  *
-                  * @api-version 2
-                  * @user
-                  */
-                 type: number,
-                 /**
-                  * {@link GpioControlBoxAnalogIndex} or {@link GpioFlangeAnalogIndex}
-                  *
-                  * @api-version 2
-                  * @user
-                  */
-                 gpioIndex: number,
-                 /**
-                  * {@link GpioAnalogType}
-                  *
-                  * @api-version 2
-                  * @user
-                  */
-                 analogType: number,
-             }[],
-
-        }
-        export type output = {
+            count: number,
             /**
-             * The number of signals
+             * Signal Information
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            count:number,
-             /**
-              * Signal Informations
-              *
-              * @api-version 2
-              * @user
-              */
             signals: {
                 /**
                  * {@link GpioTypeIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 type: number,
                 /**
                  * {@link GpioControlBoxAnalogIndex} or {@link GpioFlangeAnalogIndex}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 gpioIndex: number,
                 /**
                  * {@link GpioAnalogType}
                  *
-                 * @api-version 2
+                 * @apiVersion 2
+                 * @user
+                 */
+                analogType: number,
+            }[],
+
+        }
+        /**
+         * Analog IO Output
+         *
+         * @apiVersion 2
+         * @user
+         */
+        export type output = {
+            /**
+             * The number of signals
+             *
+             * @apiVersion 2
+             * @user
+             */
+            count: number,
+            /**
+             * Signal Information
+             *
+             * @apiVersion 2
+             * @user
+             */
+            signals: {
+                /**
+                 * {@link GpioTypeIndex}
+                 *
+                 * @apiVersion 2
+                 * @user
+                 */
+                type: number,
+                /**
+                 * {@link GpioControlBoxAnalogIndex} or {@link GpioFlangeAnalogIndex}
+                 *
+                 * @apiVersion 2
+                 * @user
+                 */
+                gpioIndex: number,
+                /**
+                 * {@link GpioAnalogType}
+                 *
+                 * @apiVersion 2
                  * @user
                  */
                 analogType: number,
                 /**
                  * greater than 0 and and less than 10
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 value: number
@@ -18902,43 +24311,49 @@ export namespace DeviceSettingData {
     /**
      * Modbus TCP Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace modbusTCP {
+        /**
+         * Modbus TCP Set
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type set = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
             /**
              * port index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * slave id
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             slaveId: number,
             /**
              * {@link ExtendModbusRegisterType}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerType: number,
             /**
              * register index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerIndex: number,
@@ -18946,7 +24361,7 @@ export namespace DeviceSettingData {
              * register count. default is 1
              * If this value is greater than 1, it is a multiple signal.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerCount: number,
@@ -18954,7 +24369,7 @@ export namespace DeviceSettingData {
              * initial register value.
              * It has at least one value and has data as many as {@link DeviceSettingData.modbusTCP.set.registerCount}.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             initialRegisterValue: number[],
@@ -18962,44 +24377,50 @@ export namespace DeviceSettingData {
              * register value.
              * It has at least one value and has data as many as {@link DeviceSettingData.modbusTCP.set.registerCount}.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerValue: number[],
         }
+        /**
+         * Modbus TCP Get
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type get = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
             /**
              * port index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * slave id
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             slaveId: number,
             /**
              * {@link ExtendModbusRegisterType}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerType: number,
             /**
              * register index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerIndex: number,
@@ -19007,7 +24428,7 @@ export namespace DeviceSettingData {
              * register count. default is 1
              * If this value is greater than 1, it is a multiple signal.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerCount: number,
@@ -19016,64 +24437,70 @@ export namespace DeviceSettingData {
     /**
      * Modbus RTU Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace modbusRTU {
+        /**
+         * Modbus RTU Set
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type set = {
             /**
              * serial port name
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             serialPort: string,
             /**
              * slave id
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             slaveId: number,
             /**
              * baudrate
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             baudrate: number,
             /**
              * byteSize {@link ByteSize}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             byteSize: number,
             /**
              * parity bit. "N":none, "O":odd, "E":even
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             parityBit: string,
             /**
              * stop bit. {@link StopBit}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             stopBit: number,
             /**
              * {@link ExtendModbusRegisterType}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerType: number,
             /**
              * register index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerIndex: number,
@@ -19081,7 +24508,7 @@ export namespace DeviceSettingData {
              * register count. default is 1
              * If this value is greater than 1, it is a multiple signal.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerCount: number,
@@ -19089,7 +24516,7 @@ export namespace DeviceSettingData {
              * initial register value.
              * It has at least one value and has data as many as {@link DeviceSettingData.modbusTCP.set.registerCount}.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             initialRegisterValue: number[],
@@ -19097,65 +24524,71 @@ export namespace DeviceSettingData {
              * register value.
              * It has at least one value and has data as many as {@link DeviceSettingData.modbusTCP.set.registerCount}.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerValue: number[],
         }
+        /**
+         * Modbus RTU Get
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type get = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             serialPort: string,
             /**
              * slave id
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             slaveId: number,
             /**
              * baudrate
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             baudrate: number,
             /**
              * byteSize {@link ByteSize}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             byteSize: number,
             /**
              * parity bit. {@link ParityCheck}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             parityBit: number,
             /**
              * stop bit. {@link StopBit}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             stopBit: number,
             /**
              * {@link ExtendModbusRegisterType}
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerType: number,
             /**
              * register index
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerIndex: number,
@@ -19163,7 +24596,7 @@ export namespace DeviceSettingData {
              * register count. default is 1
              * If this value is greater than 1, it is a multiple signal.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             registerCount: number,
@@ -19172,78 +24605,102 @@ export namespace DeviceSettingData {
     /**
      * TCP Client Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace tcpClient {
+        /**
+         * TCP Client Write
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type write = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * data
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             data: number[],
         }
+        /**
+         * TCP Client Read
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type read = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
-             /**
-              * port No
-              *
-              * @api-version 2
-              * @user
-              */
+            /**
+             * port No
+             *
+             * @apiVersion 2
+             * @user
+             */
             portIndex: number,
         }
     }
     /**
      * TCP Server Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace tcpServer {
+        /**
+         * TCP Server Write
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type write = {
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             data: number[],
         }
+        /**
+         * TCP Server Read
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type read = {
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
@@ -19252,87 +24709,99 @@ export namespace DeviceSettingData {
     /**
      * Serial Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace serial {
+        /**
+         * Serial Write
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type write = {
             /**
              * serial port name
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             serialPort: string,
             /**
              * baudrate
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             baudrate: number,
             /**
              * byteSize. {@link ByteSize)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             byteSize: string,
             /**
              * parity bit. "N":none, "O":odd, "E":even, "M":mark, "S":space
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             parityBit: number,
             /**
              * stop bit. (1, 1.5, 2)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             stopBit: number,
             /**
              * data
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             data: number[],
         }
+        /**
+         * Serial Read
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type read = {
             /**
              * serial port name
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             serialPort: string,
             /**
              * baudrate
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             baudrate: number,
             /**
              * byteSize. {@link ByteSize)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             byteSize: string,
             /**
              * parity bit. "N":none, "O":odd, "E":even, "M":mark, "S":space
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             parityBit: number,
             /**
              * stop bit. (1, 1.5, 2)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             stopBit: number,
@@ -19341,67 +24810,79 @@ export namespace DeviceSettingData {
     /**
      * Industrial Ethernet Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace industrialEthernet {
+        /**
+         * Industrial Ethernet Set
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type set = {
             /**
              * The number of signals
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             count: number,
-             /**
-              * Signal Informations
-              *
-              * @api-version 2
-              * @user
-              */
+            /**
+             * Signal Information
+             *
+             * @apiVersion 2
+             * @user
+             */
             signals: {
                 /**
                  * type. 0:bit, 1:int, 2:float
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 dataType: number,
                 /**
                  * Output Bit GPR area address value of Industrial Ethernet Slave (bit:0-63, others:0-23)
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 address: number,
                 /**
                  * output value
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 value: number
             }[],
         }
+        /**
+         * Industrial Ethernet Get
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type get = {
             /**
              * The number of signals
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             count: number,
-             /**
-              * Signal Informations
-              *
-              * @api-version 2
-              * @user
-              */
+            /**
+             * Signal Information
+             *
+             * @apiVersion 2
+             * @user
+             */
             signals: {
                 /**
                  * type. 0:bit, 1:int, 2:float
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 dataType: number,
@@ -19409,7 +24890,7 @@ export namespace DeviceSettingData {
                 /**
                  * 0:Input port, 1:Output port
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 portType: number,
@@ -19417,7 +24898,7 @@ export namespace DeviceSettingData {
                 /**
                  * address
                  *
-                 * @api-version 2
+                 * @apiVersion 2
                  * @user
                  */
                 address: number,
@@ -19427,29 +24908,35 @@ export namespace DeviceSettingData {
     /**
      * Focas Comm
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     export namespace focas {
+        /**
+         * Focas Write
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type write = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * timeout. 0(wait indefinitely) or greater than 0
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             timeout: number
@@ -19457,58 +24944,64 @@ export namespace DeviceSettingData {
              * address Type
              * G (Output signal from PMC to CNC), F (Input signal to PMC from CNC), Y (Output signal to PMC from machine), X (Input signal from PMC to machine), A (Message display), R (Internal relay), T (Timer), K (Keep relay), C (Counter), D (Data table), M (Input signal from other PMC path), N (Output signal to other PMC path), E (Extra relay), Z (System relay)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            addressType:string;
+            addressType: string;
             /**
              * start address number (0 ~ 9999)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            startAddressNumber:number
+            startAddressNumber: number
             /**
-             * bit offset (0 ~ 7(
+             * bit offset (0 ~ 7)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            bitOffset:number
+            bitOffset: number
             /**
              * type. 0:bit(1bit), 1:char(1byte), 2:word(2byte), 3:long(4byte), 4:float(4byte), 5:double(8byte)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            dataType:number,
+            dataType: number,
             /**
              * The data to be write. The bit type has only one data value.(length is 1) Other types send data as an array(less than 5).
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            value:number[],
+            value: number[],
         }
+        /**
+         * Focas Read
+         *
+         * @apiVersion 2
+         * @user
+         */
         export type read = {
             /**
              * ip address
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             ipAddress: string,
             /**
              * port No
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             portIndex: number,
             /**
              * connection timeout. 0(wait indefinitely) or greater than 0
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
             timeout: number
@@ -19516,40 +25009,109 @@ export namespace DeviceSettingData {
              * address Type
              * G (Output signal from PMC to CNC), F (Input signal to PMC from CNC), Y (Output signal to PMC from machine), X (Input signal from PMC to machine), A (Message display), R (Internal relay), T (Timer), K (Keep relay), C (Counter), D (Data table), M (Input signal from other PMC path), N (Output signal to other PMC path), E (Extra relay), Z (System relay)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            addressType:string;
+            addressType: string;
             /**
              * start address number (0 ~ 9999)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            startAddressNumber:number
+            startAddressNumber: number
             /**
-             * bit offset (0 ~ 7(
+             * bit offset (0 ~ 7)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            bitOffset:number
+            bitOffset: number
             /**
              * type. 0:bit(1bit), 1:char(1byte), 2:word(2byte), 3:long(4byte), 4:float(4byte), 5:double(8byte)
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            dataType:number,
+            dataType: number,
             /**
              * Length of data to read(less than 5). In case of bit type, this value is ignored.
              *
-             * @api-version 2
+             * @apiVersion 2
              * @user
              */
-            dataCount:number,
+            dataCount: number,
         }
     }
+}
+
+/**
+ * Interface to send callbacks when table has been changed.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export interface IDatabaseListener {
+    /**
+     * Invoked when the table has been created.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    onTableCreated(): void;
+
+    /**
+     * Invoked when the table has been deleted.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    onTableDeleted(): void;
+
+    /**
+     * Invoked when some record has been changed (inserted/updated/deleted) in the table.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    onRecordChanged(): void;
+}
+
+/**
+ * Parameters for {@link IDartDatabase.select} method.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type RecordSelectParams = {
+    /**
+     * Table name to execute query
+     *
+     * @apiVersion 4
+     * @user
+     */
+    tableName: string;
+    /**
+     * Column information about filtering results.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    projection: string[];
+    /**
+     * Column name and data for filter records.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    where: Record<string, any>;
+    /**
+     * Optional query (e.g. ORDERED BY)
+     *
+     * @apiVersion 4
+     * @user
+     */
+    options?: string;
 }
 
 /**
@@ -19562,7 +25124,7 @@ export namespace DeviceSettingData {
  * const db: IDartDatabase = this.moduleContext.getSystemLibrary(Context.DART_DATABASE, { notSynchronized: true });
  * ```
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDartDatabase {
@@ -19574,8 +25136,29 @@ export interface IDartDatabase {
      * @param isPublic set as public value which can be accessed from other modules.
      * @return Promise<boolean> return true if create a table successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.getAllTableName();
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     createTable(tableName: string, columnNames: string[], isPublic: boolean): Promise<boolean>;
 
@@ -19584,8 +25167,28 @@ export interface IDartDatabase {
      *
      * @return Promise<string[]> return all existing table names.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.getAllTableName();
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
      */
     getAllTableName(): Promise<string[]>;
 
@@ -19594,8 +25197,29 @@ export interface IDartDatabase {
      *
      * @param tableName A table name to search.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.hasTable(TABLE_NAME);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     hasTable(tableName: string): Promise<boolean>;
 
@@ -19605,8 +25229,29 @@ export interface IDartDatabase {
      * @param tableName table name that you want to get column names.
      * @return Return column names list from the table name or null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.getColumnNames(TABLE_NAME);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     getColumnNames(tableName: string): Promise<string[]>;
 
@@ -19616,8 +25261,32 @@ export interface IDartDatabase {
      * @param tableName table name want to delete.
      * @return Promise<boolean> return true if delete the table successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.deleteTable(TABLE_NAME);
+     *          })
+     *          .then(r => {
+     *              return databaseLibrary.hasTable(TABLE_NAME);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     deleteTable(tableName: string): Promise<boolean>;
 
@@ -19628,8 +25297,33 @@ export interface IDartDatabase {
      * @param values the values to be inserted into the table.
      * @return Return true if insert values to the table successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.insert(TABLE_NAME, ["name", "Jone"]);
+     *          })
+     *          .then(r => {
+     *              const projection = [COL_NAME, COL_DATA];
+     *              const where = {[COL_NAME]:"name"};
+     *              return databaseLibrary.query(TABLE_NAME, projection, where);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
      */
     insert(tableName: string, values: any[]): Promise<boolean>;
 
@@ -19640,8 +25334,34 @@ export interface IDartDatabase {
      * @param valuesArray the array of values to be inserted into the table.
      * @return Return true if insert all values to the table successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.insertAll(TABLE_NAME, [["name":"Jone"], ["ip", "127.0.0.1"]]);
+     *          })
+     *          .then(r => {
+     *              const projection = [COL_NAME, COL_DATA];
+     *              const where = {[COL_NAME]:"ip"};
+     *              return databaseLibrary.query(TABLE_NAME, projection, where);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     insertAll(tableName: string, valuesArray: any[][]): Promise<boolean>;
 
@@ -19653,10 +25373,60 @@ export interface IDartDatabase {
      * @param where Column name and data for filter records.
      * @return Return results of query.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.insert(TABLE_NAME, ["ip", "127.0.0.1"]);
+     *          })
+     *          .then(r => {
+     *              const projection = [COL_NAME, COL_DATA];
+     *              const where = {[COL_NAME]:"ip"};
+     *              return databaseLibrary.query(TABLE_NAME, projection, where);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     query(tableName: string, projection: string[], where: Record<string, any>): Promise<TableRow[]>;
+
+    /**
+     * Query to execute on its own module. Returns null if an error occurs.
+     *
+     * @param tableName The table name to execute query.
+     * @param projection Column information about filtering results.
+     * @param where Column name and data for filter records.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 3
+     * @user
+     **/
+    queryWithError(tableName: string, projection: string[], where: Record<string, any>): Promise<{ data?: TableRow[], error?: CommunicationError }>;
+
+    /**
+     * Select records from its own module's table. Returns null if an error occurs.
+     *
+     * @param params {@link RecordSelectParams} object.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 4
+     * @user
+     **/
+    select(params: RecordSelectParams): Promise<{ data?: TableRow[], error?: CommunicationError }>;
 
     /**
      * Update Database values in a table
@@ -19666,8 +25436,39 @@ export interface IDartDatabase {
      * @param data Data list for update.
      * @return Return updated row count.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.insertAll(TABLE_NAME, [["name":"Jone"], ["ip", "127.0.0.1"]]);
+     *          })
+     *          .then(r => {
+     *              const where = {[COL_NAME]:"ip"};
+     *              const data = {[COL_DATA]: "192.168.137.100"};
+     *              return databaseLibrary.update(TABLE_NAME, where, data);
+     *          })
+     *          .then(r => {
+     *              const projection = [COL_NAME, COL_DATA];
+     *              const where = {[COL_NAME]:"ip"};
+     *              return databaseLibrary.query(TABLE_NAME, projection, where);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     update(tableName: string, where: Record<string, any>, data: Record<string, any>): Promise<number>;
 
@@ -19678,10 +25479,46 @@ export interface IDartDatabase {
      * @param where Column name and data for filter records.
      * @return Return deleted row count.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const TABLE_NAME = "dataTable";
+     *          const COL_NAME = "name";
+     *          const COL_DATA = "data";
+     *          databaseLibrary.createTable(TABLE_NAME, [COL_NAME, COL_DATA], false)
+     *          .then(r => {
+     *              return databaseLibrary.insert(TABLE_NAME, ["name", "Jone"]);
+     *          })
+     *          .then(r => {
+     *              const where = {[COL_NAME]:"name"};
+     *              return databaseLibrary.delete(TABLE_NAME, where);
+     *          })
+     *          .then(r => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *          })
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     delete(tableName: string, where: Record<string, any>): Promise<number>;
+
+    /**
+     * Executes a SQL query.
+     *
+     * @param queryString The SQL query string to be executed.
+     * @returns A Promise that resolves with the query result.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    run(queryString: string): Promise<boolean>;
 
     /**
      * Insert values into the {@link DeviceSettingsTableContracts.TABLE_NAME} table.
@@ -19693,8 +25530,29 @@ export interface IDartDatabase {
      * @param data A string data is converted from an object composed of key and value pairs via {@link JSON.stringify}. The object structure is different for each {@link type}.
      * @return Return true if insert values to the table successfully, otherwise return false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, DeviceSettingData, DeviceSettingsTableContracts as DTContracts } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const data = {count: 1, signals:[{type:0, gpioIndex:0, signalOn:true}]} as DeviceSettingData.dio.output;
+     *          databaseLibrary.insertDeviceSetting("Gripper", "Grasp", DeviceSettingDataType.DIGITAL_OUTPUT, data)
+     *          .then(r => {
+     *              const projection = [DTContracts.COLUMN_TYPE, DTContracts.COLUMN_DEVICE_NAME, DTContracts.COLUMN_ALIAS_NAME, DTContracts.COLUMN_DATA];
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper"};
+     *              return databaseLibrary.queryDeviceSetting(projection, where);
+     *          })
+     *          .then(rows => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(rows)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     insertDeviceSetting(deviceName: string, aliasName: string, type: number, data: string): Promise<boolean>;
 
@@ -19705,10 +25563,54 @@ export interface IDartDatabase {
      * @param where Column name and data for filter records.
      * @return Return results of query.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, DeviceSettingData, DeviceSettingsTableContracts as DTContracts } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const data = {count: 1, signals:[{type:0, gpioIndex:0, signalOn:true}]} as DeviceSettingData.dio.output;
+     *          databaseLibrary.insertDeviceSetting("Gripper", "Grasp", DeviceSettingDataType.DIGITAL_OUTPUT, data)
+     *          .then(r => {
+     *              const projection = [DTContracts.COLUMN_TYPE, DTContracts.COLUMN_DEVICE_NAME, DTContracts.COLUMN_ALIAS_NAME, DTContracts.COLUMN_DATA];
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper"};
+     *              return databaseLibrary.queryDeviceSetting(projection, where);
+     *          })
+     *          .then(rows => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(rows)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     queryDeviceSetting(projection: string[], where: Record<string, any>): Promise<TableRow[]>;
+
+    /**
+     * Query records from the {@link DeviceSettingsTableContracts.TABLE_NAME} table. Returns null if an error occurs.
+     *
+     * @param projection Column information about filtering results.
+     * @param where Column name and data for filter records.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    queryDeviceSettingWithError(projection: string[], where: Record<string, any>): Promise<{ data?: TableRow[], error?: CommunicationError }>;
+
+    /**
+     * Select records from the {@link DeviceSettingsTableContracts.TABLE_NAME} table. Returns null if an error occurs.
+     *
+     * @param params {@link RecordSelectParams} object.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 4
+     * @user
+     **/
+    selectDeviceSetting(params: Omit<RecordSelectParams, "tableName">): Promise<{ data?: TableRow[], error?: CommunicationError }>;
 
     /**
      * Update values in the {@link DeviceSettingsTableContracts.TABLE_NAME} table.
@@ -19717,8 +25619,34 @@ export interface IDartDatabase {
      * @param data Data list for update.
      * @return Return updated row count.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, DeviceSettingData, DeviceSettingsTableContracts as DTContracts } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const data = {count: 1, signals:[{type:0, gpioIndex:0, signalOn:true}]} as DeviceSettingData.dio.output;
+     *          databaseLibrary.insertDeviceSetting("Gripper", "Grasp", DeviceSettingDataType.DIGITAL_OUTPUT, data)
+     *          .then(r => {
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper", [DTContracts.COLUMN_ALIAS_NAME]:"Grasp"};
+     *              const changedData = {[DTContracts.COLUMN_ALIAS_NAME]:"Release"};
+     *              return databaseLibrary.updateDeviceSetting(where, changedData);
+     *          })
+     *          .then(r => {
+     *              const projection = [DTContracts.COLUMN_TYPE, DTContracts.COLUMN_DEVICE_NAME, DTContracts.COLUMN_ALIAS_NAME, DTContracts.COLUMN_DATA];
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper"};
+     *              return databaseLibrary.queryDeviceSetting(projection, where);
+     *          })
+     *          .then(rows => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(rows)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     updateDeviceSetting(where: Record<string, any>, data: Record<string, any>): Promise<number>;
 
@@ -19728,26 +25656,75 @@ export interface IDartDatabase {
      * @param where Column name and data for filter records.
      * @return Return deleted row count.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, DeviceSettingData, DeviceSettingsTableContracts as DTContracts } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      useEffect(() => {
+     *          const data = {count: 1, signals:[{type:0, gpioIndex:0, signalOn:true}]} as DeviceSettingData.dio.output;
+     *          databaseLibrary.insertDeviceSetting("Gripper", "Grasp", DeviceSettingDataType.DIGITAL_OUTPUT, data)
+     *          .then(r => {
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper", [DTContracts.COLUMN_ALIAS_NAME]:"Grasp"};
+     *              return databaseLibrary.deleteDeviceSetting(where);
+     *          })
+     *          .then(r => {
+     *              const projection = [DTContracts.COLUMN_TYPE, DTContracts.COLUMN_DEVICE_NAME, DTContracts.COLUMN_ALIAS_NAME, DTContracts.COLUMN_DATA];
+     *              const where = {[DTContracts.COLUMN_DEVICE_NAME]:"Gripper"};
+     *              return databaseLibrary.queryDeviceSetting(projection, where);
+     *          })
+     *          .then(rows => {
+     *              Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(rows)}`);
+     *          });
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     deleteDeviceSetting(where: Record<string, any>): Promise<number>;
+
+    /**
+     * Register the given listener.
+     *
+     * @param tableName A table name to observe.
+     * @param listener A listener to be registered.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    registerListener(tableName: string, listener: Partial<IDatabaseListener>): void;
+
+    /**
+     * Unregister the given listener.
+     *
+     * @param tableName A table name to observe.
+     * @param listener A listener to be unregistered.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    unregisterListener(tableName: string, listener: Partial<IDatabaseListener>): void;
 }
 
 /**
  * An interface for DartDatabase. It is used to query records of public table provided by another module.
  * You can get this through {@link IModulePackageManager.queryModuleDatabaseInfo}.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDartDatabaseReader {
+    readonly tableName: string;
+
     /**
      * Get all columnNames.
      *
      * @return Return column names list from the table name or null.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getColumnNames(): Promise<string[]>;
@@ -19759,10 +25736,60 @@ export interface IDartDatabaseReader {
      * @param where Column name and data for filter records.
      * @return Return results of query.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, IModulePackageManager } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      const packageManager = context.getSystemManager(Context.MODULE_PACKAGE_MANAGER) as IModulePackageManager;
+     *      useEffect(() => {
+     *          const message = new Message({
+     *              action: Message.ACTION_USER_INFO_DATABASE_READER,
+     *              category: Message.CATEGORY_DATABASE,
+     *          });
+     *          const columns = ["name", "ip"]
+     *          const where {"name": "Jone"}
+     *
+     *          const resolveInfos = packageManager.queryModuleDatabaseInfo(message);
+     *          for (const x of resolveInfos) {
+     *              const reader = x.databaseInfo?.createDatabaseReader(context);
+     *              reader?.query(columns, where)
+     *              .then(r => {
+     *                  Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *              });
+     *          }
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     query(projection: string[], where: Record<string, any>): Promise<TableRow[]>;
+
+    /**
+     * Query to execute on its own module. Returns null if an error occurs.
+     *
+     * @param projection Column information about filtering results.
+     * @param where Column name and data for filter records.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 3
+     * @user
+     **/
+    queryWithError(projection: string[], where: Record<string, any>): Promise<{ data?: TableRow[], error?: CommunicationError }>;
+
+    /**
+     * Select records from its own module's table. Returns null if an error occurs.
+     *
+     * @param params {@link RecordSelectParams} object.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 4
+     * @user
+     **/
+    select(params: RecordSelectParams): Promise<{ data?: TableRow[], error?: CommunicationError }>;
 
     /**
      * Query records from the {@link DeviceSettingsTableContracts.TABLE_NAME} table.
@@ -19771,23 +25798,99 @@ export interface IDartDatabaseReader {
      * @param where Column name and data for filter records.
      * @return Return results of query.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
+     * @example
+     * ```typescript
+     *  import { IToast, Toast, ModuleContext, IDartDatabase, IModulePackageManager, DeviceSettingData, DeviceSettingsTableContracts as DTContracts } from "dart-api";
+     *  export function MyComponent(props: {moduleContext:ModuleContext}){
+     *      const context = props.moduleContext;
+     *      const databaseLibrary = context.getSystemLibrary(Context.DART_DATABASE) as IDartDatabase;
+     *      const packageManager = context.getSystemManager(Context.MODULE_PACKAGE_MANAGER) as IModulePackageManager;
+     *      useEffect(() => {
+     *          const message = new Message({
+     *              action: Message.ACTION_DEVICE_SETTINGS_DATABASE_READER,
+     *              category: Message.CATEGORY_DATABASE,
+     *          });
+     *          const columns = [
+     *              DTContracts.COLUMN_UUID,
+     *              DTContracts.COLUMN_DEVICE_NAME,
+     *              DTContracts.COLUMN_ALIAS_NAME,
+     *              DTContracts.COLUMN_TYPE,
+     *              DTContracts.COLUMN_DATA,
+     *          ];
+     *          const where {[DTContracts.COLUMN_TYPE]: DeviceSettingDataType.DIGITAL_OUTPUT}
+     *
+     *          const resolveInfos = packageManager.queryModuleDatabaseInfo(message);
+     *          for (const x of resolveInfos) {
+     *              const reader = x.databaseInfo?.createDatabaseReader(context);
+     *              reader?.queryDeviceSetting(columns, where)
+     *              .then(r => {
+     *                  Toast.show(IToast.TYPE_INFO, null, `${JSON.stringify(r)}`);
+     *              });
+     *          }
+     *      }, []);
+     *    return <>Please implement your code here.</>
+     *  }
+     * ```
      */
     queryDeviceSetting(projection: string[], where: Record<string, any>): Promise<TableRow[]>;
+
+    /**
+     * Query records from the {@link DeviceSettingsTableContracts.TABLE_NAME} table. Returns null if an error occurs.
+     *
+     * @param projection Column information about filtering results.
+     * @param where Column name and data for filter records.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    queryDeviceSettingWithError(projection: string[], where: Record<string, any>): Promise<{ data?: TableRow[], error?: CommunicationError }>;
+
+    /**
+     * Select records from the {@link DeviceSettingsTableContracts.TABLE_NAME} table. Returns null if an error occurs.
+     *
+     * @param params {@link RecordSelectParams} object.
+     * @return Return <Promise> Fulfills with results of query if the request has been operated successfully, otherwise {@link CommunicationError}.
+     *
+     * @apiVersion 4
+     * @user
+     **/
+    selectDeviceSetting(params: Omit<RecordSelectParams, "tableName">): Promise<{ data?: TableRow[], error?: CommunicationError }>;
+
+    /**
+     * Register the given listener.
+     *
+     * @param listener A listener to be registered.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    registerListener(listener: Partial<IDatabaseListener>): void;
+
+    /**
+     * Unregister the given listener.
+     *
+     * @param listener A listener to be unregistered.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    unregisterListener(listener: Partial<IDatabaseListener>): void;
 }
 
 /**
  * A data interface result of query.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export type TableRow = {
     /**
      * Row's ID
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     id: number;
@@ -19795,26 +25898,498 @@ export type TableRow = {
     /**
      * A set of column and data pair.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     data: Record<string, any>
 }
-// [END] data Control System API /////////////////////////
+
+/**
+ * This is an enumeration type constant that refers to error code of migrate data, and is defined as follows.
+ *
+ * @enum
+ * @apiVersion 3
+ * @system
+ */
+export const DartBridgeMigrateErrorCode = {
+    /**
+     * No error.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    NO_ERROR: 0x0000_0000,
+    /**
+     * Unknown error.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    UNKNOWN_ERROR: 0x0000_0001,
+    /**
+     * Canceled by user.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    CANCELED_BY_USER: 0x0000_0002,
+
+    /**
+     * Migrate file has been falsified.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    FILE_FALSIFIED: 0x0001_0000,
+    /**
+     * Failed to decompress.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    FAILED_TO_DECOMPRESS: 0x0001_0001,
+
+    /**
+     * Failed to migrate caused by 'mismatch robot model'.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    ROBOT_MODEL_MISMATCH: 0x0002_0000,
+    /**
+     * Failed to migrate caused by 'duplicated name of task file.'.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    NAME_DUPLICATED: 0x0002_0001
+}
+/**
+ * @ignore
+ */
+export type DartBridgeMigrateErrorCode = typeof DartBridgeMigrateErrorCode[keyof typeof DartBridgeMigrateErrorCode];
+
+/**
+ *  Dart-Bridge Migrate Data structure.
+ *
+ * @apiVersion 3
+ * @system
+ */
+export type DartBridgeMigrateDataFile = {
+    /**
+     * Manifest object.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    manifest: Record<string, any>;
+
+    /**
+     * Migrate data.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    migrateData: Record<string, Buffer>;
+}
+
+/**
+ * This is an enumeration type constant that refers to state of Dart-Bridge.
+ *
+ * @enum
+ * @apiVersion 4
+ * @system
+ */
+export const DartBridgeState = {
+    /**
+     * Idle state.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    IDLE: 0x0000_0000,
+    /**
+     * Migrating state.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    MIGRATING: 0x0001_0000
+} as const;
+/**
+ * @ignore
+ */
+export type DartBridgeState = typeof DartBridgeState[keyof typeof DartBridgeState];
+
+/**
+ * System manager to support Dart-Bridge.
+ *
+ * @apiVersion 3
+ * @system
+ */
+export interface IDartBridgeManager extends ISystemManager {
+    /**
+     * {@link Monitorable} {@link DartBridgeState}.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    readonly state: Monitorable<DartBridgeState>;
+
+    /**
+     * Parse {@link data} to get {@link DartBridgeMigrateDataFile}.
+     *
+     * @param name Migrate data name.
+     * @param data Migrate data to parse.
+     * @return Return <Promise> Fulfills with {@link DartBridgeMigrateDataFile} if the request has been operated successfully, otherwise {@link DartBridgeMigrateErrorCode}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    unpackMigrateData(name: string, data: Buffer): Promise<{ data?: DartBridgeMigrateDataFile, errorCode?: DartBridgeMigrateErrorCode }>;
+
+    /**
+     * Get running modules and get bounded modules.
+     *
+     * @param packageNames Target module's package name.
+     * @return Return <Promise> Fulfills with {@link packageNamesToStop} and {@link boundModuleNames}.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    getRunningModules(packageNames: string[]): Promise<{ packageNamesToStop: string[], boundModuleNames: string[] }>;
+
+    /**
+     * Stop modules to migrate data.
+     *
+     * @param packageNames Target module's package name to stop.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    stopModules(packageNames: string[]): Promise<boolean>;
+
+    /**
+     * Set state of Dart-Bridge.
+     *
+     * @param state A state to update.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setState(state: DartBridgeState): void;
+}
+// [END] Data Control System API /////////////////////////
 
 
 // [START] Etc Control System API /////////////////////////
 /**
- * System manager for managing configuration of system like as language, measure unit, etc.
+ * System manager for managing system state.
  *
- * @api-version 1
+ * @apiVersion 1
+ * @system
+ */
+export interface ISystemStateManager extends ISystemManager {
+    /**
+     * Set power off state to show 'power-off' special popup.
+     *
+     * @param enabled True to set 'power-off'.
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setPowerOffState(enabled: boolean): boolean;
+
+    /**
+     * Set restart state to show 'restart' special popup.
+     *
+     * @param enabled True to set 'restart'.
+     * @return Return true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setRestartState(enabled: boolean): boolean;
+}
+
+/**
+ * Data structure representing visibility of the navigation components.
+ *
+ * @apiVersion 5
  * @user
  */
-export interface IConfigurationManager {
+export type NavigationComponentVisibility = {
+    /**
+     * Status bar's visibility.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    statusBar: boolean;
+
+    /**
+     * Tab bar's visibility.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    tabBar: boolean;
+
+    /**
+     * Control bar's visibility.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    controlBar: boolean;
+}
+
+/**
+ * This is an enumeration type constant that refers to size of navigation component.
+ *
+ * @enum
+ * @apiVersion 4
+ * @user
+ */
+export const NavigationComponentSizeType = {
+    /**
+     * A value corresponding to the small size navigation component.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    SMALL: 0,
+    /**
+     * A value corresponding to the medium size navigation component.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    MEDIUM: 1,
+    /**
+     * A value corresponding to the large size navigation component.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    LARGE: 2,
+} as const;
+/**
+ * @ignore
+ */
+export type NavigationComponentSizeType = typeof NavigationComponentSizeType[keyof typeof NavigationComponentSizeType];
+
+/**
+ * Data structure representing size of the navigation components.
+ *
+ * @apiVersion 4
+ * @user
+ */
+export type NavigationComponentSize = {
+    /**
+     * Status bar's size information.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    statusBar: {
+        /**
+         * Status bar's size type.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        type: NavigationComponentSizeType;
+        /**
+         * Status bar's height.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        height: number;
+    }
+    /**
+     * Tab bar's size information.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    tabBar: {
+        /**
+         * Tab bar's size type.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        type: NavigationComponentSizeType;
+        /**
+         * Tab bar's height.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        height: number;
+    }
+    /**
+     * Control bar's size information.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    controlBar: {
+        /**
+         * Control bar's size type.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        type: NavigationComponentSizeType;
+        /**
+         * Control bar's height.
+         *
+         * @apiVersion 4
+         * @user
+         */
+        height: number;
+    }
+}
+
+/**
+ * Parameters for desired size of navigation component.
+ *
+ * @apiVersion 4
+ * @system
+ */
+export type SetNavigationComponentSizeParams = {
+    /**
+     * The size of the status bar you want to change.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    statusBar?: NavigationComponentSizeType;
+    /**
+     * The size of the tab bar you want to change.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    tabBar?: NavigationComponentSizeType;
+    /**
+     * The size of the control bar you want to change.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    controlBar?: NavigationComponentSizeType;
+}
+
+/**
+ * Toast position constants.
+ *
+ * @enum
+ * @apiVersion 4
+ */
+export const ToastPosition = {
+    /**
+     * Top left position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    TOP_LEFT: "top-left",
+
+    /**
+     * Top center position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    TOP_CENTER: "top-center",
+
+    /**
+     * Top right position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    TOP_RIGHT: "top-right",
+
+    /**
+     * Bottom left position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    BOTTOM_LEFT: "bottom-left",
+
+    /**
+     * Bottom center position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    BOTTOM_CENTER: "bottom-center",
+
+    /**
+     * Bottom right position for toast.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    BOTTOM_RIGHT: "bottom-right"
+} as const;
+
+/**
+ * @ignore
+ */
+export type ToastPosition = typeof ToastPosition[keyof typeof ToastPosition];
+
+/**
+ * Toast level Filter constants.
+ *
+ * @apiVersion 5
+ * @user
+ */
+export type ToastLevelFilter = {
+    /**
+     * Enables or disables info Toast and Snackbar.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    info: boolean,
+
+    /**
+     * Enables or disables warning Toast and Snackbar.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    warning: boolean,
+
+    /**
+     * Enables or disables error Toast and Snackbar.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    error: boolean,
+};
+
+/**
+ * System manager for managing configuration of system like as language, measure unit, etc.
+ *
+ * @apiVersion 1
+ * @user
+ */
+export interface IConfigurationManager extends ISystemManager {
     /**
      * {@link Monitorable} language code which has been set currently.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly languageCode: Monitorable<string>;
@@ -19822,10 +26397,42 @@ export interface IConfigurationManager {
     /**
      * {@link Monitorable} time format which has been set currently.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly timeFormat: Monitorable<string>;
+
+    /**
+     * {@link Monitorable} {@link NavigationComponentVisibility}
+     *
+     * @apiVersion 5
+     * @user
+     */
+    readonly navigationComponentVisibility: Monitorable<NavigationComponentVisibility>;
+
+    /**
+     * {@link Monitorable} {@link NavigationComponentSize}
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly navigationComponentSize: Monitorable<NavigationComponentSize>;
+
+    /**
+     * {@link Monitorable} toast location which has been set currently.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    readonly toastPosition: Monitorable<ToastPosition>;
+
+    /**
+     * {@link Monitorable} ToastLevelFilter which has been set currently.
+     *
+     * @apiVersion 5
+     * @user
+     */
+    readonly toastLevelFilter: Monitorable<ToastLevelFilter>;
 
     /**
      * Change language.
@@ -19833,7 +26440,7 @@ export interface IConfigurationManager {
      * @param languageCode A language code to desired language.
      * @return Return <Promise> Fulfills with true if the language has been changed successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     changeLanguage(languageCode: string): Promise<boolean>;
@@ -19844,17 +26451,40 @@ export interface IConfigurationManager {
      * @param timeformat Format of the time to Change
      * @return Return <Promise> Fulfills with true if the time format has been changed successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     changeTimeFormat(timeformat: string): Promise<boolean>
+
+    /**
+     * Change Toast or Snack Bar Position.
+     *
+     * @param position Position of the toast or snack bar
+     * @return Return <Promise> Fulfills with true if the toast position has been changed successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    changeToastPosition(position: ToastPosition): Promise<boolean>
+
+    /**
+     * Updates the display settings for notification levels (info, warning, error) shown via toast or snackbar.
+     *
+     * @param toastFilter An object that specifies which notification levels (info, warning, error) should be enabled.
+     *                    See {@link ToastLevelFilter} for the structure and available options.
+     * @returns A Promise that resolves to true if the settings were successfully updated; otherwise, false.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setToastDisplay(toastFilter: ToastLevelFilter): Promise<boolean>;
 
     /**
      * Get all language codes which are supported from system.
      *
      * @return Return an array of language codes which are supported from system.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getSupportedLanguageCodes(): string[];
@@ -19866,7 +26496,7 @@ export interface IConfigurationManager {
      * @param time data of current time
      * @return Returns whether the change was successful.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setControllerSystemTime(date: string, time: string): Promise<boolean>;
@@ -19876,7 +26506,7 @@ export interface IConfigurationManager {
      *
      * @return Return <Promise> Fulfills controller system time
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getControllerSystemTime(): Promise<{ date: string, time: string }>;
@@ -19886,7 +26516,7 @@ export interface IConfigurationManager {
      *
      * @return Return <string> EULA Contents
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getEulaContents(): string;
@@ -19896,23 +26526,164 @@ export interface IConfigurationManager {
      *
      * @return Return <string> EULA Version
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getEulaVersion(): string;
+
+    /**
+     * Sets visibilities of navigation components.
+     *
+     * @param params desired visibilities to apply.
+     * @return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setNavigationComponentVisibility(params: Partial<NavigationComponentVisibility>): Promise<boolean>;
+
+    /**
+     * Set navigation component's size.
+     *
+     * @param params A desired size to apply.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    setNavigationComponentSize(params: SetNavigationComponentSizeParams): Promise<boolean>;
+}
+
+/**
+ * SafetyPasswordManager have options for managing safety password popup.
+ *
+ * @apiVersion 3
+ * @user
+ */
+export interface SafetyPasswordPopupOptions {
+    /**
+     * A custom title. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    customTitle?: string | null,
+
+    /**
+     * A custom title resource to be displayed.
+     * If this value is specified, {@link customTitle} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    titleRes?: TextRes;
+
+    /**
+     * A custom message. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    customMessage?: string | null;
+
+    /**
+     * A custom message resource to be displayed.
+     * If this value is specified, {@link customMessage} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    messageRes?: TextRes;
+
+    /**
+     * A custom emphasis message. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    emphasizeMessage?: string | null;
+
+    /**
+     * A custom emphasis message resource to be displayed.
+     * If this value is specified, {@link emphasizeMessage} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    emphasisMessageRes?: TextRes;
+
+    /**
+     * A custom negative button label. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    negativeButtonLabel?: string | null;
+
+    /**
+     * A negative button's label resource to be displayed.
+     * If this value is specified, {@link negativeButtonLabel} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    negativeButtonLabelRes?: TextRes;
+
+    /**
+     * A custom positive button label. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    positiveButtonLabel?: string | null;
+
+    /**
+     * A positive button's label resource to be displayed.
+     * If this value is specified, {@link positiveButtonLabel} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    positiveButtonLabelRes?: TextRes;
+
+    /**
+     * If the authentication procedure is required even if the password lock is unlocked, set force to true
+     *
+     * @apiVersion 3
+     * @user
+     */
+    force?: boolean;
+
+    /**
+     * A panel to popup dialog.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    dialogPanel?: number;
+
+    /**
+     * Sets a listener to be invoked when the dialog is shown.
+     *
+     * @param listener The {@link OnShowListener} to use.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setOnShowListener?: OnShowListener;
 }
 
 /**
  * SafetyPasswordManager for managing safety password in the system.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
-export interface ISafetyPasswordManager {
+export interface ISafetyPasswordManager extends ISystemManager {
     /**
      * {@link Monitorable} safety password lock state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     readonly safetyPasswordLocked: Monitorable<boolean>;
@@ -19924,10 +26695,10 @@ export interface ISafetyPasswordManager {
      * @param force If the authentication procedure is required even if the password lock is unlocked, set force to true
      * @return Return password confirmation
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
-    safetyPasswordAuthentication(context: Context, force?: boolean):Promise<boolean>;
+    safetyPasswordAuthentication(context: Context, force?: boolean): Promise<boolean>;
 
     /**
      * Confirm Safety password.
@@ -19937,171 +26708,238 @@ export interface ISafetyPasswordManager {
      * @param force If the authentication procedure is required even if the password lock is unlocked, set force to true
      * @return Return <Promise> Fulfills with true if user authenticated safety password successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     authenticateSafetyPassword(customTitle: string | null, customMessage: string | null, force?: boolean): Promise<boolean>;
 
     /**
+     * Confirm Safety password.
+     *
+     * @param options Additional options. {@link SafetyPasswordPopupOptions}
+     * @return Return <Promise> Fulfills with true if user authenticated safety password successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    authenticateSafetyPassword(options?: SafetyPasswordPopupOptions): Promise<boolean>
+
+    /**
      * Change Safety password
      *
+     * @param newPwd A new password
      * @return Return settings table update result
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    changeSafetyPassword(newPwd:string):Promise<boolean>;
+    changeSafetyPassword(newPwd: string): Promise<boolean>;
 
     /**
      * Change Safety password lock state
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    setSafetyPasswordLock():Promise<void>;
+    setSafetyPasswordLock(): Promise<void>;
+
+    /**
+     * Change Safety password lock state
+     *
+     * @apiVersion 3
+     * @param locked A lock state
+     * @system
+     */
+    setSafetyPasswordLock(locked: boolean): Promise<void>;
+
+    /**
+     * Verify Safety password
+     *
+     * @param confirmPassword A confirm password
+     * @return Return verified or not
+     *
+     * @apiVersion 3
+     * @system
+     */
+    verifySafetyPassword(confirmPassword: string): Promise<boolean>;
 }
 
 /**
  * This is an enumeration type constant that refers to state of system update and restore, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const UpdateAndRestoreState = {
     /**
      * Idle.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     IDLE: 0,
     /**
      * Check precondition to update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     CHECK_UPDATE_PRECONDITION: 0x0001_0001,
     /**
      * Verifying campaign to update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     VERIFYING_UPDATE_CAMPAIGN: 0x0001_0002,
     /**
      * Failed to verify.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     FAILED_TO_VERIFY: 0x0001_0003,
     /**
      * Confirm to update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     CONFIRM_TO_UPDATE: 0x0001_0004,
     /**
      * Updating.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     UPDATING: 0x0001_0005,
     /**
      * Success to update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SUCCESS_TO_UPDATE: 0x0001_0006,
     /**
      * Failed to update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     FAILED_TO_UPDATE: 0x0001_0007,
     /**
      * Doing rollback on update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DOING_ROLLBACK_ON_UPDATE: 0x0001_0008,
     /**
      * Completed to rollback on update.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DONE_ROLLBACK_ON_UPDATE: 0x0001_0009,
     /**
      * Failed to rollback on update.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     FAILED_TO_ROLLBACK_ON_UPDATE: 0x0001_0010,
     /**
      * Check precondition to restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     CHECK_RESTORE_PRECONDITION: 0x0002_0001,
     /**
      * Confirm to restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     CONFIRM_TO_RESTORE: 0x0002_0002,
     /**
      * Restoring.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     RESTORING: 0x0002_0003,
     /**
      * Success to restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SUCCESS_TO_RESTORE: 0x0002_0004,
     /**
      * Failed to restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     FAILED_TO_RESTORE: 0x0002_0005,
     /**
      * Doing rollback on restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DOING_ROLLBACK_ON_RESTORE: 0x0002_0006,
     /**
      * Completed to rollback on restore.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DONE_ROLLBACK_ON_RESTORE: 0x0002_0007,
     /**
      * Failed to rollback on restore.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
-    FAILED_TO_ROLLBACK_ON_RESTORE: 0x0002_0008
+    FAILED_TO_ROLLBACK_ON_RESTORE: 0x0002_0008,
+    /**
+     * Confirm to optimize.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    CONFIRM_TO_OPTIMIZE: 0x0003_0001,
+    /**
+     * Optimizing.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    OPTIMIZING: 0x0003_0002,
+    /**
+     * Success to optimize.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    SUCCESS_TO_OPTIMIZE: 0x0003_0003,
+    /**
+     * Failed to optimize.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FAILED_TO_OPTIMIZE: 0x0003_0004,
+    /**
+     * Failed to optimize caused by unsupported version.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FAILED_TO_OPTIMIZE_BY_VERSION: 0x0003_0005
 } as const;
 /**
  * @ignore
@@ -20112,28 +26950,28 @@ export type UpdateAndRestoreState = typeof UpdateAndRestoreState[keyof typeof Up
  * This is an enumeration type constant that refers to types of update package, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const OtaPackageType = {
     /**
      * Application package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     APPLICATION: 0,
     /**
      * System package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     SYSTEM: 1,
     /**
      * OS package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     OS: 2
@@ -20147,35 +26985,35 @@ export type OtaPackageType = typeof OtaPackageType[keyof typeof OtaPackageType];
  * This is an enumeration type constant that refers to types of campaign download, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const CampaignDownloadType = {
     /**
      * Download via TFTP.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     TFTP: 0,
     /**
      * Located in controller.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     LOCAL: 1,
     /**
      * Located in USB.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     USB: 2,
     /**
      * Downloaded from OTA Server.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     OTA_SERVER: 3
@@ -20189,70 +27027,70 @@ export type CampaignDownloadType = typeof CampaignDownloadType[keyof typeof Camp
  * This is an enumeration type constant that refers to state of system update, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const CampaignState = {
     /**
      * No available campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     IDLE: 0,
     /**
      * Has a downloadable campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DOWNLOADABLE: 1,
     /**
      * Downloading a campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DOWNLOADING: 2,
     /**
      * Downloaded a campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DOWNLOADED: 3,
     /**
      * Verifying a campaign.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     VERIFYING: 4,
     /**
      * Has an updatable campaign.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     UPDATABLE: 5,
     /**
      * Updating a campaign.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     UPDATING: 6,
     /**
      * Updated a campaign successfully.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     UPDATE_SUCCESS: 7,
     /**
      * Failed to update a campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     UPDATE_FAILED: 8
@@ -20266,21 +27104,21 @@ export type CampaignState = typeof CampaignState[keyof typeof CampaignState];
  * This is an enumeration type constant that refers to network state, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @system
  */
 export const OtaNetworkState = {
     /**
      * Offline.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     OFFLINE: 0,
     /**
      * Online.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     ONLINE: 1
@@ -20293,70 +27131,70 @@ export type OtaNetworkState = typeof OtaNetworkState[keyof typeof OtaNetworkStat
 /**
  * OTA Campaign Information (packet = 283, 348)
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type CampaignInfo = {
     /**
      * Campaign state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     state: CampaignState,
     /**
      * Campaign name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     campaignName: string,
     /**
      * Type of target package of the campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     targetPackages: OtaPackageType[],
     /**
      * Start Time. (ex. YYYY-MM-DD_hh:mm)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     startTime: string,
     /**
      * End Time. (ex. YYYY-MM-DD_hh:mm)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     endTime: string,
     /**
      * Application package version.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     applicationPackageVersion: string,
     /**
      * System package version.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     systemPackageVersion: string,
     /**
      * OS package version.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     osPackageVersion: string,
     /**
      * Network state for communication with OTA server.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     otaServerState: OtaNetworkState,
@@ -20365,35 +27203,66 @@ export type CampaignInfo = {
 /**
  * Campaign change note.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type CampaignChangeNote = {
     /**
      * SDK version of new Dart-Platform.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     dpSdkVersion?: string[],
     /**
      * List of compatible SDK version on new Dart-Platform.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     dpCompatibleSdks?: string[],
     /**
      * List of compatible SDK version on new DRAS.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     drasCompatibleSdks?: string[],
     /**
+     * Require version for update file.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    requireVersion?: {
+        /**
+         * Requrie application version 
+         *
+         * @apiVersion 4
+         * @system
+         */
+        application?: string
+
+        /**
+         * Requrie system version
+         *
+         * @apiVersion 4
+         * @system
+         */
+        system?: string
+
+        /**
+         * Requrie os version
+         *
+         * @apiVersion 4
+         * @system
+         */
+        os?: string
+    },
+    /**
      * Changes of the package.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     note: string[]
@@ -20402,38 +27271,59 @@ export type CampaignChangeNote = {
 /**
  * Local Campaign (System package) Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const LocalCampaignState = {
     /**
      * No available a local campaign file.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     IDLE: 0,
     /**
      * Uploading a local campaign file.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     UPLOADING: 1,
     /**
      * Uploaded a local campaign file.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     UPLOADED: 2,
     /**
      * Updating a local campaign file.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    UPDATING: 3
+    UPDATING: 3,
+    /**
+     * Upload fail - incompatible application file
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FAIL_INCOMPATIBLE_APLICATION_FILE: 4,
+    /**
+     * Upload fail - incompatible system file
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FAIL_INCOMPATIBLE_SYSTEM_FILE: 5,
+    /**
+     * Upload fail - incompatible os file
+     *
+     * @apiVersion 4
+     * @system
+     */
+    FAIL_INCOMPATIBLE_OS_FILE: 6
 } as const;
 /**
  * @ignore
@@ -20443,58 +27333,95 @@ export type LocalCampaignState = typeof LocalCampaignState[keyof typeof LocalCam
 /**
  * Local Campaign Information
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export type LocalCampaignInfo = {
     /**
      * Campaign state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     state: LocalCampaignState,
     /**
      * Campaign file name.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     fileName: string,
     /**
      * Campaign file path.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     filePath: string,
     /**
      * Change note.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     changeNote: null | CampaignChangeNote;
     /**
      * Progress of uploading a local campaign.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     progress: number;
 }
 
 /**
+ * Robot software version information.
+ *
+ * @apiVersion 3
+ * @system
+ */
+export type RobotSwVersion = {
+    /**
+     * Version of Application package. (e.g. GV03030000)
+     *
+     * @apiVersion 3
+     * @system
+     */
+    application: string,
+    /**
+     * Version of DRCF. (e.g. GF03030000)
+     *
+     * @apiVersion 3
+     * @system
+     */
+    drcf: string,
+    /**
+     * Version of Safety board. (e.g. GD33030000)
+     *
+     * @apiVersion 3
+     * @system
+     */
+    safety: string,
+    /**
+     * Version of Inverter. (e.g. GA33020000)
+     *
+     * @apiVersion 3
+     * @system
+     */
+    inverter: string;
+}
+
+/**
  * System manager to provide APIs for managing software.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IUpdateAndRestoreManager extends ISystemManager {
     /**
      * {@link Monitorable} update and restore state.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly updateAndRestoreState: Monitorable<UpdateAndRestoreState>;
@@ -20502,7 +27429,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
     /**
      * {@link Monitorable} OTA campaign information.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly campaignInfo: Monitorable<CampaignInfo>;
@@ -20510,7 +27437,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
     /**
      * {@link Monitorable} Local campaign information.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly localCampaignInfo: Monitorable<LocalCampaignInfo>;
@@ -20518,7 +27445,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
     /**
      * {@link Monitorable} Whether to automatically download campaigns.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly autoDownloadCampaign: Monitorable<boolean>;
@@ -20529,32 +27456,33 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param enabled True to auto-download campaigns.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     setAutoDownloadCampaignEnabled(enabled: boolean): Promise<boolean>;
 
     /**
      * Get change note of the desired package type on current version.
+     * The change note for the current version if only type is specified, or the change note for the specified version if both type and version are provided
      * The data is formatted as below:
      * - application: { dpSdkVersion: string, dpCompatibleSdks: string[], drasCompatibleSdks: string[], note: string[] }
      * - system: { note: string[] }
      * - os: { note: string[] }
      *
-     * @param type A desired type to retrieve a change note.
+     * @param options Additional options. {@link ChangeNoteOptions}
      * @return Return <Promise> Fulfills with change note if the request has been operated successfully, otherwise empty string.
      *
-     * @api-version 1
+     * @apiVersion 5
      * @system
      */
-    getChangeNote(type: OtaPackageType): Promise<null | CampaignChangeNote>;
+    getChangeNote(options?: ChangeNoteOptions): Promise<null | CampaignChangeNote>;
 
     /**
      * Update OTA campaign information {@link CampaignInfo}.
      *
      * @return Return OTA Campaign Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     updateCampaignInformation(): Promise<boolean>;
@@ -20569,7 +27497,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param type A desired type to retrieve a change note.
      * @return Return OTA Campaign Information
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getCampaignChangeNote(type: OtaPackageType): Promise<null | CampaignChangeNote>;
@@ -20580,7 +27508,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param requestedFromSetting Whether it is requested from the Settings module.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     downloadCampaign(requestedFromSetting: boolean): Promise<boolean>;
@@ -20592,7 +27520,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param requestedFromSetting Whether it is requested from the Settings module.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     startUpdateCampaign(campaignDownloadType: CampaignDownloadType, requestedFromSetting: boolean): Promise<boolean>;
@@ -20603,7 +27531,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param fileHandler {@link fileHandler} to handle local campaign file.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     uploadLocalCampaignFile(fileHandler: FileHandler): Promise<boolean>;
@@ -20613,7 +27541,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     cancelUploadLocalCampaignFile(): Promise<void>;
@@ -20624,7 +27552,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      * @param fileName The file name to delete.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     deleteLocalCampaignFile(fileName: string): Promise<boolean>;
@@ -20634,7 +27562,7 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
      *
      * @return Return <Promise> Fulfills with RestoreList if the request has been operated successfully, otherwise null.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     getRestoreVersions(): Promise<RestoreVersion[] | null>;
@@ -20642,41 +27570,66 @@ export interface IUpdateAndRestoreManager extends ISystemManager {
     /**
      * Start restore confirmation.
      *
-     * @param restoringVersion version that you choose to restore.
+     * @param restoringVersionName version that you choose to restore.
      * @param restoringVersionDate saved date that you choose to restore.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     startRestoreConfirmation(restoringVersionName: string, restoringVersionDate: string): Promise<boolean>;
+
+    /**
+     * Get released robot software versions.
+     *
+     * @return Return an array of {@link RobotSwVersion}
+     *
+     * @apiVersion 3
+     * @system
+     */
+    getReleasedRobotSoftwareVersions(): RobotSwVersion[];
+
+    /**
+     * Updating the firmware of the currently operating sub-controller, inverter, and safety board through TFTP protocol.
+     *
+     * @param ipAddress TFTP Server Ip address
+     * @param fileName pdate file name
+     * @param fileType TP and Controler: 0, Inverter: 1, Safety Board: 2
+     * @param inverter 6 inverter information. No update: 0, Update: 1
+     *
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 1
+     * @system
+     */
+    updateSystem(ipAddress: string, fileName: string, fileType: number, inverter: SixNumArray): Promise<boolean>;
 }
 
 /**
  * Restore Version Data (packet = 267)
  *
- * @api-version 2
+ * @apiVersion 2
  * @system
  */
 export type RestoreVersion = {
     /**
      * Saved date
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     date: string,
     /**
      * Saved name
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     name: string,
     /**
      * Availability of data
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     isAvailable: boolean,
@@ -20686,38 +27639,45 @@ export type RestoreVersion = {
  * System log type
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @system
  */
 export const LogType = {
     /**
      * Contain messages of the Dr.Dart-Platform.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     DART_PLATFORM: 0b0000_0001,
     /**
      * Contain messages of the Controller board.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     CONTROLLER: 0b0000_0010,
     /**
      * Contain messages of the OTA agent.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     OTA: 0b0000_0100,
     /**
      * Contain messages of the operating system.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
-    OS: 0b0000_1000
+    OS: 0b0000_1000,
+    /**
+     * Contain messages of changes in safety parameters and robot zone.
+     *
+     * @apiVersion 4
+     * @system
+     */
+    SAFETY: 0b0001_0000
 } as const;
 /**
  * @ignore
@@ -20727,16 +27687,16 @@ export type LogType = typeof LogType[keyof typeof LogType];
 /**
  * ResetAndRestoreManager for backup&restore data on the system and provides factory reset and log reset.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
-export interface IResetAndRestoreManager {
+export interface IResetAndRestoreManager extends ISystemManager {
     /**
      * Performing a Factory Reset
      *
      * @return Return <boolean> Return factory reset success or failure.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     resetAll(): Promise<boolean>;
@@ -20746,7 +27706,7 @@ export interface IResetAndRestoreManager {
      *
      * @return Return <boolean> Return log reset success or failure.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     resetLog(): Promise<boolean>;
@@ -20757,7 +27717,7 @@ export interface IResetAndRestoreManager {
      * @param targets Targets to export.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     exportData(targets: { system: boolean, modules: string[] }): Promise<boolean>;
@@ -20768,7 +27728,7 @@ export interface IResetAndRestoreManager {
      * @param retry Whether to retry importing data
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     importData(retry?: boolean): Promise<boolean>;
@@ -20779,7 +27739,7 @@ export interface IResetAndRestoreManager {
      * @param targets Targets to export.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @system
      */
     exportLog(targets: { logFlags: number, startDate?: number, endDate?: number }): Promise<boolean>;
@@ -20789,14 +27749,14 @@ export interface IResetAndRestoreManager {
  * Types of user.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export const User = {
     /**
      * 'supervisor' user.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     SUPERVISOR: "supervisor",
@@ -20804,7 +27764,7 @@ export const User = {
     /**
      * 'operator' user.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     OPERATOR: "operator",
@@ -20815,16 +27775,160 @@ export const User = {
 export type User = typeof User[keyof typeof User];
 
 /**
+ * Options for {@link IUserManager.changeUser}.
+ *
+ * @apiVersion 3
+ * @user
+ */
+export interface UserPasswordPopupOptions {
+    /**
+     * A custom title. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    customTitle?: string | null;
+
+    /**
+     * A custom title resource to be displayed.
+     * If this value is specified, {@link customTitle} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    titleRes?: TextRes;
+
+    /**
+     * A custom message. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    customMessage?: string | null;
+
+    /**
+     * A custom message resource to be displayed.
+     * If this value is specified, {@link customMessage} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    messageRes?: TextRes;
+
+    /**
+     * A custom emphasis message. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    emphasizeMessage?: string | null;
+
+    /**
+     * A custom emphasis message resource to be displayed.
+     * If this value is specified, {@link emphasizeMessage} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    emphasisMessageRes?: TextRes;
+
+    /**
+     * A custom negative button label. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    negativeButtonLabel?: string | null;
+
+    /**
+     * A negative button's label resource to be displayed.
+     * If this value is specified, {@link negativeButtonLabel} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    negativeButtonLabelRes?: TextRes;
+
+    /**
+     * A custom positive button label. If it is not set, then default text will be displayed.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    positiveButtonLabel?: string | null;
+
+    /**
+     * A positive button's label resource to be displayed.
+     * If this value is specified, {@link positiveButtonLabel} is ignored.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    positiveButtonLabelRes?: TextRes;
+
+    /**
+     * A panel to popup dialog.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    dialogPanel?: number;
+
+    /**
+     * Sets a listener to be invoked when the dialog is shown.
+     *
+     * @param listener The {@link OnShowListener} to use.
+     *
+     * @apiVersion 4
+     * @user
+     */
+    setOnShowListener?: OnShowListener;
+}
+
+/**
+ * Options for {@link IUpdateAndRestoreManager.getChangeNote}.
+ *
+ * @apiVersion 5
+ * @system
+ */
+export interface ChangeNoteOptions {
+    /**
+     * Type to get change note.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    type?: OtaPackageType;
+
+    /**
+     * Version to get change note. If not specified, current version is used.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    version?: string | null;
+}
+
+/**
  * IUserManager have APIs for managing users.
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IUserManager extends ISystemManager {
     /**
      * {@link Monitorable} {@link User}.
+     * This is the user information that is defaulted upon booting.
      *
-     * @api-version 1
+     * @apiVersion 5
+     * @user
+     */
+    readonly defaultUser: Monitorable<User>;
+
+    /**
+     * {@link Monitorable} {@link User}.
+     *
+     * @apiVersion 1
      * @user
      */
     readonly user: Monitorable<User>;
@@ -20837,16 +27941,75 @@ export interface IUserManager extends ISystemManager {
      * @param customMessage A custom message. If it is not set, then default message will be displayed.
      * @return Return <Promise> Fulfills with true if the user has been changed successfully, otherwise false.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     changeUser(user: User, customTitle?: string, customMessage?: string): Promise<boolean>;
+
+    /**
+     * Change user {@link User}. Request user password.
+     *
+     * @param user An user to change.
+     * @param options Additional options. {@link UserPasswordPopupOptions}
+     * @return Return <Promise> Fulfills with true if the user has been changed successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    changeUser(user: User, options?: UserPasswordPopupOptions): Promise<boolean>;
+
+    /**
+     * Change User password
+     *
+     * @param user An user to change password.
+     * @param newPwd A new password
+     * @return Return settings table update result
+     *
+     * @apiVersion 3
+     * @system
+     */
+    changeUserPassword(user: User, newPwd: string): Promise<boolean>;
+
+    /**
+     * Show confirm dialog for user password
+     *
+     * @param user An user to authenticate.
+     * @param options Additional options. {@link UserPasswordPopupOptions}
+     * @return Return <Promise> Fulfills with true if user authenticated user password successfully, otherwise false.
+     *
+     * @apiVersion 3
+     * @user
+     */
+    authenticateUserPassword(user: User, options?: UserPasswordPopupOptions): Promise<boolean>
+
+    /**
+     * Verify User password
+     *
+     * @param user A user
+     * @param confirmPassword A confirm password
+     * @return Return <Promise> Fulfills with true if the confirmPassword is correct, otherwise false.
+     *
+     * @apiVersion 3
+     * @system
+     */
+    verifyUserPassword(user: User, confirmPassword: string): Promise<boolean>;
+
+    /**
+     * Set default user.
+     *
+     * @param user A user to change.
+     * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
+     *
+     * @apiVersion 5
+     * @system
+     */
+    setDefaultUser(user: User): Promise<boolean>;
 }
 
 /**
  * System manager for the clipboard
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IClipboardManager extends ISystemManager {
@@ -20856,16 +28019,16 @@ export interface IClipboardManager extends ISystemManager {
      *
      * @param text String to be saved to clipboard
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
-    write(text:string): void;
+    write(text: string): void;
     /**
      * Paste from clipboard
      *
      * @return Return <string> Return String from clipboard
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     read(): Promise<string>;
@@ -20875,14 +28038,14 @@ export interface IClipboardManager extends ISystemManager {
  * This is an enumeration type constant that refers to the reason of disconnection, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const AiProcessMessengerError = {
     /**
      * Unknown Error.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     UNKNOWN: 0x0000_0000,
@@ -20890,21 +28053,21 @@ export const AiProcessMessengerError = {
     /**
      * The messenger has been destroyed.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     DESTROYED: 0x0001_0000,
     /**
      * Failed to bind with API lib.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FAILED_TO_BIND_WITH_SERVER_API_LIB: 0x0001_0001,
     /**
      * Error on server API.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SERVER_API_ERROR: 0x0001_0002,
@@ -20912,21 +28075,21 @@ export const AiProcessMessengerError = {
     /**
      * Network error.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NETWORK_ERROR: 0x0002_0000,
     /**
      * The messenger is not connected with the AI process server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_CONNECTED: 0x0002_0001,
     /**
      * The messenger has been already connected with the AI process server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ALREADY_CONNECTED: 0x0002_0002,
@@ -20934,42 +28097,42 @@ export const AiProcessMessengerError = {
     /**
      * The messenger is not logged in to the AI process server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_LOGGED_IN: 0x0003_0000,
     /**
      * The messenger has been already logged in to the AI process server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ALREADY_LOGGED_IN: 0x0003_0001,
     /**
      * Invalid account.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INVALID_ACCOUNT: 0x0003_0002,
     /**
      * Invalid password.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INVALID_PASSWORD: 0x0003_0003,
     /**
      * Failed to get time token.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FAILED_TO_GET_TIME_TOKEN: 0x0003_0004,
     /**
      * The messenger did not log in or expired the token.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INVALID_AI_TOKEN: 0x0003_0005,
@@ -20977,14 +28140,14 @@ export const AiProcessMessengerError = {
     /**
      * The requested model's id is not valid.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INVALID_MODEL_ID: 0x0004_0000,
     /**
      * The requested model has already been installed.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ALREADY_INSTALLED: 0x0004_0001
@@ -20997,7 +28160,7 @@ export type AiProcessMessengerError = typeof AiProcessMessengerError[keyof typeo
 /**
  * Interface to send callbacks to the module when model state has been changed.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface AiProcessListener {
@@ -21006,7 +28169,7 @@ export interface AiProcessListener {
      *
      * @param token A token about logged in account.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onLoggedIn(token: string): void;
@@ -21016,7 +28179,7 @@ export interface AiProcessListener {
      *
      * @param token A token about logged out account.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onLoggedOut(token: string): void;
@@ -21026,7 +28189,7 @@ export interface AiProcessListener {
      *
      * @param model Download target model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onTrainedModelInstalled(model: AiProcessModelInfo): void;
@@ -21036,7 +28199,7 @@ export interface AiProcessListener {
      *
      * @param model Delete target model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onTrainedModelDeleted(model: AiProcessModelInfo): void;
@@ -21046,7 +28209,7 @@ export interface AiProcessListener {
      *
      * @param model Target model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onTrainedModelLoaded(model: AiProcessModelInfo): void;
@@ -21056,7 +28219,7 @@ export interface AiProcessListener {
      *
      * @param model Target model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onTrainedModelUnloaded(model: AiProcessModelInfo): void;
@@ -21066,7 +28229,7 @@ export interface AiProcessListener {
      *
      * @param id An id of the collected data.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onNewDataForTrainingCollected(id: string): void;
@@ -21076,35 +28239,35 @@ export interface AiProcessListener {
  * Overall information about the external AI process.
  * This corresponds to all the information collected through {@link IAiExternalProcessMessenger.search}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type ExternalAiProcessInfo = {
     /**
      * The name of AI process.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
     /**
      * The version of the AI process.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     version: string;
     /**
      * The IP address of AI process's Websocket server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     ipAddress: FourNumArray;
     /**
      * The port number of AI process's Websocket server.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     port: number;
@@ -21113,14 +28276,14 @@ export type ExternalAiProcessInfo = {
 /**
  * Interface to send callbacks to the module when connection state has been changed.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface AiProcessConnectionListener {
     /**
      * Invoked upon a successful connection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onConnected(): void
@@ -21130,7 +28293,7 @@ export interface AiProcessConnectionListener {
      *
      * @param error An error occurred during connection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onConnectionError(error: Error): void
@@ -21140,7 +28303,7 @@ export interface AiProcessConnectionListener {
      *
      * @param reason A reason of disconnection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onDisconnected(reason: AiProcessDisconnectionReason): void
@@ -21150,7 +28313,7 @@ export interface AiProcessConnectionListener {
      *
      * @param attempt A reason of disconnection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onReconnectAttempt(attempt: number): void
@@ -21158,7 +28321,7 @@ export interface AiProcessConnectionListener {
     /**
      * Invoked upon a successful reconnection
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onReconnected(): void
@@ -21168,7 +28331,7 @@ export interface AiProcessConnectionListener {
      *
      * @param error An error occurred during reconnection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onReconnectError(error: Error): void
@@ -21176,7 +28339,7 @@ export interface AiProcessConnectionListener {
     /**
      * Invoked when couldn't reconnect within {@link AiProcessConnectionOptions.reconnectionAttempts}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onReconnectFailed(): void
@@ -21185,7 +28348,7 @@ export interface AiProcessConnectionListener {
 /**
  * Structure for options to use when connecting.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessConnectionOptions = {
@@ -21193,7 +28356,7 @@ export type AiProcessConnectionOptions = {
      * Whether reconnection is enabled or not.
      * Default value: true
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     reconnection: boolean;
@@ -21201,7 +28364,7 @@ export type AiProcessConnectionOptions = {
      * The number of reconnection attempts before giving up.
      * Default value: Infinity
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     reconnectionAttempts: number;
@@ -21209,7 +28372,7 @@ export type AiProcessConnectionOptions = {
      * The maximum delay between two reconnection attempts.
      * Default value: 1000
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     reconnectionDelay: number;
@@ -21217,7 +28380,7 @@ export type AiProcessConnectionOptions = {
      * The timeout in milliseconds for each connection attempt.
      * Default value: 20000
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     timeout: number;
@@ -21227,49 +28390,49 @@ export type AiProcessConnectionOptions = {
  * This is an enumeration type constant that refers to the reason of disconnection, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const AiProcessDisconnectionReason = {
     /**
      * Unknown.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     UNKNOWN: 0,
     /**
      * The server has forcefully disconnected.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     SERVER_DISCONNECT: 1,
     /**
      * The client was manually disconnected by {@link IAiManager.disconnect}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     CLIENT_DISCONNECT: 2,
     /**
      * The server did not send a PING.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     PING_TIMEOUT: 3,
     /**
      * The connection was closed.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TRANSPORT_CLOSE: 4,
     /**
      * The connection has encountered an error
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INSTALLED_IN_INFERENCE_ENGINE: 5
@@ -21282,21 +28445,21 @@ export type AiProcessDisconnectionReason = typeof AiProcessDisconnectionReason[k
 /**
  * Structure for account token which is created through {@link IAiProcessMessenger.login}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessAccountToken = {
     /**
      * Token to identify the log in.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     token: string;
     /**
      * The account information which is logged in.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     account: string
@@ -21306,21 +28469,21 @@ export type AiProcessAccountToken = {
  * Overall information about the AI model.
  * This corresponds to all the information collected through {@link IAiProcessMessenger.getProjects}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessModelProjectInfo = {
     /**
      * Model id.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     id: string;
     /**
      * Model name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
@@ -21330,56 +28493,56 @@ export type AiProcessModelProjectInfo = {
  * Overall information about the AI model.
  * This corresponds to all the information collected through {@link IAiProcessMessenger.getTrainedModelsFromServer}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessModelInfo = {
     /**
      * Model id.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     id: string;
     /**
      * Project id.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     projectId: string;
     /**
      * Model name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
     /**
      * The model's owner account.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     account: string;
     /**
      * Status of model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     status: AiProcessModelStatus;
     /**
      * Metadata for the trained model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     metadata: AiProcessModelMetadata;
     /**
      * Optional data.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     options: Record<string, string | number | boolean>;
@@ -21388,28 +28551,28 @@ export type AiProcessModelInfo = {
 /**
  * Structure for metadata for a trained model.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessModelMetadata = {
     /**
      * List of items that can be inferred from a trained model.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     items: {
         /**
          * An item name that can be inferred.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         name: string,
         /**
          * A result value returned if the item was inferred.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         inferenceResult: any
@@ -21417,7 +28580,7 @@ export type AiProcessModelMetadata = {
     /**
      * Additional information for a trained model (e.g. gripper pos, gripper force and so on).
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     options: Record<string, any>
@@ -21427,49 +28590,49 @@ export type AiProcessModelMetadata = {
  * This is an enumeration type constant that refers to the status of AI Process Model, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const AiProcessModelStatus = {
     /**
      * The model is training on the server now.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     TRAINING: 0x0000_0000,
     /**
      * The model has completed training.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     AVAILABLE: 0x0000_0001,
     /**
      * The model training failed.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FAILED_TO_TRAINING: 0x0000_0002,
     /**
      * The model training cancelled.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     CANCELED_TO_TRAINING: 0x0000_0003,
     /**
      * The model has been installed in inference engine.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     INSTALLED_IN_INFERENCE_ENGINE: 0x0001_0000,
     /**
      * The model has been loaded in inference engine. It can be used to inference.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     LOADED_IN_INFERENCE_ENGINE: 0x0001_0001
@@ -21482,7 +28645,7 @@ export type AiProcessModelStatus = typeof AiProcessModelStatus[keyof typeof AiPr
 /**
  * Interface to send callbacks to the module when the model download and install started.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface AiProcessModelInstallListener {
@@ -21491,7 +28654,7 @@ export interface AiProcessModelInstallListener {
      *
      * @param modelId Target model id.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onStarted(modelId: string): void;
@@ -21502,7 +28665,7 @@ export interface AiProcessModelInstallListener {
      * @param modelId Target model id.
      * @param progress Download progress (0 ~ 100).
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onProgress(modelId: string, progress: number): void;
@@ -21512,7 +28675,7 @@ export interface AiProcessModelInstallListener {
      *
      * @param modelId Target model id.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onSuccess(modelId: string): void;
@@ -21523,7 +28686,7 @@ export interface AiProcessModelInstallListener {
      * @param modelId Target model id.
      * @param error An error occurred during connection.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onError(modelId: string, error: AiProcessMessengerError): void;
@@ -21534,7 +28697,7 @@ export interface AiProcessModelInstallListener {
  *
  * @param args Arguments consists of key value pair for the event.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessEventListener = (args: Record<string, string | number | boolean>) => void;
@@ -21543,21 +28706,21 @@ export type AiProcessEventListener = (args: Record<string, string | number | boo
  * Overall information about file transmitted through the AI process.
  * This corresponds to all the information collected through {@link AiProcessFileTransferListener.onFileTransferred}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export type AiProcessFileInfo = {
     /**
      * Name of the file.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
     /**
      * MIME type of the file data.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     mimeType: string;
@@ -21566,7 +28729,7 @@ export type AiProcessFileInfo = {
 /**
  * Interface to send callbacks to the module when a file has been transferred from AI process.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface AiProcessFileTransferListener {
@@ -21576,7 +28739,7 @@ export interface AiProcessFileTransferListener {
      * @param fileInfo A file info.
      * @param file A file.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     onFileTransferred(fileInfo: AiProcessFileInfo, file: Blob): void;
@@ -21585,7 +28748,7 @@ export interface AiProcessFileTransferListener {
 /**
  * System manager to manage {@link IAiInternalProcessMessenger} and {@link IAiExternalProcessMessenger}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IAiManager extends ISystemManager {
@@ -21596,7 +28759,7 @@ export interface IAiManager extends ISystemManager {
      * @param aiServerApiPackageName A package name of the API delivery module for communicating with the AI server.
      * @return Return {@link IAiInternalProcessMessenger} if the request has been operated successfully, otherwise null.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     createAiInternalProcessMessenger(inferenceEngineModulePackageName: string, aiServerApiPackageName: string): IAiInternalProcessMessenger | null;
@@ -21606,7 +28769,7 @@ export interface IAiManager extends ISystemManager {
      *
      * @return Return {@link IAiExternalProcessMessenger} if the request has been operated successfully, otherwise null.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     createAiExternalProcessMessenger(): IAiExternalProcessMessenger | null;
@@ -21615,7 +28778,7 @@ export interface IAiManager extends ISystemManager {
 /**
  * A common interface for {@link IAiInternalProcessMessenger} and {@link IAiExternalProcessMessenger}.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IAiProcessMessenger {
@@ -21623,7 +28786,7 @@ export interface IAiProcessMessenger {
      * {@link Monitorable} A list of trained models which are registered in AI server.
      * If the login is successful, it will be initialized to the data accessible to the logged-in account.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     readonly trainedModelsRegisteredInServer: Monitorable<AiProcessModelInfo[]>;
@@ -21634,7 +28797,7 @@ export interface IAiProcessMessenger {
      *
      * @return Return <Promise> Fulfills with void if the request has been done.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     destroy(): Promise<void>;
@@ -21644,7 +28807,7 @@ export interface IAiProcessMessenger {
      *
      * @param listener A listener to be registered.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     registerAiProcessListener(listener: Partial<AiProcessListener>): void;
@@ -21654,7 +28817,7 @@ export interface IAiProcessMessenger {
      *
      * @param listener A listener to be unregistered. If it is not set, all listeners will be unregistered.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     unregisterAiProcessListener(listener?: Partial<AiProcessListener>): void;
@@ -21667,7 +28830,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     login(account: string, password: string, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21678,7 +28841,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     logout(options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21689,7 +28852,7 @@ export interface IAiProcessMessenger {
      * @param account An account to check.
      * @return Return <Promise> Fulfills with true if the handler has been log in, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     isLoggedInAs(account: string): Promise<{ result: boolean; error?: AiProcessMessengerError }>;
@@ -21700,7 +28863,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with list of {@link AiProcessModelProjectInfo} if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     getProjects(options?: Record<string, string | number | boolean>): Promise<{ result: AiProcessModelProjectInfo[], error?: AiProcessMessengerError }>;
@@ -21712,7 +28875,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with {@link AiProcessModelProjectInfo} if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     createNewProject(projectName: string, options?: Record<string, string | number | boolean>): Promise<{ result: AiProcessModelProjectInfo | null, error?: AiProcessMessengerError }>;
@@ -21724,7 +28887,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with list of {@link AiProcessModelInfo} if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     getTrainedModelsFromServer(projectId: string, options?: Record<string, string | number | boolean>): Promise<{ result: AiProcessModelInfo[], error?: AiProcessMessengerError }>;
@@ -21735,7 +28898,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with list of {@link AiProcessModelInfo} if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     getInstalledTrainedModels(options?: Record<string, string | number | boolean>): Promise<{ result: AiProcessModelInfo[], error?: AiProcessMessengerError }>;
@@ -21747,7 +28910,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     deleteTrainedModel(modelId: string, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21759,7 +28922,7 @@ export interface IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     loadTrainedModel(modelId: string, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21768,7 +28931,7 @@ export interface IAiProcessMessenger {
 /**
  * A messenger to provide APIs to communicate with AI backend server and internal AI inference engine (module).
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IAiInternalProcessMessenger extends IAiProcessMessenger {
@@ -21780,7 +28943,7 @@ export interface IAiInternalProcessMessenger extends IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     uploadCollectionData(projectId: string, collectedData: string, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21794,7 +28957,7 @@ export interface IAiInternalProcessMessenger extends IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     installTrainedModel(modelId: string, metadata: AiProcessModelMetadata, listener: AiProcessModelInstallListener, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21803,7 +28966,7 @@ export interface IAiInternalProcessMessenger extends IAiProcessMessenger {
 /**
  * A messenger to provide APIs to communicate with external AI inference engine (software).
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
@@ -21814,7 +28977,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param aiProcessUdpPort UDP port of AI process to search.
      * @return Return <Promise> Fulfills with {@link ExternalAiProcessInfo} which are collected through UDP protocol.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     search(aiProcessUdpPort: number): Promise<{ result: ExternalAiProcessInfo[]; error?: AiProcessMessengerError }>;
@@ -21828,7 +28991,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param options (Optional)
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     connect(ip: FourNumArray, port: number, listener: Partial<AiProcessConnectionListener>, options?: Partial<AiProcessConnectionOptions>): Promise<{ result: boolean; error?: AiProcessMessengerError }>;
@@ -21838,7 +29001,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      *
      * @return Return <Promise> Fulfills with true if the handler has been disconnected successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     disconnect(): Promise<{ result: boolean; error?: AiProcessMessengerError }>;
@@ -21848,7 +29011,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      *
      * @return Return <Promise> Fulfills with true if the handler has been connected, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     isConnected(): Promise<{ result: boolean; error?: AiProcessMessengerError }>;
@@ -21861,7 +29024,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     uploadCollectionData(projectId: string, collectedDataId: string, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21874,7 +29037,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param options Additional options. It will be passed to API lib module or external AI inference engine.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     installTrainedModel(modelId: string, listener: AiProcessModelInstallListener, options?: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21885,7 +29048,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param listener A listener to receive callbacks when an event has been sent from AI process.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     addFileTransferListener(listener: AiProcessFileTransferListener): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21896,7 +29059,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param listener A listener to be unregistered. If it is not set, all listeners will be unregistered.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     removeFileTransferListener(listener?: AiProcessFileTransferListener): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21908,7 +29071,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param args Arguments consists of key value pair for the event.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     sendEvent(eventName: string, args: Record<string, string | number | boolean>): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21921,7 +29084,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param once If you set true, then the listener will be removed after receive an event. Default is false.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     addEventListener(eventName: string, listener: AiProcessEventListener, once?: boolean): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21933,7 +29096,7 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
      * @param listener A listener to be unregistered. If it is not set, all listeners will be unregistered.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false with {@link AiProcessMessengerError}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     removeListener(eventName: string, listener?: AiProcessEventListener): Promise<{ result: boolean, error?: AiProcessMessengerError }>;
@@ -21946,14 +29109,14 @@ export interface IAiExternalProcessMessenger extends IAiProcessMessenger {
  * System manager for communicating with the Dart-IDE.
  * This is used by system.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IDartIdeManager extends ISystemManager {
     /**
      * {@link Monitorable} a connection state. (boolean data type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly connectionState: Monitorable<boolean>;
@@ -21961,7 +29124,7 @@ export interface IDartIdeManager extends ISystemManager {
     /**
      * {@link Monitorable} connected IpAddress (string data type)
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly connectionIpAddress: Monitorable<string>;
@@ -21973,17 +29136,17 @@ export interface IDartIdeManager extends ISystemManager {
      * @param port A port of the desired Build-Server
      * @return Return <Promise> Fulfills with the result of whether it has been connected successfully.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
-    connect(address?: string, port?: string): Promise<boolean>;
+    connect(address?: string, port?: string): Promise<{ result: boolean, error?: string }>;
 
     /**
      * Disconnect from Build-Server.
      *
      * @return Return <Promise> Fulfills with the result of whether it has been disconnected successfully.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     disconnect(): Promise<boolean>;
@@ -21993,7 +29156,7 @@ export interface IDartIdeManager extends ISystemManager {
      *
      * @return Returns a list of searched IDE IP addresses
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     getIdeIpList(): Promise<string[]>;
@@ -22003,35 +29166,35 @@ export interface IDartIdeManager extends ISystemManager {
  * This is an enumeration type constant that refers to the log level, and is defined as follows.
  *
  * @enum
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export const LogLevel = {
     /**
      * Info level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     INFO: 0,
     /**
      * Debug level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     DEBUG: 1,
     /**
      * Warn level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     WARN: 2,
     /**
      * Error level.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     ERROR: 3
@@ -22044,14 +29207,14 @@ export type LogLevel = typeof LogLevel[keyof typeof LogLevel];
 /**
  * System manager to support developer.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IDevManager extends ISystemManager {
     /**
      * {@link Monitorable} a latest Dart-Platform log.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     readonly latestLog: Monitorable<{ logLevel: LogLevel, log: string }>;
@@ -22065,7 +29228,6 @@ export interface IDevManager extends ISystemManager {
  * There are only some APIs because we do not want that module packages control all files.
  *
  * ```typescript
- *
  *  class MainScreen extends ModuleScreen {
  *
  *    readonly dartfs: IDartFileSystem;
@@ -22076,7 +29238,7 @@ export interface IDevManager extends ISystemManager {
  *    }
  *  }
  * ```
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
 export interface IDartFileSystem {
@@ -22085,7 +29247,7 @@ export interface IDartFileSystem {
      *
      * @param context A caller's context
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getModuleRootDirPath(context: ModuleContext): string;
@@ -22094,6 +29256,12 @@ export interface IDartFileSystem {
      * Whether the given path exists by checking with the file system asynchronously.
      * Module package can check only files which are located in the module package path.
      *
+     * @param target A target file path.
+     * @return Return <Promise> Fulfills with the result of whether given path exist.
+     *
+     * @apiVersion 1
+     * @user
+     * @example
      * ```typescript
      *   isExist(relativeFilePath: string) {
      *     const rootFilePath = dartfs.getModuleRootDirPath(this);
@@ -22102,12 +29270,6 @@ export interface IDartFileSystem {
      *     }
      *   }
      * ```
-     *
-     * @param target A target file path.
-     * @return Return <Promise> Fulfills with the result of whether given path exist.
-     *
-     * @api-version 1
-     * @user
      */
     exists(target: string): Promise<boolean>;
 
@@ -22115,6 +29277,13 @@ export interface IDartFileSystem {
      * Asynchronously reads the entire contents of a file.
      * Module package can read only files which are located in the module package path.
      *
+     * @param context A caller's context.
+     * @param target A target file path.
+     * @return Return <Promise> Fulfills with the contents of the file.
+     *
+     * @apiVersion 1
+     * @user
+     * @example
      * ```typescript
      *   readConfigFile() {
      *     const rootFilePath = dartfs.getModuleRootDirPath(this);
@@ -22122,13 +29291,6 @@ export interface IDartFileSystem {
      *     ...
      *   }
      * ```
-     *
-     * @param context A caller's context.
-     * @param target A target file path.
-     * @return Return <Promise> Fulfills with the contents of the file.
-     *
-     * @api-version 1
-     * @user
      */
     readFile(context: ModuleContext, target: string): Promise<string>;
 
@@ -22138,7 +29300,7 @@ export interface IDartFileSystem {
      * @param path A directory path to check.
      * @return Return <Promise> Fulfills with free size and total size in bytes.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @user
      */
     getDiskSpace(path: string): Promise<{ free: number, total: number } | null>;
@@ -22148,35 +29310,35 @@ export interface IDartFileSystem {
  * This is an enumeration type constant that refers to error code of file picker, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export const FilePickerErrorCode = {
     /**
      * Unknown error.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     UNKNOWN_ERROR: 0,
     /**
      * Canceled by user.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     CANCELED_BY_USER: 1,
     /**
      * Not enough memory available.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_ENOUGH_MEMORY_AVAILABLE: 2,
     /**
      * Not support in the environment.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     NOT_SUPPORT: 3
@@ -22189,14 +29351,14 @@ export type FilePickerErrorCode = typeof FilePickerErrorCode[keyof typeof FilePi
 /**
  * An interface represents options for file picker.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface FilePickerOptions {
     /**
      * When set to true multiple files may be selected. Default is false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     multiple?: boolean
@@ -22204,7 +29366,7 @@ export interface FilePickerOptions {
     /**
      * Allowed file types.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     types?: {
@@ -22212,7 +29374,7 @@ export interface FilePickerOptions {
          * An optional description of the category of files types allowed.
          * This option is operated in Linux, Windows and macOS.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         description?: string,
@@ -22220,7 +29382,7 @@ export interface FilePickerOptions {
         /**
          * A MIME type {@link https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types}.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         mimeType: string,
@@ -22229,7 +29391,7 @@ export interface FilePickerOptions {
          * File extensions.
          * This option is operated in Linux, Windows and macOS.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         extensions: string[]
@@ -22239,14 +29401,14 @@ export interface FilePickerOptions {
 /**
  * An interface represents options for save file picker.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface SaveFilePickerOptions {
     /**
      * A suggested file name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     suggestedName?: string,
@@ -22254,7 +29416,7 @@ export interface SaveFilePickerOptions {
     /**
      * Allowed file types.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     types?: {
@@ -22262,7 +29424,7 @@ export interface SaveFilePickerOptions {
          * An optional description of the category of files types allowed.
          * This option is operated in Linux, Windows and macOS.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         description?: string,
@@ -22270,7 +29432,7 @@ export interface SaveFilePickerOptions {
         /**
          * A MIME type {@link https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types}.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         mimeType: string,
@@ -22279,7 +29441,7 @@ export interface SaveFilePickerOptions {
          * File extensions.
          * This option is operated in Linux, Windows and macOS.
          *
-         * @api-version 2
+         * @apiVersion 2
          * @user
          */
         extensions: string[]
@@ -22289,14 +29451,14 @@ export interface SaveFilePickerOptions {
 /**
  * An interface represents a handle to a file system entry.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface FileHandler {
     /**
      * A file name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
@@ -22306,7 +29468,7 @@ export interface FileHandler {
      *
      * @return Return <Promise> Fulfills with data as Buffer if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     read: () => Promise<{ data?: Buffer, errorCode?: FilePickerErrorCode }>;
@@ -22315,14 +29477,14 @@ export interface FileHandler {
 /**
  * An interface represents a handle to a file system entry.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface SaveFileHandler {
     /**
      * A file name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
@@ -22333,7 +29495,7 @@ export interface SaveFileHandler {
      * @param data Data to write.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     write: (data: string | Blob) => Promise<boolean>;
@@ -22343,20 +29505,20 @@ export interface SaveFileHandler {
  * Enumeration type constant that refers to types of entry, and is defined as follows.
  *
  * @enum
- * @api-version 2
+ * @apiVersion 2
  */
 export const EntryType = {
     /**
      * File.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     FILE: 0,
     /**
      * Directory.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     DIR: 1
@@ -22369,14 +29531,14 @@ export type EntryType = typeof EntryType[keyof typeof EntryType];
 /**
  * An interface represents a handle to a file system directory.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface DirectoryHandler {
     /**
      * A directory name.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     name: string;
@@ -22386,7 +29548,7 @@ export interface DirectoryHandler {
      *
      * @return Return <Promise> Fulfills with an array of {@link EntryType} and name pair if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     getEntries: () => Promise<{ entries?: { kind: EntryType, name: string }[], errorCode?: FilePickerErrorCode }>;
@@ -22398,7 +29560,7 @@ export interface DirectoryHandler {
      * @param data Data to write the {@link name} file.
      * @return Return <Promise> Fulfills with true if the request has been operated successfully, otherwise false.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     write: (name: string, data: string | Blob) => Promise<boolean>;
@@ -22407,7 +29569,7 @@ export interface DirectoryHandler {
 /**
  * An interface to show file picker.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IFilePicker {
@@ -22416,9 +29578,100 @@ export interface IFilePicker {
      *
      * @param options An {@link FilePickerOptions} for picker.
      * @return Return <Promise> Fulfills with {@link FileHandler} if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
-     *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     * import {BaseModule, Context, FilePickerOptions, IFilePicker, ModuleScreen, ModuleScreenProps, System, ModuleContext,} from 'dart-api';
+     * import React from 'react';
+     * import {Button} from '@mui/material';
+     * import {ThemeProvider} from '@mui/material/styles';
+     * import {useTranslation} from 'react-i18next';
+     *
+     * // IIFE for register a function to create an instance of main class which is inherited BaseModule.
+     * (() => {
+     *     System.registerModuleMainClassCreator((packageInfo) => new Module(packageInfo));
+     * })();
+     *
+     * class Module extends BaseModule {
+     *     getModuleScreen(componentId: string) {
+     *         if (componentId === 'MainScreen') {
+     *             return MainScreen;
+     *         }
+     *         return null;
+     *     }
+     * }
+     *
+     * class MainScreen extends ModuleScreen {
+     *     constructor(props: ModuleScreenProps) {
+     *         super(props);
+     *     }
+     *
+     *     render() {
+     *         return (
+     *             <ThemeProvider theme={this.systemTheme}>
+     *                 <App moduleContext={this.moduleContext}/>
+     *             </ThemeProvider>
+     *         );
+     *     }
+     * }
+     *
+     * interface IAppProps {
+     *     moduleContext: ModuleContext;
+     * }
+     *
+     * function App(props: IAppProps) {
+     *     const moduleContext = props.moduleContext;
+     *     const {t} = useTranslation();
+     *     const filePicker = moduleContext.getSystemLibrary(Context.FILE_PICKER) as IFilePicker;
+     *
+     *     // open file picker
+     *     const handleOnClick = async () => {
+     *         // set file picker option
+     *         const options: FilePickerOptions = {
+     *             multiple: true,
+     *             types: [
+     *                 {
+     *                     mimeType: 'text/plain',
+     *                     extensions: ['.txt'],
+     *                 },
+     *             ]
+     *         };
+     *         const filePickResult = await filePicker.showFilePicker(options);
+     *         const fileHandlers = filePickResult.handlers;
+     *         if (!fileHandlers) {
+     *             return;
+     *         }
+     *
+     *         // handle file picked using fileHandler
+     *         for (const fileHandler of fileHandlers) {
+     *             try {
+     *                 // read file from fileHandler
+     *                 fileHandler.read().then((result) => {
+     *                     if (result.data) {
+     *                         // TODO: Add your code here
+     *                     }
+     *                 });
+     *             } catch (e) {
+     *                 console.error(e);
+     *             }
+     *         }
+     *     };
+     *
+     *     return (
+     *         <div
+     *             style={{
+     *                 'width': '100%',
+     *                 'height': '100%',
+     *                 'position': 'relative',
+     *             }}
+     *             data-gjs-type="ContainerAbsolute"
+     *         >
+     *             <Button onClick={() => handleOnClick()}>showFilePicker</Button>
+     *         </div>
+     *     );
+     * }
+     * ```
      */
     showFilePicker(options?: FilePickerOptions): Promise<{ handlers?: FileHandler[], errorCode?: FilePickerErrorCode }>;
 
@@ -22427,9 +29680,93 @@ export interface IFilePicker {
      *
      * @param options An {@link SaveFilePickerOptions} for picker.
      * @return Return <Promise> Fulfills with {@link SaveFileHandler} if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
-     *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     *  import {BaseModule, Context, FilePickerOptions, IFilePicker, ModuleScreen, ModuleScreenProps, System, ModuleContext,} from 'dart-api';
+     * import React from 'react';
+     * import {Button} from '@mui/material';
+     * import {ThemeProvider} from '@mui/material/styles';
+     * import {useTranslation} from 'react-i18next';
+     * import {SaveFilePickerOptions} from "../libs/dart-api";
+     *
+     * // IIFE for register a function to create an instance of main class which is inherited BaseModule.
+     * (() => {
+     *     System.registerModuleMainClassCreator((packageInfo) => new Module(packageInfo));
+     * })();
+     *
+     * class Module extends BaseModule {
+     *     getModuleScreen(componentId: string) {
+     *         if (componentId === 'MainScreen') {
+     *             return MainScreen;
+     *         }
+     *         return null;
+     *     }
+     * }
+     *
+     * class MainScreen extends ModuleScreen {
+     *     constructor(props: ModuleScreenProps) {
+     *         super(props);
+     *     }
+     *
+     *     render() {
+     *         return (
+     *             <ThemeProvider theme={this.systemTheme}>
+     *                 <App moduleContext={this.moduleContext}/>
+     *             </ThemeProvider>
+     *         );
+     *     }
+     * }
+     *
+     * interface IAppProps {
+     *     moduleContext: ModuleContext;
+     * }
+     *
+     * function App(props: IAppProps) {
+     *     const moduleContext = props.moduleContext;
+     *     const {t} = useTranslation();
+     *     const filePicker = moduleContext.getSystemLibrary(Context.FILE_PICKER) as IFilePicker;
+     *
+     *     // open file picker
+     *     const handleOnClick = async () => {
+     *         // set file picker option
+     *         const options: SaveFilePickerOptions = {
+     *             suggestedName: `test.txt`,
+     *             types: [
+     *                 {
+     *                     mimeType: 'text/plain',
+     *                     extensions: [".txt"],
+     *                 },
+     *             ],
+     *         };
+     *         const filePickResult = await this.filePicker.showSaveFilePicker(options);
+     *         const fileHandler = filePickResult.handler;
+     *         if (!fileHandler) {
+     *             return;
+     *         }
+     *
+     *         const testFileString = "Hello, World!"
+     *         const writeResult = await fileHandler.write(testFileString);
+     *         if (writeResult) {
+     *             // TODO: Add your code here
+     *         }
+     *     }
+     *
+     *     return (
+     *         <div
+     *             style={{
+     *                 'width': '100%',
+     *                 'height': '100%',
+     *                 'position': 'relative',
+     *             }}
+     *             data-gjs-type="ContainerAbsolute"
+     *         >
+     *             <Button onClick={() => handleOnClick()}>showSaveFilePicker</Button>
+     *         </div>
+     *     );
+     * }
+     * ```
      */
     showSaveFilePicker(options?: SaveFilePickerOptions): Promise<{ handler?: SaveFileHandler, errorCode?: FilePickerErrorCode }>;
 
@@ -22438,8 +29775,87 @@ export interface IFilePicker {
      *
      * @return Return <Promise> Fulfills with {@link DirectoryHandler} if the request has been operated successfully, otherwise {@link FilePickerErrorCode}.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
+     * @example
+     * ```typescript
+     * import {BaseModule, Context, IFilePicker, ModuleScreen, ModuleScreenProps, System, ModuleContext, logger} from 'dart-api';
+     * import React from 'react';
+     * import { Button } from '@mui/material';
+     * import { ThemeProvider } from '@mui/material/styles';
+     *
+     * // IIFE for register a function to create an instance of main class which is inherited BaseModule.
+     * (() => {
+     *   System.registerModuleMainClassCreator(
+     *     (packageInfo) => new Module(packageInfo),
+     *   );
+     * })();
+     *
+     * class Module extends BaseModule {
+     *   getModuleScreen(componentId: string) {
+     *     if (componentId === 'MainScreen') {
+     *       return MainScreen;
+     *     }
+     *     return null;
+     *   }
+     * }
+     *
+     * class MainScreen extends ModuleScreen {
+     *   constructor(props: ModuleScreenProps) {
+     *     super(props);
+     *   }
+     *
+     *   render() {
+     *     return (
+     *       <ThemeProvider theme={this.systemTheme}>
+     *         <App moduleContext={this.moduleContext} />
+     *       </ThemeProvider>
+     *     );
+     *   }
+     * }
+     *
+     * interface IAppProps {
+     *   moduleContext: ModuleContext;
+     * }
+     *
+     * function App(props: IAppProps) {
+     *   const moduleContext = props.moduleContext;
+     *   const filePicker = moduleContext.getSystemLibrary(
+     *     Context.FILE_PICKER,
+     *   ) as IFilePicker;
+     *
+     *   // open file picker
+     *   const handleOnClick = async () => {
+     *     const directoryPickResult = await filePicker.showDirectoryPicker();
+     *     const directoryHandler = directoryPickResult.handler;
+     *     if (!directoryHandler) {
+     *       return;
+     *     }
+     *
+     *     directoryHandler.getEntries().then((entries) => {
+     *       if (entries.entries) {
+     *         for (const file of entries.entries) {
+     *           logger.info(file.name);
+     *           // TODO: Add your code here
+     *         }
+     *       }
+     *     });
+     *   };
+     *
+     *   return (
+     *     <div
+     *       style={{
+     *         'width': '100%',
+     *         'height': '100%',
+     *         'position': 'relative',
+     *       }}
+     *       data-gjs-type="ContainerAbsolute"
+     *     >
+     *       <Button onClick={() => handleOnClick()}>showDirectoryPicker</Button>
+     *     </div>
+     *   );
+     * }
+     * ```
      */
     showDirectoryPicker(): Promise<{ handler?: DirectoryHandler, errorCode?: FilePickerErrorCode }>;
 }
@@ -22447,14 +29863,14 @@ export interface IFilePicker {
 /**
  * An interface to control process.
  *
- * @api-version 1
+ * @apiVersion 1
  * @system
  */
 export interface IDartProcess {
     /**
      * Exit the program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     exitApp(): void;
@@ -22462,7 +29878,7 @@ export interface IDartProcess {
     /**
      * Reload the program.
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     reloadApp(): void;
@@ -22470,7 +29886,7 @@ export interface IDartProcess {
     /**
      * Restart the program
      *
-     * @api-version 1
+     * @apiVersion 1
      * @system
      */
     restartApp(): void;
@@ -22479,7 +29895,7 @@ export interface IDartProcess {
 /**
  * An interface to control external process.
  *
- * @api-version 2
+ * @apiVersion 2
  * @user
  */
 export interface IExternalProcess {
@@ -22491,7 +29907,7 @@ export interface IExternalProcess {
      * @param url An URL to open browser
      * @return Return false if it has been called on Linux, otherwise true.
      *
-     * @api-version 2
+     * @apiVersion 2
      * @user
      */
     openUrlWithExternalBrowser(context: Context, url: string): boolean;
@@ -22503,8 +29919,8 @@ export interface IExternalProcess {
 /**
  * SDK Version
  *
- * @api-version 1
+ * @apiVersion 1
  * @user
  */
-export const SDK_VERSION = Manifest.SDK_VERSION_2;
+export const SDK_VERSION = Manifest.SDK_VERSION_5;
 // [END] ETC /////////////////////////
